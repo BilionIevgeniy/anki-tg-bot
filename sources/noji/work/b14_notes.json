@@ -768,27 +768,6 @@
       "_src": "in bedrängnis bringen"
     },
     {
-      "externalId": "de:in-betracht-kommen",
-      "type": "vocab_de",
-      "fields": {
-        "lemma": "in Betracht kommen",
-        "pos": "phrase",
-        "translation": "рассматриваться (как вариант), подходить",
-        "example": "Eine Verlängerung der Frist kommt leider nicht in Betracht.",
-        "exampleTranslation": "Продление срока, к сожалению, не рассматривается.",
-        "hint": "≠ in Betracht ziehen",
-        "register": "formell",
-        "praeteritum": "kam in Betracht",
-        "perfekt": "ist in Betracht gekommen"
-      },
-      "tags": [
-        "noji",
-        "behörde",
-        "phrase"
-      ],
-      "_src": "in betracht kommen"
-    },
-    {
       "externalId": "de:in-bezug-auf",
       "type": "vocab_de",
       "fields": {
@@ -1843,6 +1822,10 @@
     {
       "key": "kollidieren mit",
       "reason": "дубль группы kollidieren, дубль de:kollidieren"
+    },
+    {
+      "key": "in betracht kommen",
+      "reason": "дубль de:in-betracht-kommen"
     }
   ]
 }

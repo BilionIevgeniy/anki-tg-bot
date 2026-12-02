@@ -23,8 +23,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "dreh"
+      ]
     },
     {
       "externalId": "de:drehen",
@@ -43,8 +42,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "drehen"
+      ]
     },
     {
       "externalId": "de:sich-drehen-um",
@@ -64,8 +62,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "dreht sich um"
+      ]
     },
     {
       "externalId": "de:drüber",
@@ -73,7 +70,7 @@
       "fields": {
         "lemma": "drüber",
         "pos": "adv",
-        "translation": "поверх, сверху; об этом",
+        "translation": "сверху, поверх",
         "example": "Leg einfach ein halbtransparentes Overlay drüber, dann ist der Text besser lesbar.",
         "exampleTranslation": "Просто наложи сверху полупрозрачный оверлей — тогда текст будет лучше читаться.",
         "register": "umgs",
@@ -83,8 +80,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "drüber"
+      ]
     },
     {
       "externalId": "de:duft",
@@ -103,8 +99,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "duft"
+      ]
     },
     {
       "externalId": "de:vertrieb",
@@ -122,8 +117,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "durch den vertrieb"
+      ]
     },
     {
       "externalId": "de:durch-zufall",
@@ -140,8 +134,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "durch zufall"
+      ]
     },
     {
       "externalId": "de:durchatmen",
@@ -160,8 +153,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "durchatmen"
+      ]
     },
     {
       "externalId": "de:durchaus",
@@ -178,8 +170,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "durchaus"
+      ]
     },
     {
       "externalId": "de:durchdenken",
@@ -198,8 +189,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "durchdenken"
+      ]
     },
     {
       "externalId": "de:durchgreifen",
@@ -218,8 +208,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "durchgreifen"
+      ]
     },
     {
       "externalId": "de:durchhaltevermögen",
@@ -238,8 +227,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "durchhaltevermögen"
+      ]
     },
     {
       "externalId": "de:durchlaufen",
@@ -259,8 +247,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "durchlaufen"
+      ]
     },
     {
       "externalId": "de:durchreichen",
@@ -278,8 +265,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "durchreichen"
+      ]
     },
     {
       "externalId": "de:durchsichtig",
@@ -297,8 +283,7 @@
         "noji",
         "alltag",
         "adj"
-      ],
-      "_src": "durchsichtig"
+      ]
     },
     {
       "externalId": "de:durchsteigen",
@@ -318,8 +303,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "durchsteigen"
+      ]
     },
     {
       "externalId": "de:dämpfen",
@@ -330,7 +314,7 @@
         "translation": "смягчать, приглушать",
         "praeteritum": "dämpfte",
         "perfekt": "hat gedämpft",
-        "example": "Ich muss die Erwartungen des Kunden etwas dämpfen: Das Feature schaffen wir nicht bis Freitag.",
+        "example": "Ich muss die Erwartungen des Kunden etwas dämpfen: Das Feature schaffen wir bis Freitag nicht.",
         "exampleTranslation": "Мне придётся немного умерить ожидания клиента: эту фичу мы к пятнице не успеем.",
         "hint": "ожидания, звук, удар",
         "note": "в кулинарии: готовить на пару"
@@ -339,8 +323,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "dämpfen"
+      ]
     },
     {
       "externalId": "de:ebene",
@@ -360,8 +343,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "ebene"
+      ]
     },
     {
       "externalId": "de:ebenfalls",
@@ -378,8 +360,7 @@
         "noji",
         "alltag",
         "adv"
-      ],
-      "_src": "ebenfalls"
+      ]
     },
     {
       "externalId": "de:echtbetrieb",
@@ -397,8 +378,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "echtbetrieb"
+      ]
     },
     {
       "externalId": "de:echtzeitabgleich",
@@ -416,8 +396,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "echtzeitabgleich"
+      ]
     },
     {
       "externalId": "de:echtzeitanwendung",
@@ -435,8 +414,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "echtzeitanwendungen"
+      ]
     },
     {
       "externalId": "de:effizient",
@@ -453,8 +431,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "effizient sein"
+      ]
     },
     {
       "externalId": "de:effizienter-gestalten",
@@ -471,8 +448,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "effizienter zu gestalten"
+      ]
     },
     {
       "externalId": "de:effizienz",
@@ -491,8 +467,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "effizienz"
+      ]
     },
     {
       "externalId": "de:eigenständig",
@@ -503,14 +478,13 @@
         "translation": "самостоятельный, автономный",
         "example": "Im letzten Projekt habe ich Features eigenständig von der Planung bis zum Deployment umgesetzt.",
         "exampleTranslation": "В последнем проекте я самостоятельно реализовывал фичи от планирования до деплоя.",
-        "hint": "не selbstständig"
+        "hint": "без посторонней помощи (не selbstständig)"
       },
       "tags": [
         "noji",
         "bewerbung",
         "adj"
-      ],
-      "_src": "eigenständig"
+      ]
     },
     {
       "externalId": "de:sich-eignen-für",
@@ -530,8 +504,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "eignen für"
+      ]
     },
     {
       "externalId": "de:eilig",
@@ -549,8 +522,7 @@
         "noji",
         "alltag",
         "adj"
-      ],
-      "_src": "eilig"
+      ]
     },
     {
       "externalId": "de:ein-angebot-unterbreiten",
@@ -569,8 +541,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "ein angebot unterbreiten"
+      ]
     },
     {
       "externalId": "de:ein-auge-zudrücken",
@@ -589,8 +560,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "ein auge zudrücken"
+      ]
     },
     {
       "externalId": "de:ein-böses-erwachen-erleben",
@@ -606,8 +576,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "ein böses erwachen erleben"
+      ]
     },
     {
       "externalId": "de:haufen",
@@ -627,8 +596,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "ein haufen daten"
+      ]
     },
     {
       "externalId": "de:ein-update-geben",
@@ -646,8 +614,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "ein update geben"
+      ]
     },
     {
       "externalId": "de:ausblenden",
@@ -666,8 +633,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "ein- ausblenden"
+      ]
     },
     {
       "externalId": "de:einblenden",
@@ -686,8 +652,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:sich-einarbeiten",
@@ -707,8 +672,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "einarbeiten"
+      ]
     },
     {
       "externalId": "de:einbahnstraße",
@@ -719,16 +683,15 @@
         "plural": "die Einbahnstraßen",
         "pos": "noun",
         "translation": "улица с односторонним движением",
-        "example": "In der Bonner Altstadt sind viele Straßen Einbahnstraßen, deshalb fährt das Navi ständig im Kreis.",
-        "exampleTranslation": "В старом центре Бонна много улиц с односторонним движением, поэтому навигатор всё время водит по кругу.",
+        "example": "In der Bonner Altstadt gibt es viele Einbahnstraßen, deshalb schickt mich das Navi ständig im Kreis.",
+        "exampleTranslation": "В старом центре Бонна много улиц с односторонним движением, поэтому навигатор всё время гоняет меня по кругу.",
         "note": "«Einbahn» — австр. вариант; перен.: Kommunikation ist keine Einbahnstraße — общение должно быть двусторонним"
       },
       "tags": [
         "noji",
         "auto",
         "noun"
-      ],
-      "_src": "einbahn"
+      ]
     },
     {
       "externalId": "de:einbeziehen",
@@ -748,8 +711,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "einbeziehen"
+      ]
     },
     {
       "externalId": "de:einbinden-1",
@@ -769,8 +731,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "einbinden"
+      ]
     },
     {
       "externalId": "de:einbinden-2",
@@ -790,8 +751,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:einblick",
@@ -811,8 +771,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "einblick in etwas bekommen"
+      ]
     },
     {
       "externalId": "de:eine-entscheidung-fällen",
@@ -824,15 +783,14 @@
         "example": "Bis Ende des Sprints müssen wir eine Entscheidung über das State-Management fällen.",
         "exampleTranslation": "До конца спринта нам нужно принять решение по стейт-менеджменту.",
         "register": "formell",
-        "hint": "книжн. (не treffen)",
+        "hint": "весомое решение (≈ treffen)",
         "note": "fällte, hat gefällt; но: die Entscheidung ist gefallen (fallen) — решение принято"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "eine entscheidung fällen"
+      ]
     },
     {
       "externalId": "de:reklamieren",
@@ -851,8 +809,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "eine fehlerhafte lieferung reklamieren"
+      ]
     },
     {
       "externalId": "de:gründen",
@@ -870,8 +827,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "eine firma gründen"
+      ]
     },
     {
       "externalId": "de:maßnahmen-ergreifen",
@@ -888,8 +844,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "eine maßnahme ergreifen"
+      ]
     },
     {
       "externalId": "de:eine-umfrage-durchführen",
@@ -907,8 +862,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "eine umfrage unter jemandem durchführen"
+      ]
     },
     {
       "externalId": "de:verabredung",
@@ -928,8 +882,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "eine verabredung treffen"
+      ]
     },
     {
       "externalId": "de:eine-vereinbarung-treffen",
@@ -947,8 +900,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "eine vereinbarung mit jemandem treffen"
+      ]
     },
     {
       "externalId": "de:eine-änderung-vornehmen",
@@ -967,8 +919,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "eine veränderung treffen"
+      ]
     },
     {
       "externalId": "de:einen-antrag-stellen",
@@ -986,8 +937,7 @@
         "noji",
         "behörde",
         "phrase"
-      ],
-      "_src": "einen antrag auf etwas stellen"
+      ]
     },
     {
       "externalId": "de:einen-auftrag-erteilen",
@@ -995,9 +945,9 @@
       "fields": {
         "lemma": "einen Auftrag erteilen",
         "pos": "phrase",
-        "translation": "дать поручение, выдать заказ",
+        "translation": "поручить, отдать заказ",
         "example": "Die Stadt hat unserer Agentur den Auftrag für das neue Bürgerportal erteilt.",
-        "exampleTranslation": "Город поручил нашему агентству заказ на новый портал для граждан.",
+        "exampleTranslation": "Город отдал нашему агентству заказ на новый портал для граждан.",
         "register": "formell",
         "rektion": "jmdm. (Dat.)",
         "note": "erteilte, hat erteilt"
@@ -1006,8 +956,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "einen auftrag erteilen"
+      ]
     },
     {
       "externalId": "de:einen-beitrag-leisten",
@@ -1025,8 +974,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "einen beitrag zu etwas leisten"
+      ]
     },
     {
       "externalId": "de:einen-köpper-machen",
@@ -1044,8 +992,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "einen köpper machen"
+      ]
     },
     {
       "externalId": "de:nachweis",
@@ -1066,8 +1013,7 @@
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "einen nachweis verlangen"
+      ]
     },
     {
       "externalId": "de:nutzen-bringen",
@@ -1076,16 +1022,15 @@
         "lemma": "Nutzen bringen",
         "pos": "phrase",
         "translation": "приносить пользу",
-        "example": "Das Caching auf dem Server bringt uns einen riesigen Nutzen bei den Ladezeiten.",
-        "exampleTranslation": "Серверное кэширование даёт нам огромный выигрыш во времени загрузки.",
+        "example": "Das serverseitige Caching bringt bei den Ladezeiten einen riesigen Nutzen.",
+        "exampleTranslation": "Серверное кэширование даёт огромную пользу для времени загрузки.",
         "note": "brachte, hat gebracht; сущ. der Nutzen — см. de:der-nutzen"
       },
       "tags": [
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "einen riesigen nutzen bringen"
+      ]
     },
     {
       "externalId": "de:schlichten",
@@ -1104,8 +1049,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "einen streit schlichten"
+      ]
     },
     {
       "externalId": "de:einfließen",
@@ -1124,8 +1068,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "einfließen"
+      ]
     },
     {
       "externalId": "de:einfließen-lassen",
@@ -1134,8 +1077,8 @@
         "lemma": "etwas einfließen lassen",
         "pos": "phrase",
         "translation": "учесть, включить (опыт, идеи)",
-        "example": "In meine Bewerbung lasse ich auch Erfahrungen aus meinem Ingenieurstudium einfließen.",
-        "exampleTranslation": "В своё резюме я включаю и опыт, полученный в инженерном вузе.",
+        "example": "In mein Anschreiben lasse ich auch Erfahrungen aus meinem Ingenieurstudium einfließen.",
+        "exampleTranslation": "В сопроводительное письмо я включаю и опыт, полученный на инженерной учёбе.",
         "rektion": "in + Akk.",
         "note": "ließ einfließen, hat einfließen lassen; du lässt"
       },
@@ -1143,8 +1086,7 @@
         "noji",
         "bewerbung",
         "phrase"
-      ],
-      "_src": "einfließen lassen"
+      ]
     },
     {
       "externalId": "de:einfügen",
@@ -1164,8 +1106,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "einfügen"
+      ]
     },
     {
       "externalId": "de:eingabe",
@@ -1184,8 +1125,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "eingabe"
+      ]
     },
     {
       "externalId": "de:eingangs",
@@ -1202,8 +1142,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "eingangs"
+      ]
     },
     {
       "externalId": "de:eingehen",
@@ -1223,8 +1162,7 @@
         "noji",
         "geld",
         "verb"
-      ],
-      "_src": "eingehen"
+      ]
     },
     {
       "externalId": "de:eingehen-auf",
@@ -1244,8 +1182,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "eingehen auf"
+      ]
     },
     {
       "externalId": "de:einkringeln",
@@ -1264,8 +1201,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "eingekringelt"
+      ]
     },
     {
       "externalId": "de:eingreifen",
@@ -1285,8 +1221,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "eingreifen"
+      ]
     },
     {
       "externalId": "de:sich-eingrooven",
@@ -1305,8 +1240,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "eingrooven"
+      ]
     },
     {
       "externalId": "de:einhaltung",
@@ -1324,8 +1258,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "einhaltung"
+      ]
     },
     {
       "externalId": "de:einheitlich",
@@ -1341,8 +1274,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "einheitlich"
+      ]
     },
     {
       "externalId": "de:einholen-1",
@@ -1362,8 +1294,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "einholen"
+      ]
     },
     {
       "externalId": "de:einholen-2",
@@ -1382,8 +1313,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:einig",
@@ -1400,8 +1330,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "einig"
+      ]
     },
     {
       "externalId": "de:sich-einigen-auf",
@@ -1421,8 +1350,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "einigen auf"
+      ]
     },
     {
       "externalId": "de:einigung",
@@ -1434,15 +1362,14 @@
         "pos": "noun",
         "translation": "соглашение, компромисс",
         "example": "Bei den Tarifverhandlungen gibt es bisher keine Einigung.",
-        "exampleTranslation": "На переговорах о тарифах пока нет соглашения.",
+        "exampleTranslation": "На переговорах по коллективному договору пока нет соглашения.",
         "hint": "итог переговоров (не Vereinbarung)"
       },
       "tags": [
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "einigung"
+      ]
     },
     {
       "externalId": "de:sich-einlassen-auf",
@@ -1462,8 +1389,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "einlassen auf"
+      ]
     },
     {
       "externalId": "de:sich-einpendeln",
@@ -1482,8 +1408,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "einpendeln"
+      ]
     },
     {
       "externalId": "de:einplanen",
@@ -1501,8 +1426,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "einplanen"
+      ]
     },
     {
       "externalId": "de:einrichten-1",
@@ -1521,8 +1445,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "einrichten"
+      ]
     },
     {
       "externalId": "de:einrichten-2",
@@ -1541,8 +1464,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:einrichtung-1",
@@ -1554,15 +1476,14 @@
         "pos": "noun",
         "translation": "учреждение",
         "example": "Die Volkshochschule ist eine öffentliche Einrichtung und bietet günstige Deutschkurse an.",
-        "exampleTranslation": "Народный университет — государственное учреждение, там недорогие курсы немецкого.",
+        "exampleTranslation": "Народный университет — общественное учреждение, там недорогие курсы немецкого.",
         "hint": "организация (не Anstalt)"
       },
       "tags": [
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "einrichtung"
+      ]
     },
     {
       "externalId": "de:einrichtung-2",
@@ -1581,8 +1502,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:einräumen-1",
@@ -1602,8 +1522,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "einräumen"
+      ]
     },
     {
       "externalId": "de:einräumen-2",
@@ -1622,8 +1541,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:einrückung",
@@ -1641,8 +1559,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "einrückung"
+      ]
     },
     {
       "externalId": "de:einsatz",
@@ -1662,8 +1579,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "einsatz"
+      ]
     },
     {
       "externalId": "de:einsatzort",
@@ -1682,8 +1598,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "einsatzort"
+      ]
     },
     {
       "externalId": "de:einschließlich",
@@ -1701,8 +1616,7 @@
         "noji",
         "behörde",
         "other"
-      ],
-      "_src": "einschließlich"
+      ]
     },
     {
       "externalId": "de:einschreiten",
@@ -1722,8 +1636,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "einschreiten"
+      ]
     },
     {
       "externalId": "de:einschränkung",
@@ -1741,8 +1654,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "einschränkung"
+      ]
     },
     {
       "externalId": "de:einschätzen",
@@ -1761,8 +1673,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "einschätzen"
+      ]
     },
     {
       "externalId": "de:einschüchtern",
@@ -1780,34 +1691,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "einschüchtern"
-    }
-  ],
-  "_dropped": [
-    {
-      "key": "einen nachweis abgeben",
-      "reason": "дубль группы einen nachweis verlangen (слито в de:nachweis)"
-    },
-    {
-      "key": "einfluss",
-      "reason": "уже есть в колоде как de:einfluss-auf (der Einfluss, b03)"
-    },
-    {
-      "key": "einhalten",
-      "reason": "уже есть de:einhalten в пачке b05 (то же значение)"
-    },
-    {
-      "key": "ein gerät anschließen",
-      "reason": "уже есть de:anschließen в decks/de/0003-noji-b03.json (то же значение)"
-    },
-    {
-      "key": "eindringlich auf etwas bestehen",
-      "reason": "уже есть de:bestehen-auf в decks/de/0007-noji-b07.json (то же значение)"
-    },
-    {
-      "key": "ein projekt mit ideen bereichern",
-      "reason": "уже есть de:bereichern в пачке b08 (то же значение)"
+      ]
     }
   ]
 }

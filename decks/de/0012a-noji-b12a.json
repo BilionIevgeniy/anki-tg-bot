@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:es-reicht-nicht-aus",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "es reicht nicht aus",
+        "pos": "phrase",
+        "translation": "этого недостаточно",
+        "example": "Es reicht nicht aus, nur Unit-Tests zu schreiben – wir brauchen auch E2E-Tests.",
+        "exampleTranslation": "Недостаточно писать только юнит-тесты — нам нужны ещё и E2E-тесты.",
+        "note": "ausreichen — хватать, быть достаточным; «niemals» в этом обороте звучит неестественно"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:es-schadet-nie",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "es schadet nie",
+        "pos": "phrase",
+        "translation": "никогда не помешает",
+        "example": "Es schadet nie, vor dem Release noch ein Backup der Datenbank zu machen.",
+        "exampleTranslation": "Перед релизом никогда не помешает сделать ещё один бэкап базы данных.",
+        "note": "auch: Es kann nicht schaden, … zu …"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:es-scheint",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "es scheint",
+        "pos": "phrase",
+        "translation": "кажется, похоже",
+        "hint": "судя по признакам (≠ anscheinend)",
+        "example": "Es scheint, dass der Cache nach dem Deploy nicht geleert wurde.",
+        "exampleTranslation": "Похоже, после деплоя кэш не очистили.",
+        "note": "es scheint, dass … / es scheint, als ob … (+ Konj.)"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:es-wäre-hilfreich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "es wäre hilfreich",
+        "pos": "phrase",
+        "translation": "было бы полезно",
+        "example": "Es wäre hilfreich, wenn du mir die Logs zum Absturz schicken könntest.",
+        "exampleTranslation": "Было бы полезно, если бы ты прислал мне логи падения."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:etablieren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "etablieren",
+        "pos": "verb",
+        "translation": "внедрять, закреплять",
+        "hint": "чтобы прижилось надолго (≠ einführen)",
+        "praeteritum": "etablierte",
+        "perfekt": "hat etabliert",
+        "example": "Wir wollen im Team feste Regeln für Code-Reviews etablieren.",
+        "exampleTranslation": "Мы хотим закрепить в команде чёткие правила код-ревью.",
+        "note": "sich etablieren — утвердиться, закрепиться (на рынке)"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:etwas-am-laufen-halten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "etwas am Laufen halten",
+        "pos": "phrase",
+        "translation": "поддерживать в рабочем состоянии",
+        "praeteritum": "hielt am Laufen",
+        "perfekt": "hat am Laufen gehalten",
+        "example": "Es kostet viel Zeit, das alte jQuery-Projekt am Laufen zu halten.",
+        "exampleTranslation": "На то, чтобы поддерживать старый проект на jQuery в рабочем состоянии, уходит много времени.",
+        "note": "du hältst am Laufen"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:in-erfüllung-gehen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "in Erfüllung gehen",
+        "pos": "phrase",
+        "translation": "сбываться, исполняться",
+        "praeteritum": "ging in Erfüllung",
+        "perfekt": "ist in Erfüllung gegangen",
+        "example": "Mein Wunsch, als Entwickler in Deutschland zu arbeiten, ist endlich in Erfüllung gegangen.",
+        "exampleTranslation": "Моё желание работать разработчиком в Германии наконец сбылось.",
+        "note": "о мечте, желании; «etwas in Erfüllung gehen lassen» почти не употребляется — лучше: einen Wunsch erfüllen"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:in-gang-bringen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "etwas in Gang bringen",
+        "pos": "phrase",
+        "translation": "сдвинуть с места, запустить",
+        "praeteritum": "brachte in Gang",
+        "perfekt": "hat in Gang gebracht",
+        "example": "Der neue Teamlead hat die stockende Migration endlich wieder in Gang gebracht.",
+        "exampleTranslation": "Новый тимлид наконец снова сдвинул с места буксовавшую миграцию."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:ins-wanken-bringen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "etwas ins Wanken bringen",
+        "pos": "phrase",
+        "translation": "пошатнуть",
+        "praeteritum": "brachte ins Wanken",
+        "perfekt": "hat ins Wanken gebracht",
+        "example": "Das Datenleck hat das Vertrauen der Kunden ins Wanken gebracht.",
+        "exampleTranslation": "Утечка данных пошатнула доверие клиентов."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:in-betracht-kommen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "in Betracht kommen",
+        "pos": "phrase",
+        "translation": "рассматриваться как вариант, подходить",
+        "praeteritum": "kam in Betracht",
+        "perfekt": "ist in Betracht gekommen",
+        "example": "Für das neue Projekt kommen nur React oder Vue in Betracht.",
+        "exampleTranslation": "Для нового проекта в качестве вариантов рассматриваются только React или Vue.",
+        "note": "kommt nicht in Betracht — исключено, не вариант",
+        "hint": "о самом варианте (≠ in Betracht ziehen)"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ]
+    }
+  ]
+}
