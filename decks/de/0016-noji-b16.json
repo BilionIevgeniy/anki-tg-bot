@@ -1,0 +1,1768 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:nachfragen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nachfragen",
+        "pos": "verb",
+        "translation": "переспрашивать, уточнять",
+        "hint": "спросить ещё раз",
+        "rektion": "bei + Dat.",
+        "praeteritum": "fragte nach",
+        "perfekt": "hat nachgefragt",
+        "example": "Ich muss beim Support nachfragen, warum das Deployment hängt.",
+        "exampleTranslation": "Мне нужно уточнить у поддержки, почему завис деплой."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:nachhaltig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nachhaltig",
+        "pos": "adj",
+        "translation": "устойчивый, долгосрочный",
+        "example": "Wir brauchen eine nachhaltige Lösung statt eines schnellen Workarounds.",
+        "exampleTranslation": "Нам нужно долгосрочное решение, а не быстрый костыль.",
+        "hint": "надолго, экологично"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:nachher",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nachher",
+        "pos": "adv",
+        "translation": "потом, позже",
+        "hint": "≈ später, обычно в тот же день",
+        "example": "Lass uns das nachher nach dem Daily kurz besprechen.",
+        "exampleTranslation": "Давай коротко обсудим это потом, после дейли."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:nachlassen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nachlassen",
+        "pos": "verb",
+        "translation": "ослабевать, спадать",
+        "praeteritum": "ließ nach",
+        "perfekt": "hat nachgelassen",
+        "note": "du lässt nach",
+        "example": "Nach der Tablette haben die Kopfschmerzen endlich nachgelassen.",
+        "exampleTranslation": "После таблетки головная боль наконец отпустила."
+      },
+      "tags": [
+        "noji",
+        "arzt",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:nachlässig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nachlässig",
+        "pos": "adj",
+        "translation": "небрежный, халатный",
+        "example": "Beim Umgang mit Kundendaten darf man nicht nachlässig sein.",
+        "exampleTranslation": "С данными клиентов нельзя обращаться небрежно."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:nachrüsten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nachrüsten",
+        "pos": "verb",
+        "translation": "дооснащать, модернизировать",
+        "praeteritum": "rüstete nach",
+        "perfekt": "hat nachgerüstet",
+        "example": "Wir können den Server später mit mehr RAM nachrüsten.",
+        "exampleTranslation": "Позже мы можем дооснастить сервер дополнительной оперативной памятью."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:nachtrag",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Nachtrag",
+        "article": "der",
+        "plural": "die Nachträge",
+        "pos": "noun",
+        "translation": "дополнение, приписка",
+        "example": "Kleiner Nachtrag zu meiner Mail von gestern: Das Meeting beginnt erst um zehn.",
+        "exampleTranslation": "Небольшое дополнение к моему вчерашнему письму: встреча начнётся только в десять."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:nachwuchskraft",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Nachwuchskraft",
+        "article": "die",
+        "plural": "die Nachwuchskräfte",
+        "pos": "noun",
+        "translation": "молодой специалист",
+        "example": "Unser Team sucht eine Nachwuchskraft für das Frontend.",
+        "exampleTranslation": "Наша команда ищет молодого специалиста во фронтенд."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:nahelegen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nahelegen",
+        "pos": "verb",
+        "translation": "рекомендовать, советовать",
+        "hint": "мягко, но настойчиво",
+        "rektion": "jdm. etw. nahelegen",
+        "praeteritum": "legte nahe",
+        "perfekt": "hat nahegelegt",
+        "note": "также: наводить на мысль (Die Logs legen nahe, dass …)",
+        "example": "Der Teamlead hat mir nahegelegt, mehr Tests zu schreiben.",
+        "exampleTranslation": "Тимлид посоветовал мне писать больше тестов."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:naheliegend",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "naheliegend",
+        "pos": "adj",
+        "translation": "напрашивающийся, очевидный",
+        "hint": "первое, что приходит в голову",
+        "example": "Die naheliegende Lösung wäre, den State in die Parent-Komponente zu verschieben.",
+        "exampleTranslation": "Напрашивающееся решение — перенести стейт в родительский компонент."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:nahezu",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nahezu",
+        "pos": "adv",
+        "translation": "почти, практически",
+        "hint": "≈ fast, чуть книжнее",
+        "example": "Die Migration auf TypeScript ist nahezu abgeschlossen.",
+        "exampleTranslation": "Миграция на TypeScript практически завершена."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:rutschig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rutschig",
+        "pos": "adj",
+        "translation": "скользкий",
+        "example": "Nach dem Regen war der Weg zum Büro nass und rutschig.",
+        "exampleTranslation": "После дождя дорога к офису была мокрой и скользкой."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:nebelig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nebelig",
+        "pos": "adj",
+        "translation": "туманный",
+        "note": "auch: neblig",
+        "example": "Morgens ist es am Rhein oft nebelig, also fahr vorsichtig.",
+        "exampleTranslation": "По утрам на Рейне часто туман, так что езжай осторожно."
+      },
+      "tags": [
+        "noji",
+        "auto",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:neigung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Neigung",
+        "article": "die",
+        "plural": "die Neigungen",
+        "pos": "noun",
+        "translation": "склонность",
+        "hint": "черта характера",
+        "rektion": "zu + Dat.",
+        "note": "также: наклон (крыши, дороги)",
+        "example": "Ich habe die Neigung, meinen Code zehnmal zu überprüfen.",
+        "exampleTranslation": "У меня есть склонность проверять свой код по десять раз."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:zuweisen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "zuweisen",
+        "pos": "verb",
+        "translation": "назначать, поручать",
+        "hint": "тикет, задачу в Jira",
+        "rektion": "jdm. etw. zuweisen",
+        "praeteritum": "wies zu",
+        "perfekt": "hat zugewiesen",
+        "example": "Das Ticket wurde mir neu zugewiesen, weil die Kollegin krank ist.",
+        "exampleTranslation": "Тикет переназначили на меня, потому что коллега заболела."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:entwerfen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "entwerfen",
+        "pos": "verb",
+        "translation": "разрабатывать (макет), проектировать",
+        "hint": "дизайн, набросок",
+        "praeteritum": "entwarf",
+        "perfekt": "hat entworfen",
+        "note": "du entwirfst",
+        "example": "Unsere Designerin entwirft gerade ein neues Layout für die Startseite.",
+        "exampleTranslation": "Наш дизайнер сейчас разрабатывает новый макет главной страницы."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:neujustierung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Neujustierung",
+        "article": "die",
+        "plural": "die Neujustierungen",
+        "pos": "noun",
+        "translation": "перенастройка, корректировка",
+        "example": "Nach dem Kundenfeedback ist eine Neujustierung der Prioritäten nötig.",
+        "exampleTranslation": "После отзывов клиента нужно заново расставить приоритеты."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:nicht-wie-erhofft-ausfallen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nicht so ausfallen wie erhofft",
+        "pos": "phrase",
+        "translation": "получиться не так, как ожидалось",
+        "note": "ausfallen (fiel aus, ist ausgefallen) — о результате: получаться",
+        "example": "Die Testergebnisse sind leider nicht so ausgefallen wie erhofft.",
+        "exampleTranslation": "Результаты тестов, к сожалению, оказались не такими, как мы надеялись."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:nichtsdestotrotz",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "nichtsdestotrotz",
+        "pos": "adv",
+        "translation": "тем не менее, несмотря на это",
+        "example": "Das Projekt ist schwierig, nichtsdestotrotz schaffen wir den Release rechtzeitig.",
+        "exampleTranslation": "Проект сложный, но тем не менее мы успеем с релизом вовремя."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:niederlage",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Niederlage",
+        "article": "die",
+        "plural": "die Niederlagen",
+        "pos": "noun",
+        "translation": "поражение",
+        "hint": "в споре, матче, конкурсе",
+        "example": "Nach der Niederlage gegen Köln war die Stimmung im Stadion im Keller.",
+        "exampleTranslation": "После поражения от «Кёльна» настроение на стадионе было ниже плинтуса."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:notfalls",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "notfalls",
+        "pos": "adv",
+        "translation": "в крайнем случае",
+        "example": "Notfalls rollen wir auf die letzte stabile Version zurück.",
+        "exampleTranslation": "В крайнем случае откатимся на последнюю стабильную версию."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:vorrätig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "vorrätig",
+        "pos": "adj",
+        "translation": "имеющийся в наличии",
+        "hint": "на складе, в запасе",
+        "example": "Sind die Winterreifen in meiner Größe noch vorrätig?",
+        "exampleTranslation": "Зимние шины моего размера ещё есть в наличии?"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:obliegen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "obliegen",
+        "pos": "verb",
+        "translation": "входить в обязанности (кого-то)",
+        "rektion": "+ Dat.",
+        "praeteritum": "oblag",
+        "perfekt": "hat oblegen",
+        "register": "formell",
+        "example": "Die Wartung der Server obliegt unserem DevOps-Team.",
+        "exampleTranslation": "Обслуживание серверов — обязанность нашей DevOps-команды."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:offenbar",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "offenbar",
+        "pos": "adv",
+        "translation": "по-видимому, видимо",
+        "hint": "судя по всему",
+        "example": "Offenbar hat der letzte Patch das Problem nicht gelöst.",
+        "exampleTranslation": "По-видимому, последний патч не решил проблему."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:offensichtlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "offensichtlich",
+        "pos": "adj",
+        "translation": "очевидный, явный",
+        "hint": "видно невооружённым глазом",
+        "example": "Offensichtlich ist der Server überlastet, die Antwortzeiten liegen bei zehn Sekunden.",
+        "exampleTranslation": "Сервер явно перегружен: время ответа доходит до десяти секунд."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:ohnehin",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "ohnehin",
+        "pos": "adv",
+        "translation": "и так, всё равно",
+        "example": "Diese Änderungen müssen wir ohnehin machen, also lieber gleich jetzt.",
+        "exampleTranslation": "Эти изменения нам всё равно делать, так что лучше прямо сейчас.",
+        "hint": "≈ sowieso"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:ordnungsgemäß",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "ordnungsgemäß",
+        "pos": "adj",
+        "translation": "надлежащий, по всем правилам",
+        "hint": "как положено по предписаниям",
+        "register": "formell",
+        "example": "Die Steuererklärung wurde ordnungsgemäß beim Finanzamt eingereicht.",
+        "exampleTranslation": "Налоговая декларация была подана в налоговую надлежащим образом."
+      },
+      "tags": [
+        "noji",
+        "behörde",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:vernichten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "vernichten",
+        "pos": "verb",
+        "translation": "уничтожать",
+        "hint": "документы, данные — без остатка",
+        "praeteritum": "vernichtete",
+        "perfekt": "hat vernichtet",
+        "example": "Alte Festplatten mit Kundendaten müssen ordnungsgemäß vernichtet werden.",
+        "exampleTranslation": "Старые жёсткие диски с данными клиентов должны уничтожаться по правилам."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:sich-orientieren-an",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sich orientieren an",
+        "pos": "verb",
+        "translation": "ориентироваться на",
+        "rektion": "an + Dat.",
+        "praeteritum": "orientierte sich",
+        "perfekt": "hat sich orientiert",
+        "example": "Beim Design orientieren wir uns an den Material-Guidelines.",
+        "exampleTranslation": "В дизайне мы ориентируемся на гайдлайны Material."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:overfitting",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Overfitting",
+        "article": "das",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "переобучение (модели)",
+        "example": "Bei zu wenig Trainingsdaten droht schnell Overfitting.",
+        "exampleTranslation": "При слишком малом объёме обучающих данных быстро возникает переобучение."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:papperlapapp",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "papperlapapp",
+        "pos": "other",
+        "translation": "чепуха!, ерунда!",
+        "register": "umgs",
+        "example": "Papperlapapp, so ein kleiner Bug wirft doch nicht den ganzen Zeitplan über den Haufen!",
+        "exampleTranslation": "Ерунда, такой мелкий баг не сорвёт весь график!"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "other"
+      ]
+    },
+    {
+      "externalId": "de:passen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "passen",
+        "pos": "verb",
+        "translation": "подходить, устраивать",
+        "hint": "по времени, по размеру",
+        "praeteritum": "passte",
+        "perfekt": "hat gepasst",
+        "example": "Passt dir Montag um zehn für das Code-Review?",
+        "exampleTranslation": "Тебе подходит понедельник в десять для код-ревью?",
+        "rektion": "jdm. passen (Dat.)"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:passen-zu",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "passen zu",
+        "pos": "verb",
+        "translation": "подходить к, сочетаться с",
+        "hint": "сочетаться с чем-то",
+        "rektion": "zu + Dat.",
+        "praeteritum": "passte",
+        "perfekt": "hat gepasst",
+        "example": "Das neue Icon passt farblich nicht zu unserem Designsystem.",
+        "exampleTranslation": "Новая иконка по цвету не подходит к нашей дизайн-системе."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:pendeln",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "pendeln",
+        "pos": "verb",
+        "translation": "ездить на работу (из другого города)",
+        "praeteritum": "pendelte",
+        "perfekt": "ist gependelt",
+        "note": "hat gependelt — качаться (о маятнике)",
+        "example": "Ich pendle jeden Tag von Bonn nach Köln ins Büro.",
+        "exampleTranslation": "Я каждый день езжу из Бонна в Кёльн в офис."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:personalbeschaffung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Personalbeschaffung",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "подбор персонала, рекрутинг",
+        "example": "Die Personalbeschaffung läuft bei uns inzwischen fast nur über LinkedIn.",
+        "exampleTranslation": "Подбор персонала у нас теперь идёт почти только через LinkedIn."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:pfeifen-auf",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "pfeifen auf",
+        "pos": "verb",
+        "translation": "плевать на, забить на",
+        "rektion": "auf + Akk.",
+        "praeteritum": "pfiff",
+        "perfekt": "hat gepfiffen",
+        "register": "umgs",
+        "example": "Man kann nicht einfach auf die Coding-Standards pfeifen, nur um schneller zu releasen.",
+        "exampleTranslation": "Нельзя просто забить на стандарты кода, только чтобы быстрее зарелизить."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:pflegen-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "pflegen",
+        "pos": "verb",
+        "translation": "поддерживать, вести",
+        "hint": "в актуальном состоянии",
+        "praeteritum": "pflegte",
+        "perfekt": "hat gepflegt",
+        "example": "Es ist wichtig, sein GitHub-Profil regelmäßig zu pflegen.",
+        "exampleTranslation": "Важно регулярно поддерживать свой профиль на GitHub в актуальном состоянии."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:pflegen-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "pflegen",
+        "pos": "verb",
+        "translation": "ухаживать (за кем-то)",
+        "hint": "за больным",
+        "praeteritum": "pflegte",
+        "perfekt": "hat gepflegt",
+        "example": "Sie pflegt ihre kranke Mutter zu Hause.",
+        "exampleTranslation": "Она ухаживает за больной матерью дома."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:pflicht",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Pflicht",
+        "article": "die",
+        "plural": "die Pflichten",
+        "pos": "noun",
+        "translation": "обязанность, долг",
+        "hint": "то, что должен",
+        "example": "Zu meinen Pflichten gehört auch das Code-Review für die Juniors.",
+        "exampleTranslation": "В мои обязанности входит и код-ревью для джунов."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:pillepalle",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Pillepalle",
+        "article": "das",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "ерунда, пустяки",
+        "register": "umgs",
+        "example": "Wegen so einem Pillepalle musst du dir keine Sorgen machen.",
+        "exampleTranslation": "Из-за такой ерунды не стоит волноваться."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:plaudern",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "plaudern",
+        "pos": "verb",
+        "translation": "болтать, непринуждённо беседовать",
+        "hint": "о том о сём",
+        "praeteritum": "plauderte",
+        "perfekt": "hat geplaudert",
+        "example": "Vor dem Daily haben wir kurz über das Wochenende geplaudert.",
+        "exampleTranslation": "Перед дейли мы немного поболтали о выходных."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:plötzlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "plötzlich",
+        "pos": "adv",
+        "translation": "внезапно, вдруг",
+        "example": "Plötzlich wurde der Bildschirm schwarz und der Laptop startete neu.",
+        "exampleTranslation": "Внезапно экран погас, и ноутбук перезагрузился."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:praxisnah",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "praxisnah",
+        "pos": "adj",
+        "translation": "практико-ориентированный, приближённый к практике",
+        "example": "Der Workshop war sehr praxisnah: Wir haben direkt an echtem Code gearbeitet.",
+        "exampleTranslation": "Воркшоп был очень практическим: мы сразу работали с реальным кодом."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:pressen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "pressen",
+        "pos": "verb",
+        "translation": "втискивать, загонять (в рамки)",
+        "hint": "в схему, шаблон",
+        "rektion": "in + Akk.",
+        "praeteritum": "presste",
+        "perfekt": "hat gepresst",
+        "note": "буквально: прессовать, выжимать",
+        "example": "Bewerber wollen nicht in ein starres Schema gepresst werden.",
+        "exampleTranslation": "Кандидаты не хотят, чтобы их загоняли в жёсткую схему."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:priorisieren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "priorisieren",
+        "pos": "verb",
+        "translation": "расставлять приоритеты, приоритизировать",
+        "praeteritum": "priorisierte",
+        "perfekt": "hat priorisiert",
+        "example": "Wir müssen die Tickets für diesen Sprint priorisieren.",
+        "exampleTranslation": "Нам нужно расставить приоритеты по тикетам на этот спринт."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reichen-von-bis",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reichen von … bis …",
+        "pos": "phrase",
+        "translation": "простираться от … до …, охватывать",
+        "example": "Das Angebot der Volkshochschule reicht von Deutschkursen bis zu Programmierworkshops.",
+        "exampleTranslation": "Предложение народного университета охватывает всё — от курсов немецкого до воркшопов по программированию."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:fortführen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "fortführen",
+        "pos": "verb",
+        "translation": "продолжать (начатое)",
+        "hint": "дело, проект",
+        "praeteritum": "führte fort",
+        "perfekt": "hat fortgeführt",
+        "example": "Nach dem Bugfix-Sprint führen wir das Projekt wie geplant fort.",
+        "exampleTranslation": "После спринта багфиксов мы продолжим проект по плану."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:prägnant",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "prägnant",
+        "pos": "adj",
+        "translation": "лаконичный, ёмкий",
+        "example": "Dein Lebenslauf sollte kurz und prägnant sein.",
+        "exampleTranslation": "Твоё резюме должно быть кратким и ёмким."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:präventiv",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "präventiv",
+        "pos": "adj",
+        "translation": "превентивный, профилактический",
+        "example": "Wir setzen präventiv Monitoring ein, um Ausfälle früh zu erkennen.",
+        "exampleTranslation": "Мы превентивно используем мониторинг, чтобы рано замечать сбои."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:quetschen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "quetschen",
+        "pos": "verb",
+        "translation": "втискивать, впихивать",
+        "hint": "в тесное место, в сроки",
+        "praeteritum": "quetschte",
+        "perfekt": "hat gequetscht",
+        "note": "также: прищемить (sich den Finger quetschen)",
+        "register": "umgs",
+        "example": "Wir können nicht noch drei Features in diesen Sprint quetschen.",
+        "exampleTranslation": "Мы не можем впихнуть в этот спринт ещё три фичи."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:rahmen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rahmen",
+        "pos": "verb",
+        "translation": "вставлять в рамку",
+        "praeteritum": "rahmte",
+        "perfekt": "hat gerahmt",
+        "note": "чаще: einrahmen",
+        "example": "Wir haben unser Hochzeitsfoto rahmen lassen.",
+        "exampleTranslation": "Мы отдали наше свадебное фото оформить в рамку."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:rankommen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rankommen",
+        "pos": "verb",
+        "translation": "добраться до, дотянуться",
+        "rektion": "an + Akk.",
+        "praeteritum": "kam ran",
+        "perfekt": "ist rangekommen",
+        "register": "umgs",
+        "example": "Ohne Admin-Rechte komme ich nicht an die Logs ran.",
+        "exampleTranslation": "Без прав администратора я не могу добраться до логов."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:rasant",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rasant",
+        "pos": "adj",
+        "translation": "стремительный",
+        "example": "KI-Tools entwickeln sich rasant weiter.",
+        "exampleTranslation": "ИИ-инструменты стремительно развиваются."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:rasch",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rasch",
+        "pos": "adj",
+        "translation": "быстрый, скорый",
+        "hint": "≈ schnell, книжнее",
+        "example": "Wir brauchen eine rasche Lösung, der Kunde wartet.",
+        "exampleTranslation": "Нам нужно быстрое решение, клиент ждёт."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:ranzoomen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "ranzoomen",
+        "pos": "verb",
+        "translation": "приближать (зумом)",
+        "praeteritum": "zoomte ran",
+        "perfekt": "hat rangezoomt",
+        "register": "umgs",
+        "example": "Zoom mal ran, ich kann die Fehlermeldung nicht lesen.",
+        "exampleTranslation": "Приблизь, я не могу прочитать сообщение об ошибке."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:rauszoomen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rauszoomen",
+        "pos": "verb",
+        "translation": "отдалять (зумом)",
+        "praeteritum": "zoomte raus",
+        "perfekt": "hat rausgezoomt",
+        "register": "umgs",
+        "example": "Zoom ein bisschen raus, damit wir das ganze Diagramm sehen.",
+        "exampleTranslation": "Отдали немного, чтобы мы видели всю диаграмму."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:löschen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "löschen",
+        "pos": "verb",
+        "translation": "удалять, стирать",
+        "hint": "данные, файл",
+        "praeteritum": "löschte",
+        "perfekt": "hat gelöscht",
+        "note": "разг. вариант: rauslöschen; также: тушить (огонь)",
+        "example": "Wer hat den Feature-Branch gelöscht?",
+        "exampleTranslation": "Кто удалил фича-ветку?"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:rauskommen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rauskommen",
+        "pos": "verb",
+        "translation": "получиться (в итоге)",
+        "hint": "dabei rauskommen",
+        "praeteritum": "kam raus",
+        "perfekt": "ist rausgekommen",
+        "register": "umgs",
+        "note": "также: выходить (наружу; о релизе)",
+        "example": "Bei dem langen Meeting ist am Ende nichts rausgekommen.",
+        "exampleTranslation": "Из этой долгой встречи в итоге ничего не вышло."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:rausschmeißen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rausschmeißen",
+        "pos": "verb",
+        "translation": "выкидывать, выбрасывать",
+        "praeteritum": "schmiss raus",
+        "perfekt": "hat rausgeschmissen",
+        "register": "umgs",
+        "example": "Lass uns die ungenutzten Dependencies rausschmeißen.",
+        "exampleTranslation": "Давай выкинем неиспользуемые зависимости.",
+        "note": "также: выгонять (с работы, из квартиры)"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reaktion",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Reaktion",
+        "article": "die",
+        "plural": "die Reaktionen",
+        "pos": "noun",
+        "translation": "реакция",
+        "rektion": "auf + Akk.",
+        "example": "Die Reaktionen der Nutzer auf das neue Feature waren überwiegend positiv.",
+        "exampleTranslation": "Реакция пользователей на новую фичу была в основном положительной."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:recht-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Recht",
+        "article": "das",
+        "plural": "die Rechte",
+        "pos": "noun",
+        "translation": "право",
+        "hint": "на что-то",
+        "rektion": "auf + Akk.",
+        "example": "Bei mehr als sechs Stunden Arbeit hat man ein Recht auf mindestens 30 Minuten Pause.",
+        "exampleTranslation": "Если работаешь больше шести часов, у тебя есть право минимум на 30 минут перерыва."
+      },
+      "tags": [
+        "noji",
+        "behörde",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:recht-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "recht",
+        "pos": "adv",
+        "translation": "довольно, весьма",
+        "hint": "≈ ziemlich",
+        "example": "Das Feedback im Code-Review war recht krass, aber fair.",
+        "exampleTranslation": "Отзыв на код-ревью был довольно жёстким, но справедливым."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:rechtfertigen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rechtfertigen",
+        "pos": "verb",
+        "translation": "оправдывать, обосновывать",
+        "praeteritum": "rechtfertigte",
+        "perfekt": "hat gerechtfertigt",
+        "example": "Du musst nicht jeden Fehler vor dem Team rechtfertigen.",
+        "exampleTranslation": "Ты не обязан оправдывать перед командой каждую ошибку."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reden",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reden",
+        "pos": "verb",
+        "translation": "говорить, разговаривать",
+        "hint": "с кем-то о чём-то",
+        "rektion": "mit + Dat.; über + Akk.",
+        "praeteritum": "redete",
+        "perfekt": "hat geredet",
+        "example": "Ich rede morgen mit dem Teamlead über die Gehaltserhöhung.",
+        "exampleTranslation": "Завтра я поговорю с тимлидом о повышении зарплаты."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reichen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reichen",
+        "pos": "verb",
+        "translation": "подавать, протягивать",
+        "hint": "руку, предмет",
+        "praeteritum": "reichte",
+        "perfekt": "hat gereicht",
+        "note": "также: хватать (Das reicht! — Хватит!)",
+        "example": "Kannst du mir mal das Ladekabel reichen?",
+        "exampleTranslation": "Можешь подать мне зарядку?"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reihenfolge",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Reihenfolge",
+        "article": "die",
+        "plural": "die Reihenfolgen",
+        "pos": "noun",
+        "translation": "порядок, последовательность",
+        "example": "Die Reihenfolge der Middleware ist hier entscheidend.",
+        "exampleTranslation": "Порядок middleware здесь имеет решающее значение."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:rein-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rein",
+        "pos": "adj",
+        "translation": "чистый",
+        "hint": "без примесей",
+        "example": "Das ist reines JavaScript, ganz ohne Framework.",
+        "exampleTranslation": "Это чистый JavaScript, совсем без фреймворка."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:rein-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rein",
+        "pos": "adv",
+        "translation": "внутрь",
+        "hint": "направление (= herein/hinein)",
+        "register": "umgs",
+        "example": "Komm rein, die Tür ist offen!",
+        "exampleTranslation": "Заходи, дверь открыта!"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:rein-hypothetisch",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rein hypothetisch",
+        "pos": "phrase",
+        "translation": "чисто гипотетически",
+        "example": "Rein hypothetisch: Was wäre, wenn wir auf ein anderes Framework wechseln?",
+        "exampleTranslation": "Чисто гипотетически: что, если мы перейдём на другой фреймворк?"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:reinziehen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reinziehen",
+        "pos": "verb",
+        "translation": "втягивать (во что-то)",
+        "hint": "в конфликт",
+        "rektion": "in + Akk.",
+        "praeteritum": "zog rein",
+        "perfekt": "hat reingezogen",
+        "register": "umgs",
+        "example": "Zieh mich bitte nicht in euren Streit rein.",
+        "exampleTranslation": "Пожалуйста, не втягивай меня в ваш спор."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reinigen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reinigen",
+        "pos": "verb",
+        "translation": "чистить, очищать",
+        "hint": "тщательно, ≠ putzen",
+        "praeteritum": "reinigte",
+        "perfekt": "hat gereinigt",
+        "example": "Wie reinige ich die Tastatur meines MacBooks am besten?",
+        "exampleTranslation": "Как лучше всего почистить клавиатуру моего MacBook?"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reinrennen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reinrennen",
+        "pos": "verb",
+        "translation": "влететь, нарваться",
+        "hint": "в проблему",
+        "rektion": "in + Akk.",
+        "praeteritum": "rannte rein",
+        "perfekt": "ist reingerannt",
+        "register": "umgs",
+        "example": "Mit dem Update sind wir direkt in ein großes Problem reingerannt.",
+        "exampleTranslation": "С этим обновлением мы сразу нарвались на большую проблему."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reinschmeißen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reinschmeißen",
+        "pos": "verb",
+        "translation": "закинуть, вкинуть",
+        "praeteritum": "schmiss rein",
+        "perfekt": "hat reingeschmissen",
+        "register": "umgs",
+        "example": "Schmeiß die Config-Datei einfach in den Root-Ordner rein.",
+        "exampleTranslation": "Просто закинь конфиг в корневую папку."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reinschreiben",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reinschreiben",
+        "pos": "verb",
+        "translation": "вписывать",
+        "praeteritum": "schrieb rein",
+        "perfekt": "hat reingeschrieben",
+        "register": "umgs",
+        "example": "Schreib deinen Namen in die Liste für die Weihnachtsfeier rein.",
+        "exampleTranslation": "Впиши своё имя в список на рождественский корпоратив."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reizen-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reizen",
+        "pos": "verb",
+        "translation": "привлекать, манить",
+        "hint": "о задаче, предложении",
+        "praeteritum": "reizte",
+        "perfekt": "hat gereizt",
+        "example": "Die Stelle reizt mich, weil ich dort mit Next.js arbeiten könnte.",
+        "exampleTranslation": "Эта вакансия меня привлекает, потому что там я мог бы работать с Next.js."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reizen-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "reizen",
+        "pos": "verb",
+        "translation": "раздражать",
+        "hint": "глаза, кожу",
+        "praeteritum": "reizte",
+        "perfekt": "hat gereizt",
+        "example": "Der Rauch reizt meine Augen.",
+        "exampleTranslation": "Дым раздражает мне глаза."
+      },
+      "tags": [
+        "noji",
+        "arzt",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:retten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "retten",
+        "pos": "verb",
+        "translation": "спасать",
+        "rektion": "vor + Dat.",
+        "praeteritum": "rettete",
+        "perfekt": "hat gerettet",
+        "example": "Das Backup hat uns vor dem kompletten Datenverlust gerettet.",
+        "exampleTranslation": "Бэкап спас нас от полной потери данных."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:reue",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Reue",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "раскаяние",
+        "hint": "за проступок",
+        "example": "Er zeigte keine Reue, obwohl er die Produktionsdatenbank gelöscht hatte.",
+        "exampleTranslation": "Он не выказал никакого раскаяния, хотя удалил продакшн-базу."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:richten-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "richten",
+        "pos": "verb",
+        "translation": "направлять",
+        "hint": "внимание, взгляд",
+        "rektion": "auf + Akk.",
+        "praeteritum": "richtete",
+        "perfekt": "hat gerichtet",
+        "example": "Bitte richten Sie Ihre Aufmerksamkeit auf den Bildschirm.",
+        "exampleTranslation": "Пожалуйста, обратите внимание на экран."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:richten-über",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "richten über",
+        "pos": "verb",
+        "translation": "судить, осуждать",
+        "rektion": "über + Akk.",
+        "praeteritum": "richtete",
+        "perfekt": "hat gerichtet",
+        "note": "книжн.",
+        "example": "Ich will nicht über ihn richten, jeder macht mal einen Fehler.",
+        "exampleTranslation": "Не хочу его осуждать: каждый иногда ошибается."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:sich-richten-nach",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sich richten nach",
+        "pos": "verb",
+        "translation": "зависеть от, определяться",
+        "rektion": "nach + Dat.",
+        "praeteritum": "richtete sich",
+        "perfekt": "hat sich gerichtet",
+        "note": "также: подстраиваться под кого-то",
+        "example": "Der Preis richtet sich nach der Anzahl der Nutzer.",
+        "exampleTranslation": "Цена зависит от количества пользователей."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:riechen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "riechen",
+        "pos": "verb",
+        "translation": "пахнуть",
+        "rektion": "nach + Dat.",
+        "praeteritum": "roch",
+        "perfekt": "hat gerochen",
+        "example": "In der Büroküche riecht es nach frischem Kaffee.",
+        "exampleTranslation": "На офисной кухне пахнет свежим кофе.",
+        "note": "также: нюхать (an + Dat.)"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:riesig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "riesig",
+        "pos": "adj",
+        "translation": "огромный",
+        "example": "Dieser Datensatz ist riesig, wir brauchen mehr Speicher.",
+        "exampleTranslation": "Этот датасет огромный, нам нужно больше памяти."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:rollladen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Rollladen",
+        "article": "der",
+        "plural": "die Rollläden",
+        "pos": "noun",
+        "translation": "рольставни",
+        "example": "Abends lasse ich im Schlafzimmer den Rollladen runter.",
+        "exampleTranslation": "Вечером я опускаю рольставни в спальне.",
+        "hint": "≠ die Jalousie (жалюзи)"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:rotierend",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rotierend",
+        "pos": "adj",
+        "translation": "поочерёдно, по ротации",
+        "example": "Die Moderation des Dailys wird im Team rotierend vergeben.",
+        "exampleTranslation": "Ведение дейли в команде распределяется по очереди."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:rummelplatz",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Rummelplatz",
+        "article": "der",
+        "plural": "die Rummelplätze",
+        "pos": "noun",
+        "translation": "ярмарка с аттракционами",
+        "note": "в NRW чаще: die Kirmes",
+        "example": "Am Wochenende gehen wir mit den Kindern auf den Rummelplatz.",
+        "exampleTranslation": "На выходных мы пойдём с детьми на ярмарку с аттракционами."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:rumziehen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rumziehen",
+        "pos": "verb",
+        "translation": "таскать туда-сюда, перетаскивать",
+        "praeteritum": "zog rum",
+        "perfekt": "hat rumgezogen",
+        "register": "umgs",
+        "note": "ist rumgezogen — шататься, кочевать",
+        "example": "Im Dashboard kannst du die Widgets einfach mit der Maus rumziehen.",
+        "exampleTranslation": "В дашборде можно просто перетаскивать виджеты мышкой."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:runtermachen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "runtermachen",
+        "pos": "verb",
+        "translation": "разносить, унижать",
+        "hint": "грубо критиковать",
+        "praeteritum": "machte runter",
+        "perfekt": "hat runtergemacht",
+        "register": "umgs",
+        "example": "Der Chef hat ihn vor dem ganzen Team runtergemacht.",
+        "exampleTranslation": "Начальник разнёс его перед всей командой."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:rutschfest",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rutschfest",
+        "pos": "adj",
+        "translation": "нескользящий",
+        "example": "Die Fußmatten im Auto haben eine rutschfeste Unterseite.",
+        "exampleTranslation": "У ковриков в машине нескользящая нижняя сторона."
+      },
+      "tags": [
+        "noji",
+        "auto",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:rückerstattung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Rückerstattung",
+        "article": "die",
+        "plural": "die Rückerstattungen",
+        "pos": "noun",
+        "translation": "возврат (денег)",
+        "hint": "деньги назад",
+        "example": "Für die stornierte Bestellung bekomme ich eine Rückerstattung von 50 Euro.",
+        "exampleTranslation": "За отменённый заказ мне вернут 50 евро."
+      },
+      "tags": [
+        "noji",
+        "geld",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:rückgang",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Rückgang",
+        "article": "der",
+        "plural": "die Rückgänge",
+        "pos": "noun",
+        "translation": "спад, снижение",
+        "example": "Seit dem Update gibt es einen deutlichen Rückgang der aktiven Nutzer.",
+        "exampleTranslation": "После обновления заметно снизилось число активных пользователей."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:rückgängig-machen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "rückgängig machen",
+        "pos": "phrase",
+        "translation": "отменять (действие)",
+        "hint": "откатить, Strg+Z",
+        "note": "machte rückgängig, hat rückgängig gemacht",
+        "example": "Mit Strg+Z kannst du die letzte Änderung rückgängig machen.",
+        "exampleTranslation": "Сочетанием Ctrl+Z можно отменить последнее изменение."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:rücknahme",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Rücknahme",
+        "article": "die",
+        "plural": "die Rücknahmen",
+        "pos": "noun",
+        "translation": "приём обратно (товара)",
+        "hint": "со стороны продавца, ≠ Rückgabe",
+        "example": "Der Händler hat die Rücknahme des defekten Monitors abgelehnt.",
+        "exampleTranslation": "Продавец отказался принять обратно бракованный монитор.",
+        "note": "также: отзыв (заявления, жалобы)"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:rücksprache",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Rücksprache",
+        "article": "die",
+        "plural": "die Rücksprachen",
+        "pos": "noun",
+        "translation": "согласование, консультация",
+        "hint": "nach Rücksprache mit",
+        "register": "formell",
+        "example": "Nach Rücksprache mit dem Teamlead habe ich das Ticket geschlossen.",
+        "exampleTranslation": "Согласовав с тимлидом, я закрыл тикет."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:sachleistung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Sachleistung",
+        "article": "die",
+        "plural": "die Sachleistungen",
+        "pos": "noun",
+        "translation": "услуга в натуральной форме",
+        "register": "formell",
+        "example": "Die Krankenkasse übernimmt die Behandlung als Sachleistung.",
+        "exampleTranslation": "Больничная касса оплачивает лечение как услугу в натуральной форме.",
+        "hint": "не деньгами"
+      },
+      "tags": [
+        "noji",
+        "arzt",
+        "behörde",
+        "noun"
+      ]
+    }
+  ]
+}

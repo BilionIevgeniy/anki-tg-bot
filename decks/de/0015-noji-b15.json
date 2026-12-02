@@ -14,17 +14,16 @@
         "plural": "die Kompetenzen",
         "pos": "noun",
         "translation": "полномочия, компетенция",
-        "example": "Die Produktionsserver umzukonfigurieren liegt nicht in meiner Kompetenz – frag bitte den Teamlead.",
+        "example": "Die Produktionsserver umzukonfigurieren fällt nicht in meine Kompetenz – frag bitte den Teamlead.",
         "exampleTranslation": "Перенастраивать продакшн-серверы не входит в мои полномочия — спроси, пожалуйста, тимлида.",
-        "hint": "по должности, а не навык",
+        "hint": "по должности; ≠ Zuständigkeit",
         "note": "Во мн. ч. часто «навыки»: fachliche Kompetenzen"
       },
       "tags": [
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "kompetenzen"
+      ]
     },
     {
       "externalId": "de:komprimieren",
@@ -42,8 +41,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "komprimieren"
+      ]
     },
     {
       "externalId": "de:konsequent",
@@ -55,14 +53,13 @@
         "example": "Im Kurs habe ich konsequent alle Aufgaben umgesetzt, auch die freiwilligen.",
         "exampleTranslation": "На курсе я последовательно выполнял все задания, даже необязательные.",
         "hint": "без отступлений от линии",
-        "falseFriend": "≠ «консеквентный»; Konsequenz — ещё и «последовательность»"
+        "note": "die Konsequenz — также «последовательность»"
       },
       "tags": [
         "noji",
         "bewerbung",
         "adj"
-      ],
-      "_src": "konsequent"
+      ]
     },
     {
       "externalId": "de:konsequenz",
@@ -82,8 +79,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "konsequenz"
+      ]
     },
     {
       "externalId": "de:konsistent",
@@ -100,8 +96,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "konsistent"
+      ]
     },
     {
       "externalId": "de:konzentration-auf",
@@ -120,8 +115,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "konzentration auf"
+      ]
     },
     {
       "externalId": "de:sich-konzentrieren-auf",
@@ -140,8 +134,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "konzentrieren auf"
+      ]
     },
     {
       "externalId": "de:kostenpflichtig",
@@ -160,8 +153,7 @@
         "alltag",
         "geld",
         "adj"
-      ],
-      "_src": "kostenpflichtig"
+      ]
     },
     {
       "externalId": "de:kreieren",
@@ -174,14 +166,13 @@
         "perfekt": "hat kreiert",
         "example": "Unsere Designerin hat für das Onboarding ein komplett neues UI kreiert.",
         "exampleTranslation": "Наш дизайнер создала для онбординга совершенно новый UI.",
-        "hint": "творчески; ≠ erstellen"
+        "hint": "≠ erstellen"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "kreieren"
+      ]
     },
     {
       "externalId": "de:kurzfristig-einstellen",
@@ -190,8 +181,8 @@
         "lemma": "kurzfristig einstellen",
         "pos": "phrase",
         "translation": "срочно нанять",
-        "example": "Wegen des Ausfalls mussten wir kurzfristig einen externen Entwickler einstellen.",
-        "exampleTranslation": "Из-за выбывания сотрудника нам пришлось срочно нанять внешнего разработчика.",
+        "example": "Weil zwei Kollegen gekündigt haben, mussten wir kurzfristig einen neuen Entwickler einstellen.",
+        "exampleTranslation": "Из-за того что двое коллег уволились, нам пришлось срочно нанять нового разработчика.",
         "praeteritum": "stellte ein",
         "perfekt": "hat eingestellt",
         "note": "kurzfristig = в сжатые сроки / внезапно (не «временно»); einstellen здесь = нанимать"
@@ -200,8 +191,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "kurzfristig einstellen"
+      ]
     },
     {
       "externalId": "de:kurzlebig",
@@ -217,8 +207,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "kurzlebig"
+      ]
     },
     {
       "externalId": "de:kämpfen-gegen",
@@ -238,8 +227,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "kämpfen gegen"
+      ]
     },
     {
       "externalId": "de:können-sie-nicht-noch-schnell",
@@ -257,8 +245,7 @@
         "it",
         "office",
         "phrase"
-      ],
-      "_src": "können sie nicht"
+      ]
     },
     {
       "externalId": "de:küche-ab-und-aufbauen",
@@ -267,8 +254,8 @@
         "lemma": "eine Küche ab- und aufbauen",
         "pos": "phrase",
         "translation": "разобрать и собрать кухню",
-        "example": "Beim Umzug hat uns ein Monteur die Küche ab- und in der neuen Wohnung wieder aufgebaut.",
-        "exampleTranslation": "При переезде монтажник разобрал нашу кухню и снова собрал её в новой квартире.",
+        "example": "Für den Umzug haben wir einen Monteur bestellt, der die Küche ab- und wieder aufbaut.",
+        "exampleTranslation": "Для переезда мы заказали монтажника, который разберёт и снова соберёт кухню.",
         "praeteritum": "baute ab / baute auf",
         "perfekt": "hat ab- und aufgebaut",
         "note": "В Германии кухню часто забирают с собой при переезде"
@@ -277,8 +264,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "küchen ab- und aufbauen"
+      ]
     },
     {
       "externalId": "de:ladebalken",
@@ -296,8 +282,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "ladebalken"
+      ]
     },
     {
       "externalId": "de:lahmlegen",
@@ -315,8 +300,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "lahmlegen"
+      ]
     },
     {
       "externalId": "de:lampenfieber",
@@ -334,8 +318,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "lampenfieber"
+      ]
     },
     {
       "externalId": "de:laufende-anwendung",
@@ -351,8 +334,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "laufende anwendung"
+      ]
     },
     {
       "externalId": "de:laufzeit",
@@ -373,8 +355,7 @@
         "alltag",
         "geld",
         "noun"
-      ],
-      "_src": "laufzeit"
+      ]
     },
     {
       "externalId": "de:leaken",
@@ -385,7 +366,7 @@
         "translation": "сливать (данные, информацию)",
         "praeteritum": "leakte",
         "perfekt": "hat geleakt",
-        "example": "Jemand hat die Kundendaten im Netz geleakt.",
+        "example": "Jemand hat die Kundendaten ins Netz geleakt.",
         "exampleTranslation": "Кто-то слил данные клиентов в сеть.",
         "register": "umgs"
       },
@@ -393,8 +374,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "leaken"
+      ]
     },
     {
       "externalId": "de:lebendig",
@@ -412,8 +392,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "lebendig"
+      ]
     },
     {
       "externalId": "de:lediglich",
@@ -430,8 +409,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "lediglich"
+      ]
     },
     {
       "externalId": "de:sich-lehnen",
@@ -451,8 +429,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "lehnen"
+      ]
     },
     {
       "externalId": "de:leiden-unter",
@@ -464,7 +441,7 @@
         "praeteritum": "litt",
         "perfekt": "hat gelitten",
         "example": "Die Codequalität darf nicht unter dem Zeitdruck leiden.",
-        "exampleTranslation": "Качество кода не должно страдать от нехватки времени.",
+        "exampleTranslation": "Качество кода не должно страдать из-за спешки.",
         "rektion": "unter + Dat.",
         "hint": "от условий; ≠ an + Dat. (болезнью)",
         "note": "Präteritum: ich litt, wir litten"
@@ -473,8 +450,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "leiden"
+      ]
     },
     {
       "externalId": "de:sich-leisten",
@@ -495,8 +471,7 @@
         "geld",
         "alltag",
         "verb"
-      ],
-      "_src": "leisten"
+      ]
     },
     {
       "externalId": "de:leistung-1",
@@ -515,8 +490,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "leistung"
+      ]
     },
     {
       "externalId": "de:leistung-2",
@@ -537,8 +511,7 @@
         "behörde",
         "geld",
         "noun"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:leistung-erbringen",
@@ -557,8 +530,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "leistung erbringen"
+      ]
     },
     {
       "externalId": "de:leistungsbereich",
@@ -576,8 +548,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "leistungsbereich"
+      ]
     },
     {
       "externalId": "de:leistungsnachweis",
@@ -596,8 +567,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "leistungsnachweis"
+      ]
     },
     {
       "externalId": "de:lenkrad",
@@ -615,8 +585,7 @@
         "noji",
         "auto",
         "noun"
-      ],
-      "_src": "lenkrad"
+      ]
     },
     {
       "externalId": "de:lerninhalt",
@@ -636,8 +605,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "lerninhalte"
+      ]
     },
     {
       "externalId": "de:lernstoff",
@@ -656,8 +624,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "lernstoff"
+      ]
     },
     {
       "externalId": "de:letztendlich",
@@ -674,8 +641,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "letztendlich"
+      ]
     },
     {
       "externalId": "de:leugnen",
@@ -688,14 +654,13 @@
         "perfekt": "hat geleugnet",
         "example": "Er hat nicht geleugnet, dass der Bug aus seinem Commit kam.",
         "exampleTranslation": "Он не стал отрицать, что баг пришёл из его коммита.",
-        "hint": "вину, факт; ≠ bestreiten"
+        "hint": "≠ bestreiten"
       },
       "tags": [
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "leugnen"
+      ]
     },
     {
       "externalId": "de:lieferengpass",
@@ -713,8 +678,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "lieferengpass"
+      ]
     },
     {
       "externalId": "de:lieferfrist-einhalten",
@@ -733,8 +697,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "lieferfrist einhalten"
+      ]
     },
     {
       "externalId": "de:lieferschein",
@@ -753,8 +716,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "lieferschein"
+      ]
     },
     {
       "externalId": "de:liegen-in",
@@ -775,8 +737,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "liegen"
+      ]
     },
     {
       "externalId": "de:liegen-an",
@@ -784,21 +745,20 @@
       "fields": {
         "lemma": "liegen",
         "pos": "verb",
-        "translation": "зависеть от; быть из-за",
+        "translation": "быть из-за, объясняться (чем-то)",
         "praeteritum": "lag",
         "perfekt": "hat gelegen",
         "example": "Das Problem liegt an der schlechten Internetverbindung, nicht am Code.",
         "exampleTranslation": "Проблема из-за плохого интернет-соединения, а не из-за кода.",
         "rektion": "an + Dat.",
         "hint": "причина; ≠ liegen in (суть)",
-        "note": "Woran liegt das? — В чём причина?"
+        "note": "Woran liegt das? — В чём причина? Es liegt an dir. — Зависит от тебя."
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "liegen an"
+      ]
     },
     {
       "externalId": "de:lindern",
@@ -816,8 +776,7 @@
         "noji",
         "arzt",
         "verb"
-      ],
-      "_src": "lindern"
+      ]
     },
     {
       "externalId": "de:linse-1",
@@ -837,8 +796,7 @@
         "essen",
         "alltag",
         "noun"
-      ],
-      "_src": "linsen"
+      ]
     },
     {
       "externalId": "de:linse-2",
@@ -857,8 +815,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:loslassen",
@@ -877,8 +834,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "loslassen"
+      ]
     },
     {
       "externalId": "de:loslegen",
@@ -897,8 +853,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "loslegen"
+      ]
     },
     {
       "externalId": "de:loswerden",
@@ -917,8 +872,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "loswerden"
+      ]
     },
     {
       "externalId": "de:lästern",
@@ -938,8 +892,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "lästern"
+      ]
     },
     {
       "externalId": "de:lästig",
@@ -955,8 +908,7 @@
         "noji",
         "alltag",
         "adj"
-      ],
-      "_src": "lästig"
+      ]
     },
     {
       "externalId": "de:lösen",
@@ -969,14 +921,13 @@
         "perfekt": "hat gelöst",
         "example": "Wie lösen wir das Problem mit den doppelten API-Requests?",
         "exampleTranslation": "Как нам решить проблему с дублирующимися запросами к API?",
-        "hint": "проблему; ≠ entscheiden"
+        "hint": "≠ entscheiden"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "lösen"
+      ]
     },
     {
       "externalId": "de:lügen",
@@ -994,8 +945,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "lügen"
+      ]
     },
     {
       "externalId": "de:mahnen",
@@ -1016,8 +966,7 @@
         "geld",
         "behörde",
         "verb"
-      ],
-      "_src": "mahnen"
+      ]
     },
     {
       "externalId": "de:mangel-1",
@@ -1037,8 +986,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "mangel"
+      ]
     },
     {
       "externalId": "de:mangel-2",
@@ -1049,16 +997,15 @@
         "plural": "die Mängel",
         "pos": "noun",
         "translation": "дефект, недостаток",
-        "example": "Beim Auszug hat der Vermieter alle Mängel ins Übergabeprotokoll geschrieben.",
-        "exampleTranslation": "При выезде арендодатель записал все дефекты в акт передачи.",
+        "example": "Beim Auszug hat der Vermieter alle Mängel ins Übergabeprotokoll eingetragen.",
+        "exampleTranslation": "При выезде арендодатель внёс все дефекты в акт передачи.",
         "hint": "в квартире, товаре"
       },
       "tags": [
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:mangelhaft",
@@ -1075,8 +1022,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "mangelhaft"
+      ]
     },
     {
       "externalId": "de:mangelnd",
@@ -1093,8 +1039,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "mangelnd"
+      ]
     },
     {
       "externalId": "de:matschig",
@@ -1111,8 +1056,7 @@
         "noji",
         "alltag",
         "adj"
-      ],
-      "_src": "matschig"
+      ]
     },
     {
       "externalId": "de:maßgabe",
@@ -1132,8 +1076,7 @@
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "maßgabe"
+      ]
     },
     {
       "externalId": "de:maßgeblich",
@@ -1150,27 +1093,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "maßgeblich"
-    },
-    {
-      "externalId": "de:maßnahmen-ergreifen",
-      "type": "vocab_de",
-      "fields": {
-        "lemma": "Maßnahmen ergreifen",
-        "pos": "phrase",
-        "translation": "принимать меры",
-        "example": "Wir müssen sofort Maßnahmen ergreifen, um den kritischen Bug zu beheben.",
-        "exampleTranslation": "Нам нужно немедленно принять меры, чтобы устранить критический баг.",
-        "praeteritum": "ergriff",
-        "perfekt": "hat ergriffen"
-      },
-      "tags": [
-        "noji",
-        "office",
-        "phrase"
-      ],
-      "_src": "maßnahmen ergreifen"
+      ]
     },
     {
       "externalId": "de:mediator",
@@ -1189,8 +1112,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "mediator"
+      ]
     },
     {
       "externalId": "de:mehraufwand",
@@ -1208,8 +1130,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "mehraufwand"
+      ]
     },
     {
       "externalId": "de:meilenstein",
@@ -1227,8 +1148,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "meilensteine"
+      ]
     },
     {
       "externalId": "de:meinetwegen",
@@ -1246,8 +1166,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "meinetwegen"
+      ]
     },
     {
       "externalId": "de:meißeln",
@@ -1266,8 +1185,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "meißeln"
+      ]
     },
     {
       "externalId": "de:sich-melden-bei",
@@ -1286,8 +1204,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "melden bei"
+      ]
     },
     {
       "externalId": "de:sich-merken",
@@ -1307,8 +1224,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "merken"
+      ]
     },
     {
       "externalId": "de:messen",
@@ -1327,8 +1243,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "messen"
+      ]
     },
     {
       "externalId": "de:sich-messen-mit",
@@ -1348,8 +1263,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "mit jemandem messen"
+      ]
     },
     {
       "externalId": "de:messung",
@@ -1367,8 +1281,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "messung"
+      ]
     },
     {
       "externalId": "de:gleichheitsoperator",
@@ -1387,8 +1300,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "milder gleichheitsoperator"
+      ]
     },
     {
       "externalId": "de:minderwertig",
@@ -1404,8 +1316,7 @@
         "noji",
         "alltag",
         "adj"
-      ],
-      "_src": "minderwertig"
+      ]
     },
     {
       "externalId": "de:mischen",
@@ -1423,8 +1334,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "mischen"
+      ]
     },
     {
       "externalId": "de:misere",
@@ -1442,8 +1352,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "misere"
+      ]
     },
     {
       "externalId": "de:misserfolg",
@@ -1462,8 +1371,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "misserfolg"
+      ]
     },
     {
       "externalId": "de:misstrauen",
@@ -1483,8 +1391,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "misstrauen"
+      ]
     },
     {
       "externalId": "de:mist",
@@ -1504,8 +1411,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "mist"
+      ]
     },
     {
       "externalId": "de:mist-bauen",
@@ -1524,8 +1430,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "mist gebaut"
+      ]
     },
     {
       "externalId": "de:mit",
@@ -1542,8 +1447,7 @@
         "noji",
         "behörde",
         "other"
-      ],
-      "_src": "mit"
+      ]
     },
     {
       "externalId": "de:mit-dem-kopf-schütteln",
@@ -1552,7 +1456,7 @@
         "lemma": "mit dem Kopf schütteln",
         "pos": "phrase",
         "translation": "качать головой",
-        "example": "Beim nächsten Workaround im fremden Code konnte ich nur mit dem Kopf schütteln.",
+        "example": "Als ich den nächsten Workaround im fremden Code sah, konnte ich nur mit dem Kopf schütteln.",
         "exampleTranslation": "Увидев очередной костыль в чужом коде, я мог только покачать головой.",
         "praeteritum": "schüttelte",
         "perfekt": "hat geschüttelt",
@@ -1562,8 +1466,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "mit dem kopf schütteln"
+      ]
     },
     {
       "externalId": "de:rechnen-mit",
@@ -1577,14 +1480,13 @@
         "example": "Mit so vielen Bugreports nach dem Release hatte keiner gerechnet.",
         "exampleTranslation": "Столько баг-репортов после релиза никто не ожидал.",
         "rektion": "mit + Dat.",
-        "hint": "ожидать; ≠ sich verlassen auf"
+        "hint": "≠ sich verlassen auf"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "mit durchschnittlichem umfang rechnen"
+      ]
     },
     {
       "externalId": "de:mit-etwas-abstand",
@@ -1600,8 +1502,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "mit etwas abstand"
+      ]
     },
     {
       "externalId": "de:sich-herumschlagen-mit",
@@ -1622,8 +1523,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "mit etwas herumschlagen"
+      ]
     },
     {
       "externalId": "de:mit-vorlauf",
@@ -1639,8 +1539,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "mit vorlauf"
+      ]
     },
     {
       "externalId": "de:mitbekommen",
@@ -1660,8 +1559,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "mitbekommen"
+      ]
     },
     {
       "externalId": "de:mitfühlen",
@@ -1681,8 +1579,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "mitfühlen"
+      ]
     },
     {
       "externalId": "de:mittagshitze",
@@ -1701,8 +1598,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "mittagshitze vermeiden"
+      ]
     },
     {
       "externalId": "de:mittel",
@@ -1712,18 +1608,18 @@
         "article": "das",
         "plural": "die Mittel",
         "pos": "noun",
-        "translation": "средство; мн. ч. — средства (деньги)",
+        "translation": "средства (финансовые), ресурсы",
         "example": "Uns fehlen die finanziellen Mittel für ein zweites Frontend-Team.",
         "exampleTranslation": "Нам не хватает финансовых средств на вторую фронтенд-команду.",
-        "hint": "способ, ресурс"
+        "hint": "обычно мн. ч.; деньги",
+        "note": "в ед. ч.: средство, способ — ein Mittel gegen Kopfschmerzen"
       },
       "tags": [
         "noji",
         "office",
         "geld",
         "noun"
-      ],
-      "_src": "mittel"
+      ]
     },
     {
       "externalId": "de:mittig-ausrichten",
@@ -1741,8 +1637,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "mittig ausrichten"
+      ]
     },
     {
       "externalId": "de:mitunter",
@@ -1759,8 +1654,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "mitunter"
+      ]
     },
     {
       "externalId": "de:mitwirken-an",
@@ -1781,8 +1675,7 @@
         "bewerbung",
         "it",
         "verb"
-      ],
-      "_src": "mitwirken an"
+      ]
     },
     {
       "externalId": "de:mogeln",
@@ -1801,8 +1694,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "mogeln"
+      ]
     },
     {
       "externalId": "de:rate",
@@ -1822,8 +1714,7 @@
         "geld",
         "auto",
         "noun"
-      ],
-      "_src": "monatliche rate"
+      ]
     },
     {
       "externalId": "de:muster-1",
@@ -1842,8 +1733,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "muster"
+      ]
     },
     {
       "externalId": "de:muster-2",
@@ -1862,8 +1752,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:mutmaßlich",
@@ -1880,8 +1769,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "mutmaßlich"
+      ]
     },
     {
       "externalId": "de:nach-angaben",
@@ -1898,8 +1786,7 @@
         "noji",
         "behörde",
         "phrase"
-      ],
-      "_src": "nach angaben"
+      ]
     },
     {
       "externalId": "de:nachdenken-über",
@@ -1918,34 +1805,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "nachdenken über"
-    }
-  ],
-  "_dropped": [
-    {
-      "key": "läuft auf hochtouren",
-      "reason": "дубль de:auf-hochtouren-laufen"
-    },
-    {
-      "key": "litten",
-      "reason": "Präteritum от leiden — дубль de:leiden-unter"
-    },
-    {
-      "key": "liegen daher",
-      "reason": "не устойчивое выражение (liegen + daher) — дубль de:liegen-in"
-    },
-    {
-      "key": "mangelhaft geführt",
-      "reason": "свободное сочетание — дубль de:mangelhaft"
-    },
-    {
-      "key": "milch ist verdorben. (verderben",
-      "reason": "дубль de:verderben"
-    },
-    {
-      "key": "mitwirken",
-      "reason": "дубль de:mitwirken-an"
+      ]
     }
   ]
 }

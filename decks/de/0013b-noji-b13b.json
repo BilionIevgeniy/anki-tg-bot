@@ -21,8 +21,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "grundgerüst"
+      ]
     },
     {
       "externalId": "de:getrieben-von",
@@ -31,16 +30,15 @@
         "lemma": "getrieben von",
         "pos": "phrase",
         "translation": "движимый (чем-то), продиктованный",
-        "example": "Viele Entscheidungen im Projekt sind leider von Deadlines getrieben, nicht von Qualität.",
-        "exampleTranslation": "Многие решения в проекте, к сожалению, продиктованы дедлайнами, а не качеством.",
+        "example": "Viele Entscheidungen im Projekt sind leider von Deadlines getrieben, nicht von Qualitätsansprüchen.",
+        "exampleTranslation": "Многие решения в проекте, к сожалению, продиктованы дедлайнами, а не требованиями к качеству.",
         "rektion": "von + Dat."
       },
       "tags": [
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "getrieben von"
+      ]
     },
     {
       "externalId": "de:gewerberaum",
@@ -58,8 +56,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "gewerberaum"
+      ]
     },
     {
       "externalId": "de:gewinn",
@@ -69,17 +66,16 @@
         "lemma": "Gewinn",
         "plural": "die Gewinne",
         "pos": "noun",
-        "translation": "прибыль; выигрыш",
+        "translation": "прибыль",
         "example": "Das Start-up macht noch keinen Gewinn, wächst aber stark.",
         "exampleTranslation": "Стартап пока не приносит прибыли, но быстро растёт.",
-        "hint": "фирмы (не Einnahmen)"
+        "hint": "компании (не Einnahmen)"
       },
       "tags": [
         "noji",
         "geld",
         "noun"
-      ],
-      "_src": "gewinn"
+      ]
     },
     {
       "externalId": "de:gewohnt-an",
@@ -97,8 +93,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "gewohnt an"
+      ]
     },
     {
       "externalId": "de:gewährleisten",
@@ -117,8 +112,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "gewährleisten"
+      ]
     },
     {
       "externalId": "de:gezielt",
@@ -134,8 +128,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "gezielt"
+      ]
     },
     {
       "externalId": "de:gießen",
@@ -143,7 +136,7 @@
       "fields": {
         "lemma": "gießen",
         "pos": "verb",
-        "translation": "поливать; лить",
+        "translation": "поливать",
         "praeteritum": "goss",
         "perfekt": "hat gegossen",
         "example": "Kannst du am Wochenende meine Pflanzen gießen? Ich bin in Köln.",
@@ -154,8 +147,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "gießen"
+      ]
     },
     {
       "externalId": "de:gift-sein-für",
@@ -173,8 +165,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "gift sein für etwas"
+      ]
     },
     {
       "externalId": "de:gehen-2",
@@ -194,8 +185,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "ging"
+      ]
     },
     {
       "externalId": "de:glatt-1",
@@ -203,17 +193,16 @@
       "fields": {
         "lemma": "glatt",
         "pos": "adj",
-        "translation": "скользкий; гладкий",
-        "example": "Fahr vorsichtig, die Straßen sind heute wegen Glatteis sehr glatt.",
-        "exampleTranslation": "Езжай осторожно, сегодня из-за гололёда дороги очень скользкие.",
+        "translation": "скользкий, гладкий",
+        "example": "Fahr vorsichtig, nach dem Frost sind die Straßen heute sehr glatt.",
+        "exampleTranslation": "Езжай осторожно, после мороза дороги сегодня очень скользкие.",
         "hint": "дорога, поверхность"
       },
       "tags": [
         "noji",
         "auto",
         "adj"
-      ],
-      "_src": "glatt"
+      ]
     },
     {
       "externalId": "de:glatt-2",
@@ -231,8 +220,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:gleich-damit-beginnen",
@@ -249,8 +237,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "gleich damit beginnen"
+      ]
     },
     {
       "externalId": "de:gleichberechtigung",
@@ -269,8 +256,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "gleichberechtigung"
+      ]
     },
     {
       "externalId": "de:gleichermaßen",
@@ -286,8 +272,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "gleichermaßen"
+      ]
     },
     {
       "externalId": "de:gleichstellung",
@@ -306,8 +291,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "gleichstellung"
+      ]
     },
     {
       "externalId": "de:gleitzeit",
@@ -325,8 +309,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "gleitzeit"
+      ]
     },
     {
       "externalId": "de:glücklich-über",
@@ -343,8 +326,7 @@
         "noji",
         "bewerbung",
         "adj"
-      ],
-      "_src": "glücklich über"
+      ]
     },
     {
       "externalId": "de:gnade-walten-lassen",
@@ -353,17 +335,15 @@
         "lemma": "Gnade walten lassen",
         "pos": "phrase",
         "translation": "проявить снисхождение, пощадить",
-        "example": "Der Reviewer ließ Gnade walten und hat meinen PR trotz kleiner Fehler freigegeben.",
+        "example": "Der Reviewer ließ Gnade walten und gab meinen PR trotz kleiner Fehler frei.",
         "exampleTranslation": "Ревьюер смилостивился и одобрил мой PR, несмотря на мелкие ошибки.",
-        "note": "ließ Gnade walten, hat Gnade walten lassen",
-        "register": "formell"
+        "note": "ließ Gnade walten, hat Gnade walten lassen; часто шутливо"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "gnade walten lassen"
+      ]
     },
     {
       "externalId": "de:geradlinig",
@@ -381,8 +361,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "gradlinig"
+      ]
     },
     {
       "externalId": "de:gratulieren-zu",
@@ -401,8 +380,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "gratulieren zu"
+      ]
     },
     {
       "externalId": "de:grausam",
@@ -418,8 +396,7 @@
         "noji",
         "alltag",
         "adj"
-      ],
-      "_src": "grausam"
+      ]
     },
     {
       "externalId": "de:greifbar",
@@ -436,8 +413,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "greifbar"
+      ]
     },
     {
       "externalId": "de:greifen-zu",
@@ -457,8 +433,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "greifen zu"
+      ]
     },
     {
       "externalId": "de:grinsen",
@@ -476,8 +451,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "grinsen"
+      ]
     },
     {
       "externalId": "de:großhändler",
@@ -495,8 +469,7 @@
         "noji",
         "geld",
         "noun"
-      ],
-      "_src": "großhändler"
+      ]
     },
     {
       "externalId": "de:grund-für",
@@ -516,8 +489,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "grund für/gegen"
+      ]
     },
     {
       "externalId": "de:grundsätzlich",
@@ -533,8 +505,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "grundsätzlich"
+      ]
     },
     {
       "externalId": "de:gruselig",
@@ -550,8 +521,7 @@
         "noji",
         "alltag",
         "adj"
-      ],
-      "_src": "gruselig"
+      ]
     },
     {
       "externalId": "de:gründer",
@@ -569,8 +539,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "gründer"
+      ]
     },
     {
       "externalId": "de:sich-zurechtfinden",
@@ -588,8 +557,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "gut zurechtfinden"
+      ]
     },
     {
       "externalId": "de:gähnen",
@@ -607,8 +575,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "gähnen"
+      ]
     },
     {
       "externalId": "de:gängig",
@@ -624,8 +591,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "gängig"
+      ]
     },
     {
       "externalId": "de:sich-gönnen",
@@ -644,8 +610,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "gönnen"
+      ]
     },
     {
       "externalId": "de:gönnen",
@@ -665,8 +630,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:haften-für",
@@ -687,8 +651,7 @@
         "noji",
         "behörde",
         "verb"
-      ],
-      "_src": "haften für"
+      ]
     },
     {
       "externalId": "de:haftung",
@@ -708,8 +671,7 @@
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "haftung"
+      ]
     },
     {
       "externalId": "de:haltbarkeit",
@@ -719,16 +681,16 @@
         "lemma": "Haltbarkeit",
         "plural": "nur Sg.",
         "pos": "noun",
-        "translation": "срок годности; долговечность",
+        "translation": "срок годности",
         "example": "Achte beim Einkaufen auf die Haltbarkeit der Milch.",
-        "exampleTranslation": "При покупке обращай внимание на срок годности молока."
+        "exampleTranslation": "При покупке обращай внимание на срок годности молока.",
+        "note": "также: долговечность, прочность"
       },
       "tags": [
         "noji",
         "essen",
         "noun"
-      ],
-      "_src": "haltbarkeit"
+      ]
     },
     {
       "externalId": "de:halten-für",
@@ -749,8 +711,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "halten für"
+      ]
     },
     {
       "externalId": "de:halten-von",
@@ -771,8 +732,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "halten von"
+      ]
     },
     {
       "externalId": "de:haltung",
@@ -782,17 +742,17 @@
         "lemma": "Haltung",
         "plural": "die Haltungen",
         "pos": "noun",
-        "translation": "позиция, отношение; осанка",
+        "translation": "позиция, отношение",
         "example": "Der Chef hat eine klare Haltung zum Thema Homeoffice.",
         "exampleTranslation": "У шефа чёткая позиция по поводу хоумофиса.",
-        "hint": "к теме (не Einstellung)"
+        "hint": "к теме (не Einstellung)",
+        "note": "также: осанка"
       },
       "tags": [
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "haltung"
+      ]
     },
     {
       "externalId": "de:handeln-mit",
@@ -812,8 +772,7 @@
         "noji",
         "geld",
         "verb"
-      ],
-      "_src": "handeln mit"
+      ]
     },
     {
       "externalId": "de:handhaben",
@@ -821,19 +780,18 @@
       "fields": {
         "lemma": "handhaben",
         "pos": "verb",
-        "translation": "обращаться (с чем-то), справляться",
+        "translation": "обращаться (с чем-то), решать (вопрос)",
         "praeteritum": "handhabte",
         "perfekt": "hat gehandhabt",
         "example": "Wie handhabt ihr bei euch Hotfixes am Freitag?",
-        "exampleTranslation": "Как вы у себя справляетесь с хотфиксами в пятницу?",
+        "exampleTranslation": "Как вы у себя решаете вопрос с хотфиксами в пятницу?",
         "hint": "процесс, инструмент"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "handhaben"
+      ]
     },
     {
       "externalId": "de:hass",
@@ -844,15 +802,14 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "ненависть",
-        "example": "In Social-Media-Kommentaren gibt es oft unbegründeten Hass.",
-        "exampleTranslation": "В комментариях в соцсетях часто много беспричинной ненависти."
+        "example": "Unter politischen Posts liest man in den Kommentaren oft puren Hass.",
+        "exampleTranslation": "Под политическими постами в комментариях часто читаешь чистую ненависть."
       },
       "tags": [
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "hass"
+      ]
     },
     {
       "externalId": "de:hauch",
@@ -862,17 +819,17 @@
         "lemma": "Hauch",
         "plural": "die Hauche",
         "pos": "noun",
-        "translation": "намёк, оттенок; дуновение",
+        "translation": "намёк, оттенок",
         "example": "In seinem Feedback lag ein Hauch von Ironie.",
         "exampleTranslation": "В его фидбэке был лёгкий оттенок иронии.",
-        "hint": "«чуточка», «нотка»"
+        "hint": "«чуточка», «нотка»",
+        "note": "также: дуновение, дыхание"
       },
       "tags": [
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "hauch"
+      ]
     },
     {
       "externalId": "de:hauptsächlich",
@@ -888,8 +845,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "hauptsächlich"
+      ]
     },
     {
       "externalId": "de:hautnah",
@@ -899,15 +855,14 @@
         "pos": "adj",
         "translation": "вплотную, непосредственно",
         "example": "Als Werkstudent habe ich den Launch der App hautnah miterlebt.",
-        "exampleTranslation": "Будучи студентом-практикантом, я непосредственно пережил запуск приложения.",
+        "exampleTranslation": "Будучи веркштудентом, я пережил запуск приложения изнутри.",
         "hint": "пережить «изнутри»"
       },
       "tags": [
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "hautnah"
+      ]
     },
     {
       "externalId": "de:hebel",
@@ -925,8 +880,7 @@
         "noji",
         "auto",
         "noun"
-      ],
-      "_src": "hebel"
+      ]
     },
     {
       "externalId": "de:heben",
@@ -945,8 +899,7 @@
         "noji",
         "arzt",
         "verb"
-      ],
-      "_src": "heben"
+      ]
     },
     {
       "externalId": "de:anhebung",
@@ -957,17 +910,16 @@
         "plural": "die Anhebungen",
         "pos": "noun",
         "translation": "повышение (ставки, уровня)",
-        "example": "Die Anhebung des Mindestlohns wird im Bundestag diskutiert.",
-        "exampleTranslation": "Повышение минимальной зарплаты обсуждается в бундестаге.",
-        "hint": "зарплаты, налога (не Erhöhung)",
+        "example": "Die Anhebung des Mindestlohns zum 1. Januar betrifft auch viele Minijobber.",
+        "exampleTranslation": "Повышение минимальной зарплаты с 1 января касается и многих миниджоберов.",
+        "hint": "официально (ср. Erhöhung)",
         "note": "Hebung в этом значении почти не употребляется"
       },
       "tags": [
         "noji",
         "geld",
         "noun"
-      ],
-      "_src": "hebung"
+      ]
     },
     {
       "externalId": "de:heftig",
@@ -983,8 +935,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "heftig"
+      ]
     },
     {
       "externalId": "de:heimlich",
@@ -1000,8 +951,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "heimlich"
+      ]
     },
     {
       "externalId": "de:hektisch",
@@ -1017,8 +967,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "hektisch"
+      ]
     },
     {
       "externalId": "de:helfen-bei",
@@ -1038,8 +987,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "helfen bei"
+      ]
     },
     {
       "externalId": "de:hemmen",
@@ -1058,8 +1006,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "hemmen"
+      ]
     },
     {
       "externalId": "de:herabsetzen-1",
@@ -1078,8 +1025,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "herabsetzen"
+      ]
     },
     {
       "externalId": "de:herabsetzen-2",
@@ -1099,8 +1045,7 @@
         "noji",
         "geld",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:herabwürdigen",
@@ -1120,8 +1065,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "herabwürdigen"
+      ]
     },
     {
       "externalId": "de:heranreichen-an",
@@ -1140,8 +1084,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "heranreichen an"
+      ]
     },
     {
       "externalId": "de:herausfinden",
@@ -1159,8 +1102,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "herausfinden"
+      ]
     },
     {
       "externalId": "de:sich-herausstellen",
@@ -1178,8 +1120,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "herausstellen"
+      ]
     },
     {
       "externalId": "de:heraussuchen",
@@ -1198,8 +1139,7 @@
         "noji",
         "behörde",
         "verb"
-      ],
-      "_src": "heraussuchen"
+      ]
     },
     {
       "externalId": "de:herkunft",
@@ -1210,15 +1150,14 @@
         "plural": "die Herkünfte",
         "pos": "noun",
         "translation": "происхождение",
-        "example": "In unserem Team spielt die Herkunft keine Rolle – zählt nur, was du kannst.",
+        "example": "In unserem Team spielt die Herkunft keine Rolle – es zählt nur, was du kannst.",
         "exampleTranslation": "В нашей команде происхождение не играет роли — важно лишь, что ты умеешь."
       },
       "tags": [
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "herkunft"
+      ]
     },
     {
       "externalId": "de:herkömmlich",
@@ -1234,8 +1173,7 @@
         "noji",
         "bewerbung",
         "adj"
-      ],
-      "_src": "herkömmlich"
+      ]
     },
     {
       "externalId": "de:herstellen-1",
@@ -1254,8 +1192,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "herstellen"
+      ]
     },
     {
       "externalId": "de:herstellen-2",
@@ -1274,8 +1211,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:hervorgehen-aus",
@@ -1295,8 +1231,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "hervor"
+      ]
     },
     {
       "externalId": "de:hervorholen",
@@ -1314,8 +1249,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "hervorholen"
+      ]
     },
     {
       "externalId": "de:ablesen",
@@ -1323,7 +1257,7 @@
       "fields": {
         "lemma": "ablesen",
         "pos": "verb",
-        "translation": "считывать (показания), видеть (по графику)",
+        "translation": "считывать (показания, данные)",
         "praeteritum": "las ab",
         "perfekt": "hat abgelesen",
         "example": "Der Stromzähler muss einmal im Jahr abgelesen werden.",
@@ -1335,8 +1269,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "hervorragend abzulesen"
+      ]
     },
     {
       "externalId": "de:eine-leistung-erbringen",
@@ -1354,8 +1287,7 @@
         "noji",
         "bewerbung",
         "phrase"
-      ],
-      "_src": "hervorragende leistung erbringen"
+      ]
     },
     {
       "externalId": "de:sich-hetzen",
@@ -1375,8 +1307,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "hetzen"
+      ]
     },
     {
       "externalId": "de:hierfür",
@@ -1392,8 +1323,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "hierfür"
+      ]
     },
     {
       "externalId": "de:hiermit",
@@ -1411,8 +1341,7 @@
         "noji",
         "behörde",
         "adv"
-      ],
-      "_src": "hiermit"
+      ]
     },
     {
       "externalId": "de:hinarbeiten-auf",
@@ -1431,8 +1360,7 @@
         "noji",
         "bewerbung",
         "verb"
-      ],
-      "_src": "hinarbeiten auf"
+      ]
     },
     {
       "externalId": "de:hinbekommen",
@@ -1445,14 +1373,14 @@
         "perfekt": "hat hinbekommen",
         "example": "Wir bekommen den Fix bis morgen irgendwie hin.",
         "exampleTranslation": "Мы как-нибудь справимся с фиксом до завтра.",
-        "hint": "нейтральнее hinkriegen"
+        "hint": "мягче, чем hinkriegen",
+        "register": "umgs"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "hinbekommen"
+      ]
     },
     {
       "externalId": "de:hinkriegen",
@@ -1472,8 +1400,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "hinkriegen"
+      ]
     },
     {
       "externalId": "de:hindern-an",
@@ -1493,8 +1420,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "hindern an"
+      ]
     },
     {
       "externalId": "de:sich-hineinversetzen-in",
@@ -1505,7 +1431,7 @@
         "translation": "поставить себя на место (кого-то)",
         "praeteritum": "versetzte sich hinein",
         "perfekt": "hat sich hineinversetzt",
-        "example": "Versuch dich mal in den Nutzer hineinzuversetzen, der die App zum ersten Mal öffnet.",
+        "example": "Versuch mal, dich in den Nutzer hineinzuversetzen, der die App zum ersten Mal öffnet.",
         "exampleTranslation": "Попробуй поставить себя на место пользователя, который впервые открывает приложение.",
         "rektion": "in + Akk."
       },
@@ -1513,8 +1439,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "hineinversetzen in"
+      ]
     },
     {
       "externalId": "de:hingegen",
@@ -1531,8 +1456,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "hingegen"
+      ]
     },
     {
       "externalId": "de:hinleiten",
@@ -1551,18 +1475,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "hinleiten"
-    }
-  ],
-  "_dropped": [
-    {
-      "key": "gewährleistet",
-      "reason": "дубль группы gewährleisten (Partizip II)"
-    },
-    {
-      "key": "grad der anspannung",
-      "reason": "дубль de:anspannung в decks/de/0006-noji-b06.json"
+      ]
     }
   ]
 }

@@ -23,8 +23,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "hinnehmen"
+      ]
     },
     {
       "externalId": "de:sich-hinsetzen",
@@ -42,8 +41,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "hinsetzen"
+      ]
     },
     {
       "externalId": "de:hinterherlaufen",
@@ -63,8 +61,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "hinterherlaufen"
+      ]
     },
     {
       "externalId": "de:hinuntergehen",
@@ -76,14 +73,13 @@
         "praeteritum": "ging hinunter",
         "perfekt": "ist hinuntergegangen",
         "example": "Nach der Arbeit gehen wir noch kurz zum Rhein hinunter.",
-        "exampleTranslation": "После работы мы ещё ненадолго спускаемся к Рейну."
+        "exampleTranslation": "После работы мы ещё ненадолго спустимся к Рейну."
       },
       "tags": [
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "hinuntergehen"
+      ]
     },
     {
       "externalId": "de:hinzufügen",
@@ -102,8 +98,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "hinzufügen"
+      ]
     },
     {
       "externalId": "de:hinzukommen",
@@ -115,15 +110,14 @@
         "praeteritum": "kam hinzu",
         "perfekt": "ist hinzugekommen",
         "example": "Zur Kaltmiete kommen noch die Nebenkosten hinzu.",
-        "exampleTranslation": "К холодной аренде добавляются ещё коммунальные расходы."
+        "exampleTranslation": "К базовой аренде (Kaltmiete) добавляются ещё коммунальные платежи."
       },
       "tags": [
         "noji",
         "alltag",
         "geld",
         "verb"
-      ],
-      "_src": "hinzukommen"
+      ]
     },
     {
       "externalId": "de:hochstapler-syndrom",
@@ -135,14 +129,14 @@
         "pos": "noun",
         "translation": "синдром самозванца",
         "example": "Viele Juniors leiden in den ersten Monaten unter dem Hochstapler-Syndrom.",
-        "exampleTranslation": "Многие джуны в первые месяцы страдают от синдрома самозванца."
+        "exampleTranslation": "Многие джуны в первые месяцы страдают от синдрома самозванца.",
+        "note": "auch: Impostor-Syndrom"
       },
       "tags": [
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "hochstapler-syndrom"
+      ]
     },
     {
       "externalId": "de:hochwertig",
@@ -158,8 +152,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "hochwertig"
+      ]
     },
     {
       "externalId": "de:hochziehen",
@@ -178,8 +171,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "hochziehen"
+      ]
     },
     {
       "externalId": "de:hokuspokus",
@@ -198,8 +190,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "hokuspokus"
+      ]
     },
     {
       "externalId": "de:hängen-bleiben",
@@ -219,8 +210,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "hängen bleiben"
+      ]
     },
     {
       "externalId": "de:höflich",
@@ -236,8 +226,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "höflich / unhöflich"
+      ]
     },
     {
       "externalId": "de:unhöflich",
@@ -253,8 +242,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:unschlüssig",
@@ -263,16 +251,15 @@
         "lemma": "unschlüssig",
         "pos": "adj",
         "translation": "в нерешительности, колеблющийся",
-        "example": "Ich bin noch unschlüssig, ob wir Next.js oder Remix nehmen sollen.",
-        "exampleTranslation": "Я ещё не решил, брать ли нам Next.js или Remix.",
+        "example": "Ich bin noch unschlüssig, ob wir Next.js oder Astro nehmen sollen.",
+        "exampleTranslation": "Я ещё не решил, брать ли нам Next.js или Astro.",
         "note": "auch: ich bin mir noch unschlüssig"
       },
       "tags": [
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "ich bin unschlüssig"
+      ]
     },
     {
       "externalId": "de:ich-habe-den-eindruck",
@@ -288,8 +275,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "ich habe den eindruck, dass"
+      ]
     },
     {
       "externalId": "de:klarkommen-mit",
@@ -310,8 +296,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "ich komme gut klar mit"
+      ]
     },
     {
       "externalId": "de:sich-vornehmen",
@@ -331,8 +316,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "ich nehme mir vor"
+      ]
     },
     {
       "externalId": "de:ich-sehe-durchaus",
@@ -348,8 +332,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "ich sehe durchaus"
+      ]
     },
     {
       "externalId": "de:verwehren",
@@ -370,8 +353,7 @@
         "noji",
         "behörde",
         "verb"
-      ],
-      "_src": "ich verwehre mir"
+      ]
     },
     {
       "externalId": "de:im-endeffekt",
@@ -389,8 +371,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "im endeffekt"
+      ]
     },
     {
       "externalId": "de:im-freien",
@@ -406,8 +387,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "im freien"
+      ]
     },
     {
       "externalId": "de:im-gegenzug",
@@ -423,8 +403,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "im gegenzug"
+      ]
     },
     {
       "externalId": "de:im-grunde-genommen",
@@ -440,8 +419,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "im grunde genommen"
+      ]
     },
     {
       "externalId": "de:im-hinblick-auf",
@@ -449,19 +427,18 @@
       "fields": {
         "lemma": "im Hinblick auf",
         "pos": "phrase",
-        "translation": "с учётом, в отношении (в перспективе)",
+        "translation": "с учётом, имея в виду",
         "example": "Im Hinblick auf die Skalierung ist diese Architektur keine gute Lösung.",
         "exampleTranslation": "С учётом масштабирования эта архитектура — не лучшее решение.",
         "rektion": "auf + Akk.",
         "register": "formell",
-        "hint": "≠ in Bezug auf"
+        "hint": "с прицелом на (будущее)"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "im hinblick auf"
+      ]
     },
     {
       "externalId": "de:sich-im-kreis-drehen",
@@ -479,8 +456,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "im kreis drehen"
+      ]
     },
     {
       "externalId": "de:im-laufe-der-zeit",
@@ -496,8 +472,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "im laufe der zeit"
+      ]
     },
     {
       "externalId": "de:im-sinne-von",
@@ -515,8 +490,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "im sinne von"
+      ]
     },
     {
       "externalId": "de:im-umkehrschluss",
@@ -524,17 +498,17 @@
       "fields": {
         "lemma": "im Umkehrschluss",
         "pos": "phrase",
-        "translation": "от противного, следовательно (обратное)",
+        "translation": "от обратного, а значит",
         "example": "Nur Vollzeitkräfte bekommen den Bonus, im Umkehrschluss gehen Teilzeitkräfte leer aus.",
         "exampleTranslation": "Премию получают только сотрудники на полной ставке — а значит, совместители остаются ни с чем.",
-        "register": "formell"
+        "register": "formell",
+        "hint": "логический вывод из сказанного"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "im umkehrschluss"
+      ]
     },
     {
       "externalId": "de:im-verlauf",
@@ -546,14 +520,13 @@
         "example": "Im Verlauf des Gesprächs hat sich das Missverständnis geklärt.",
         "exampleTranslation": "В ходе разговора недоразумение прояснилось.",
         "rektion": "+ Gen.",
-        "hint": "≠ im Zuge"
+        "hint": "по мере развития событий"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "im verlauf"
+      ]
     },
     {
       "externalId": "de:im-vorfeld",
@@ -562,16 +535,15 @@
         "lemma": "im Vorfeld",
         "pos": "phrase",
         "translation": "заранее, на подготовительном этапе",
-        "example": "Die API-Schnittstelle sollten wir im Vorfeld mit dem Backend-Team abstimmen.",
-        "exampleTranslation": "Интерфейс API нам стоит заранее согласовать с бэкенд-командой.",
-        "hint": "≠ vorher"
+        "example": "Die API sollten wir im Vorfeld mit dem Backend-Team abstimmen.",
+        "exampleTranslation": "API нам стоит заранее согласовать с бэкенд-командой.",
+        "hint": "заблаговременно, до начала"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "im vorfeld"
+      ]
     },
     {
       "externalId": "de:im-weg-stehen",
@@ -590,8 +562,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "im weg stehen"
+      ]
     },
     {
       "externalId": "de:im-wesentlichen",
@@ -602,14 +573,13 @@
         "translation": "в основном, в главном",
         "example": "Im Wesentlichen ist das Feature fertig, es fehlen nur noch die Tests.",
         "exampleTranslation": "В основном фича готова, не хватает только тестов.",
-        "hint": "≈ in den Hauptpunkten"
+        "hint": "≈ im Großen und Ganzen"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "im wesentlichen"
+      ]
     },
     {
       "externalId": "de:im-zuge",
@@ -617,19 +587,18 @@
       "fields": {
         "lemma": "im Zuge",
         "pos": "phrase",
-        "translation": "в ходе, в рамках (процесса)",
+        "translation": "в ходе, в рамках",
         "example": "Im Zuge der Migration traten unerwartete Probleme auf.",
         "exampleTranslation": "В ходе миграции возникли непредвиденные проблемы.",
         "rektion": "+ Gen.",
         "register": "formell",
-        "hint": "≠ im Verlauf"
+        "hint": "как часть процесса/меры"
       },
       "tags": [
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "im zuge"
+      ]
     },
     {
       "externalId": "de:im-zusammenhang-mit",
@@ -646,8 +615,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "im zusammenhang mit"
+      ]
     },
     {
       "externalId": "de:image",
@@ -666,8 +634,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "image"
+      ]
     },
     {
       "externalId": "de:explizit-machen",
@@ -683,8 +650,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "implizite dinge explizit machen"
+      ]
     },
     {
       "externalId": "de:sich-hineinversetzen",
@@ -703,29 +669,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "in andere hineinversetzen"
-    },
-    {
-      "externalId": "de:in-anspruch-nehmen-2",
-      "type": "vocab_de",
-      "fields": {
-        "lemma": "in Anspruch nehmen",
-        "pos": "phrase",
-        "translation": "воспользоваться (услугой, правом)",
-        "example": "Sie können die kostenlose Beratung der Verbraucherzentrale in Anspruch nehmen.",
-        "exampleTranslation": "Вы можете воспользоваться бесплатной консультацией центра защиты прав потребителей.",
-        "hint": "услугой",
-        "register": "formell",
-        "praeteritum": "nahm in Anspruch",
-        "perfekt": "hat in Anspruch genommen"
-      },
-      "tags": [
-        "noji",
-        "behörde",
-        "phrase"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:in-auftrag-geben",
@@ -745,14 +689,13 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "in auftrag geben"
+      ]
     },
     {
       "externalId": "de:in-bedrängnis-bringen",
       "type": "vocab_de",
       "fields": {
-        "lemma": "in Bedrängnis bringen",
+        "lemma": "jdn. in Bedrängnis bringen",
         "pos": "phrase",
         "translation": "ставить в затруднительное положение",
         "example": "Ein kritischer Bug in Produktion kann das ganze Team in Bedrängnis bringen.",
@@ -764,8 +707,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "in bedrängnis bringen"
+      ]
     },
     {
       "externalId": "de:in-bezug-auf",
@@ -777,14 +719,13 @@
         "example": "In Bezug auf die Lizenzbedingungen haben wir noch eine Frage.",
         "exampleTranslation": "Что касается условий лицензии, у нас есть ещё вопрос.",
         "rektion": "auf + Akk.",
-        "hint": "≠ im Hinblick auf"
+        "hint": "≈ bezüglich"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "in bezug auf"
+      ]
     },
     {
       "externalId": "de:in-brand-setzen",
@@ -803,8 +744,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "in brand setzen"
+      ]
     },
     {
       "externalId": "de:in-definierten-abständen",
@@ -815,14 +755,13 @@
         "translation": "через установленные промежутки (времени)",
         "example": "Die Backups laufen automatisch in definierten Abständen.",
         "exampleTranslation": "Бэкапы автоматически запускаются через установленные промежутки времени.",
-        "hint": "≠ regelmäßig"
+        "hint": "≈ in festgelegten Intervallen"
       },
       "tags": [
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "in definierten abständen"
+      ]
     },
     {
       "externalId": "de:in-den-griff-bekommen",
@@ -841,8 +780,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "in den griff bekommen"
+      ]
     },
     {
       "externalId": "de:eingebunden-sein",
@@ -859,8 +797,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "in den prozess eingebunden sein"
+      ]
     },
     {
       "externalId": "de:in-gefahr-geraten",
@@ -869,8 +806,8 @@
         "lemma": "in Gefahr geraten",
         "pos": "phrase",
         "translation": "оказаться под угрозой",
-        "example": "Durch den Ausfall von zwei Entwicklern gerät der Sprint in Gefahr.",
-        "exampleTranslation": "Из-за того что выбыли два разработчика, спринт оказывается под угрозой.",
+        "example": "Durch den Ausfall von zwei Entwicklern gerät das Sprintziel in Gefahr.",
+        "exampleTranslation": "Из-за того что выбыли два разработчика, цель спринта оказывается под угрозой.",
         "praeteritum": "geriet in Gefahr",
         "perfekt": "ist in Gefahr geraten",
         "note": "du gerätst"
@@ -879,8 +816,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "in gefahr geraten"
+      ]
     },
     {
       "externalId": "de:in-großer-eile",
@@ -896,8 +832,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "in großer eile"
+      ]
     },
     {
       "externalId": "de:in-jeder-hinsicht",
@@ -913,8 +848,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "in jeder hinsicht"
+      ]
     },
     {
       "externalId": "de:in-kauf-nehmen",
@@ -934,8 +868,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "in kauf nehmen"
+      ]
     },
     {
       "externalId": "de:in-umgekehrter-reihenfolge",
@@ -951,8 +884,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "in umgekehrter reihenfolge"
+      ]
     },
     {
       "externalId": "de:indem",
@@ -969,8 +901,7 @@
         "noji",
         "office",
         "other"
-      ],
-      "_src": "indem"
+      ]
     },
     {
       "externalId": "de:informieren-über",
@@ -989,8 +920,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "informieren über"
+      ]
     },
     {
       "externalId": "de:informiert-sein-über",
@@ -1007,8 +937,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "informiert über"
+      ]
     },
     {
       "externalId": "de:infrage-stellen",
@@ -1027,8 +956,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "infrage stellen"
+      ]
     },
     {
       "externalId": "de:innerlich-angespannt",
@@ -1044,8 +972,7 @@
         "noji",
         "bewerbung",
         "phrase"
-      ],
-      "_src": "innerlich angespannt"
+      ]
     },
     {
       "externalId": "de:ins-hintertreffen-geraten",
@@ -1064,8 +991,7 @@
         "noji",
         "bewerbung",
         "phrase"
-      ],
-      "_src": "ins hintertreffen geraten"
+      ]
     },
     {
       "externalId": "de:insbesondere",
@@ -1081,8 +1007,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "insbesondere"
+      ]
     },
     {
       "externalId": "de:insofern",
@@ -1099,8 +1024,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "insofern"
+      ]
     },
     {
       "externalId": "de:insolvenz",
@@ -1119,8 +1043,7 @@
         "noji",
         "geld",
         "noun"
-      ],
-      "_src": "insolvenz"
+      ]
     },
     {
       "externalId": "de:inspizieren",
@@ -1138,8 +1061,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "inspizieren"
+      ]
     },
     {
       "externalId": "de:instandhaltung",
@@ -1147,7 +1069,7 @@
       "fields": {
         "article": "die",
         "lemma": "Instandhaltung",
-        "plural": "die Instandhaltungen",
+        "plural": "nur Sg.",
         "pos": "noun",
         "translation": "поддержание в исправности, текущий ремонт",
         "example": "Die Instandhaltung der Wohnung ist grundsätzlich Sache des Vermieters.",
@@ -1158,8 +1080,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "instandhaltung"
+      ]
     },
     {
       "externalId": "de:interagieren",
@@ -1178,8 +1099,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "interagieren"
+      ]
     },
     {
       "externalId": "de:interesse",
@@ -1198,8 +1118,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "interesse an"
+      ]
     },
     {
       "externalId": "de:interesse-wecken",
@@ -1217,8 +1136,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "interesse wecken"
+      ]
     },
     {
       "externalId": "de:sich-interessieren-für",
@@ -1237,8 +1155,7 @@
         "noji",
         "bewerbung",
         "verb"
-      ],
-      "_src": "interessieren für"
+      ]
     },
     {
       "externalId": "de:interoperabilität",
@@ -1248,17 +1165,16 @@
         "lemma": "Interoperabilität",
         "plural": "nur Sg.",
         "pos": "noun",
-        "translation": "совместимость, интероперабельность",
+        "translation": "интероперабельность, способность к взаимодействию",
         "example": "Die Interoperabilität zwischen unseren Microservices ist für das System kritisch.",
-        "exampleTranslation": "Совместная работа наших микросервисов критически важна для системы.",
-        "hint": "≠ Kompatibilität"
+        "exampleTranslation": "Интероперабельность наших микросервисов критически важна для системы.",
+        "hint": "≠ Kompatibilität (совместимость)"
       },
       "tags": [
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "interoperabilität"
+      ]
     },
     {
       "externalId": "de:invalidieren",
@@ -1276,8 +1192,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "invalidieren"
+      ]
     },
     {
       "externalId": "de:irgendwie",
@@ -1293,8 +1208,7 @@
         "noji",
         "alltag",
         "adv"
-      ],
-      "_src": "irgendwie"
+      ]
     },
     {
       "externalId": "de:nass-werden",
@@ -1312,8 +1226,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "ist nass geworden"
+      ]
     },
     {
       "externalId": "de:jedoch",
@@ -1330,8 +1243,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "jedoch"
+      ]
     },
     {
       "externalId": "de:jemals",
@@ -1347,8 +1259,7 @@
         "noji",
         "bewerbung",
         "adv"
-      ],
-      "_src": "jemals"
+      ]
     },
     {
       "externalId": "de:jemandem-eine-antwort-geben",
@@ -1367,8 +1278,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "jemandem eine antwort geben"
+      ]
     },
     {
       "externalId": "de:jemandem-mut-machen",
@@ -1386,8 +1296,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "jemandem mut machen"
+      ]
     },
     {
       "externalId": "de:widerstand-leisten",
@@ -1406,8 +1315,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "jemandem oder etwas widerstand leisten"
+      ]
     },
     {
       "externalId": "de:zur-verfügung-stehen",
@@ -1416,10 +1324,9 @@
         "lemma": "zur Verfügung stehen",
         "pos": "phrase",
         "translation": "быть в распоряжении, быть доступным",
-        "example": "Für Rückfragen stehe ich Ihnen gern zur Verfügung.",
-        "exampleTranslation": "Если будут вопросы, я охотно к вашим услугам.",
+        "example": "Der neue Testserver steht uns erst ab Montag zur Verfügung.",
+        "exampleTranslation": "Новый тестовый сервер будет в нашем распоряжении только с понедельника.",
         "rektion": "jdm. (Dat.)",
-        "register": "formell",
         "praeteritum": "stand zur Verfügung",
         "perfekt": "hat zur Verfügung gestanden"
       },
@@ -1427,8 +1334,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "jemandem zur verfügung stehen"
+      ]
     },
     {
       "externalId": "de:einarbeiten",
@@ -1447,8 +1353,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "jemanden einarbeiten"
+      ]
     },
     {
       "externalId": "de:in-eine-rolle-drängen",
@@ -1459,15 +1364,14 @@
         "translation": "навязывать роль, загонять в роль",
         "example": "Im alten Team wurde ich schnell in die Rolle des ewigen Bugfixers gedrängt.",
         "exampleTranslation": "В старой команде меня быстро загнали в роль вечного «багфиксера».",
-        "praeteritum": "drängte",
-        "perfekt": "hat gedrängt"
+        "praeteritum": "drängte in eine Rolle",
+        "perfekt": "hat in eine Rolle gedrängt"
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "jemanden in eine rolle drängen"
+      ]
     },
     {
       "externalId": "de:ins-boot-holen",
@@ -1486,8 +1390,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "jemanden ins boot holen"
+      ]
     },
     {
       "externalId": "de:jeweils",
@@ -1504,8 +1407,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "jeweils"
+      ]
     },
     {
       "externalId": "de:kauen",
@@ -1523,8 +1425,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "kauen"
+      ]
     },
     {
       "externalId": "de:kehren",
@@ -1535,8 +1436,8 @@
         "translation": "мести, подметать",
         "praeteritum": "kehrte",
         "perfekt": "hat gekehrt",
-        "example": "Bevor er fremden Code kritisiert, sollte er erst mal vor der eigenen Tür kehren.",
-        "exampleTranslation": "Прежде чем критиковать чужой код, ему стоит сначала навести порядок у себя.",
+        "example": "Laut Hausordnung müssen wir diese Woche das Treppenhaus kehren.",
+        "exampleTranslation": "По правилам дома на этой неделе нам нужно подмести подъезд.",
         "hint": "метлой",
         "note": "vor der eigenen Tür kehren — разобраться сначала со своими проблемами"
       },
@@ -1544,8 +1445,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "kehren"
+      ]
     },
     {
       "externalId": "de:kennzeichnen",
@@ -1563,8 +1463,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "kennzeichnen"
+      ]
     },
     {
       "externalId": "de:kern",
@@ -1582,8 +1481,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "kern"
+      ]
     },
     {
       "externalId": "de:kippen",
@@ -1603,8 +1501,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "kippen"
+      ]
     },
     {
       "externalId": "de:klammer",
@@ -1623,8 +1520,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "klammer"
+      ]
     },
     {
       "externalId": "de:klemmen",
@@ -1643,8 +1539,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "klemmen"
+      ]
     },
     {
       "externalId": "de:klingen-nach",
@@ -1663,8 +1558,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "klingen nach"
+      ]
     },
     {
       "externalId": "de:das-klingt-aufregend",
@@ -1680,8 +1574,7 @@
         "noji",
         "alltag",
         "phrase"
-      ],
-      "_src": "klingt aufregend"
+      ]
     },
     {
       "externalId": "de:das-klingt-vernünftig",
@@ -1697,8 +1590,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "klingt vernünftig"
+      ]
     },
     {
       "externalId": "de:kläppchen",
@@ -1708,7 +1600,7 @@
         "lemma": "Kläppchen",
         "plural": "die Kläppchen",
         "pos": "noun",
-        "translation": "маленькая откидная крышечка, клапан",
+        "translation": "откидная крышечка, окошко",
         "example": "Heute darf unsere Tochter das Kläppchen mit der 20 am Adventskalender öffnen.",
         "exampleTranslation": "Сегодня дочка может открыть окошко с номером 20 в адвент-календаре.",
         "note": "в адвент-календаре обычно говорят das Türchen"
@@ -1717,8 +1609,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "kläppchen"
+      ]
     },
     {
       "externalId": "de:knacker",
@@ -1738,8 +1629,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "knacker"
+      ]
     },
     {
       "externalId": "de:kohäsion",
@@ -1758,8 +1648,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "kohäsion"
+      ]
     },
     {
       "externalId": "de:kollidieren",
@@ -1769,18 +1658,17 @@
         "pos": "verb",
         "translation": "сталкиваться, конфликтовать",
         "praeteritum": "kollidierte",
-        "perfekt": "ist kollidiert",
+        "perfekt": "hat kollidiert",
         "example": "Meine Änderungen kollidieren mit dem Main-Branch, es gibt Merge-Konflikte.",
         "exampleTranslation": "Мои изменения конфликтуют с веткой main — есть мерж-конфликты.",
         "rektion": "mit + Dat.",
-        "note": "о сроках/интересах Perfekt auch: hat kollidiert"
+        "note": "физическое столкновение (Autos): ist kollidiert"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "kollidieren"
+      ]
     },
     {
       "externalId": "de:kompatibilität",
@@ -1798,34 +1686,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "kompatibilität"
-    }
-  ],
-  "_dropped": [
-    {
-      "key": "ich bin davon ausgegangen, dass",
-      "reason": "дубль de:ausgehen-von (то же выражение в прошедшем времени)"
-    },
-    {
-      "key": "ich gehe davon aus, dass",
-      "reason": "дубль de:ausgehen-von"
-    },
-    {
-      "key": "ihnen entstanden sind",
-      "reason": "дубль de:entstehen (обрывок шаблона письма)"
-    },
-    {
-      "key": "jemandem etwas mitteilen",
-      "reason": "дубль de:mitteilen"
-    },
-    {
-      "key": "kollidieren mit",
-      "reason": "дубль группы kollidieren, дубль de:kollidieren"
-    },
-    {
-      "key": "in betracht kommen",
-      "reason": "дубль de:in-betracht-kommen"
+      ]
     }
   ]
 }

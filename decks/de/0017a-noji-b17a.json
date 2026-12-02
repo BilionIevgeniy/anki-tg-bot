@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:sachlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sachlich",
+        "pos": "adj",
+        "translation": "деловой, объективный, по существу",
+        "hint": "без эмоций и личностей",
+        "example": "Bei einem Code-Review ist es wichtig, sachlich zu bleiben und nur über den Code zu sprechen.",
+        "exampleTranslation": "На код-ревью важно оставаться объективным и говорить только о коде."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:sachlichkeit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Sachlichkeit",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "деловитость, объективность",
+        "hint": "деловой тон без эмоций",
+        "example": "In der Retro hat mir ihre Sachlichkeit gefallen: Sie hat nur Fakten genannt.",
+        "exampleTranslation": "На ретро мне понравилась её деловитость: она называла только факты."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:sanft",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sanft",
+        "pos": "adj",
+        "translation": "мягкий, плавный, бережный",
+        "hint": "без резкости, постепенно",
+        "example": "Wir planen eine sanfte Einführung der neuen Software, Team für Team.",
+        "exampleTranslation": "Мы планируем плавное внедрение новой программы, команда за командой."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:schaden",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schaden",
+        "pos": "verb",
+        "translation": "вредить, повредить",
+        "hint": "кому/чему-то; повредить вещь — beschädigen",
+        "praeteritum": "schadete",
+        "perfekt": "hat geschadet",
+        "rektion": "Dat.",
+        "example": "Zu viele unnötige Re-Renders schaden der Performance.",
+        "exampleTranslation": "Слишком много лишних перерендеров вредят производительности."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schaffen-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schaffen",
+        "pos": "verb",
+        "translation": "справиться, успеть",
+        "hint": "справиться с задачей",
+        "praeteritum": "schaffte",
+        "perfekt": "hat geschafft",
+        "example": "Schaffen wir das Ticket noch bis zum Ende des Sprints?",
+        "exampleTranslation": "Успеем ли мы сделать этот тикет до конца спринта?"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schaffen-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schaffen",
+        "pos": "verb",
+        "translation": "создавать",
+        "hint": "создать что-то новое",
+        "praeteritum": "schuf",
+        "perfekt": "hat geschaffen",
+        "note": "в значении «создавать» — сильные формы schuf, hat geschaffen",
+        "example": "Mit dem neuen Onboarding wollen wir eine Umgebung schaffen, in der Juniors schnell lernen.",
+        "exampleTranslation": "Новым онбордингом мы хотим создать среду, в которой джуниоры быстро учатся."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schale",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Schale",
+        "article": "die",
+        "plural": "die Schalen",
+        "pos": "noun",
+        "translation": "кожура, скорлупа",
+        "note": "также: миска, чаша (eine Schale Müsli)",
+        "example": "Die Schale vom Bio-Apfel kann man ruhig mitessen.",
+        "exampleTranslation": "Кожуру био-яблока можно спокойно есть."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "essen",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:scham",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Scham",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "стыд",
+        "hint": "чувство; позор — Schande",
+        "example": "Aus Scham hat er seinen Fehler im Code tagelang verschwiegen.",
+        "exampleTranslation": "Из стыда он несколько дней скрывал свою ошибку в коде."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:scheinbuchung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Scheinbuchung",
+        "article": "die",
+        "plural": "die Scheinbuchungen",
+        "pos": "noun",
+        "translation": "фиктивное бронирование",
+        "example": "Das System muss vor Scheinbuchungen durch Bots geschützt werden.",
+        "exampleTranslation": "Систему нужно защитить от фиктивных бронирований со стороны ботов."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:scheinen-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "scheinen",
+        "pos": "verb",
+        "translation": "казаться",
+        "hint": "+ zu + Inf.",
+        "praeteritum": "schien",
+        "perfekt": "hat geschienen",
+        "example": "Der Code scheint einfach zu sein, aber er enthält einen versteckten Bug.",
+        "exampleTranslation": "Код кажется простым, но в нём есть скрытый баг."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:scheinen-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "scheinen",
+        "pos": "verb",
+        "translation": "светить",
+        "hint": "о солнце, свете",
+        "praeteritum": "schien",
+        "perfekt": "hat geschienen",
+        "example": "Heute scheint in Bonn endlich mal wieder die Sonne.",
+        "exampleTranslation": "Сегодня в Бонне наконец-то снова светит солнце."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schelle",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Schelle",
+        "article": "die",
+        "plural": "die Schellen",
+        "pos": "noun",
+        "translation": "оплеуха, затрещина",
+        "hint": "по лицу",
+        "note": "в значении «затрещина» — регионально (запад/север); также: бубенчик; хомут (техн.)",
+        "register": "umgs",
+        "example": "Für so einen Spruch hätte er von seinem Vater früher eine Schelle bekommen.",
+        "exampleTranslation": "За такое высказывание он раньше получил бы от отца затрещину."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:scheu",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "scheu",
+        "pos": "adj",
+        "translation": "пугливый, робкий",
+        "hint": "о животных и людях",
+        "example": "Unser Kater ist am Anfang etwas scheu, wenn Besuch kommt.",
+        "exampleTranslation": "Наш кот поначалу немного пуглив, когда приходят гости."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:scheuen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "scheuen",
+        "pos": "verb",
+        "translation": "избегать, бояться (чего-то)",
+        "praeteritum": "scheute",
+        "perfekt": "hat gescheut",
+        "note": "keine Mühe/Kosten scheuen — не жалеть усилий/затрат",
+        "example": "Viele Teams scheuen große Refactorings kurz vor dem Release.",
+        "exampleTranslation": "Многие команды избегают больших рефакторингов прямо перед релизом."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schieben-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schieben",
+        "pos": "verb",
+        "translation": "переносить, сдвигать (сроки, задачи)",
+        "hint": "по времени",
+        "praeteritum": "schob",
+        "perfekt": "hat geschoben",
+        "note": "nach hinten schieben — отложить; нейтрально: verschieben",
+        "register": "umgs",
+        "example": "Wir müssen dieses Ticket in den nächsten Sprint schieben.",
+        "exampleTranslation": "Нам придётся перенести этот тикет на следующий спринт."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schieben-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schieben",
+        "pos": "verb",
+        "translation": "двигать, толкать",
+        "hint": "физически",
+        "praeteritum": "schob",
+        "perfekt": "hat geschoben",
+        "example": "Kannst du mir helfen, den Schreibtisch ans Fenster zu schieben?",
+        "exampleTranslation": "Можешь помочь мне подвинуть письменный стол к окну?"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schief",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schief",
+        "pos": "adj",
+        "translation": "кривой, косой",
+        "note": "«пойти не так» — schiefgehen",
+        "example": "Das Bild im Büro hängt schief, kannst du es geraderücken?",
+        "exampleTranslation": "Картина в офисе висит криво, можешь её поправить?"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:schimpfen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schimpfen",
+        "pos": "verb",
+        "translation": "ругаться, ворчать",
+        "praeteritum": "schimpfte",
+        "perfekt": "hat geschimpft",
+        "rektion": "über + Akk.",
+        "note": "jdn. ausschimpfen — отругать кого-то; поговорка: Nicht geschimpft ist genug gelobt.",
+        "example": "Er schimpft ständig über die langsame Internetverbindung im Homeoffice.",
+        "exampleTranslation": "Он постоянно ругается на медленный интернет на удалёнке."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schlau",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schlau",
+        "pos": "adj",
+        "translation": "смекалистый, хитрый",
+        "hint": "умный вообще — klug",
+        "example": "Das war eine schlaue Lösung: ein Custom Hook statt drei fast gleicher Komponenten.",
+        "exampleTranslation": "Это было толковое решение: один кастомный хук вместо трёх почти одинаковых компонентов."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:auf-dem-schlauch-stehen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "auf dem Schlauch stehen",
+        "pos": "phrase",
+        "translation": "тупить, не соображать",
+        "note": "der Schlauch — шланг",
+        "register": "umgs",
+        "example": "Ich stehe gerade auf dem Schlauch und sehe den Fehler nicht.",
+        "exampleTranslation": "Я сейчас туплю и не вижу ошибку."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:schlauch",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Schlauch",
+        "article": "der",
+        "plural": "die Schläuche",
+        "pos": "noun",
+        "translation": "шланг",
+        "example": "Der Schlauch der Waschmaschine ist undicht, überall ist Wasser.",
+        "exampleTranslation": "Шланг стиральной машины протекает, везде вода."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:schlicht",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schlicht",
+        "pos": "adj",
+        "translation": "простой, скромный, без излишеств",
+        "hint": "без украшений",
+        "example": "Der Kunde wünscht sich ein schlichtes Design ohne Animationen.",
+        "exampleTranslation": "Заказчик хочет простой дизайн без анимаций."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:schlichtweg",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schlichtweg",
+        "pos": "adv",
+        "translation": "просто-напросто",
+        "example": "Viele qualifizierte Bewerber werden schlichtweg übersehen.",
+        "exampleTranslation": "Многих квалифицированных кандидатов просто-напросто не замечают."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:closure",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Closure",
+        "article": "die",
+        "plural": "die Closures",
+        "pos": "noun",
+        "translation": "замыкание (в JS)",
+        "example": "In diesem Hook greift die Closure noch auf einen veralteten State zu.",
+        "exampleTranslation": "В этом хуке замыкание всё ещё обращается к устаревшему состоянию."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:schlingen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schlingen",
+        "pos": "verb",
+        "translation": "обматывать, обвивать",
+        "praeteritum": "schlang",
+        "perfekt": "hat geschlungen",
+        "note": "жадно глотать — (hinunter)schlingen; про память говорят: Speicher fressen",
+        "example": "Sie schlang sich einen Schal um den Hals und lief zur Bahn.",
+        "exampleTranslation": "Она обмотала шею шарфом и побежала на электричку."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schlussendlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schlussendlich",
+        "pos": "adv",
+        "translation": "в конце концов, в итоге",
+        "hint": "после долгих обсуждений",
+        "example": "Schlussendlich haben wir uns für Next.js entschieden.",
+        "exampleTranslation": "В итоге мы выбрали Next.js."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:schlüpfen-in",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schlüpfen",
+        "pos": "verb",
+        "translation": "вживаться (в роль)",
+        "praeteritum": "schlüpfte",
+        "perfekt": "ist geschlüpft",
+        "rektion": "in + Akk.",
+        "example": "Im Prompt lassen wir die KI in die Rolle eines Senior-Entwicklers schlüpfen.",
+        "exampleTranslation": "В промпте мы заставляем ИИ вжиться в роль сеньор-разработчика.",
+        "hint": "в роль, образ",
+        "note": "также: in die Jacke schlüpfen — быстро надеть; aus dem Ei schlüpfen — вылупиться"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schmeißen-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schmeißen",
+        "pos": "verb",
+        "translation": "бросить (работу, учёбу)",
+        "hint": "уволиться, бросить",
+        "praeteritum": "schmiss",
+        "perfekt": "hat geschmissen",
+        "register": "umgs",
+        "example": "Er hat letzte Woche seinen Job geschmissen.",
+        "exampleTranslation": "На прошлой неделе он бросил работу."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schmeißen-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schmeißen",
+        "pos": "verb",
+        "translation": "швырять, кидать",
+        "hint": "бросать предмет",
+        "praeteritum": "schmiss",
+        "perfekt": "hat geschmissen",
+        "register": "umgs",
+        "example": "Schmeiß die alten Kabel einfach in die Kiste.",
+        "exampleTranslation": "Просто кинь старые кабели в коробку."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schmutzig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schmutzig",
+        "pos": "adj",
+        "translation": "грязный",
+        "example": "Nach dem Umzug war die ganze Wohnung schmutzig.",
+        "exampleTranslation": "После переезда вся квартира была грязной."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:die-schnauze-voll-haben",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "die Schnauze voll haben",
+        "pos": "phrase",
+        "translation": "быть сытым по горло",
+        "rektion": "von + Dat.",
+        "register": "umgs",
+        "example": "Ich habe von diesem endlosen Debugging die Schnauze voll.",
+        "exampleTranslation": "Я сыт по горло этой бесконечной отладкой."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:schneiden",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schneiden",
+        "pos": "verb",
+        "translation": "резать, стричь",
+        "praeteritum": "schnitt",
+        "perfekt": "hat geschnitten",
+        "example": "Ich muss mir am Samstag die Haare schneiden lassen.",
+        "exampleTranslation": "В субботу мне нужно подстричься."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:schnelllebigkeit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Schnelllebigkeit",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "быстротечность, стремительность перемен",
+        "example": "Die Schnelllebigkeit der Frontend-Welt ist anstrengend: Jedes Jahr gibt es ein neues Framework.",
+        "exampleTranslation": "Стремительность перемен во фронтенде утомляет: каждый год появляется новый фреймворк."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:schnittstelle",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Schnittstelle",
+        "article": "die",
+        "plural": "die Schnittstellen",
+        "pos": "noun",
+        "translation": "интерфейс, API, точка интеграции",
+        "hint": "между системами",
+        "example": "Wir brauchen eine stabile Schnittstelle zum Zahlungsanbieter.",
+        "exampleTranslation": "Нам нужен стабильный интерфейс для связи с платёжным провайдером."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:schon-jetzt",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schon jetzt",
+        "pos": "adv",
+        "translation": "уже сейчас",
+        "example": "Schon jetzt ist klar, dass das Projekt länger dauern wird.",
+        "exampleTranslation": "Уже сейчас понятно, что проект затянется."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:schonen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schonen",
+        "pos": "verb",
+        "translation": "беречь, щадить",
+        "hint": "не перегружать",
+        "praeteritum": "schonte",
+        "perfekt": "hat geschont",
+        "example": "Wir cachen die Antworten, um den Server zu schonen.",
+        "exampleTranslation": "Мы кешируем ответы, чтобы не перегружать сервер."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    }
+  ]
+}

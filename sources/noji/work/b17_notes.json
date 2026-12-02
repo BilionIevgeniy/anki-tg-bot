@@ -1,0 +1,1344 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:schrumpfen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schrumpfen",
+        "pos": "verb",
+        "translation": "сокращаться, уменьшаться",
+        "praeteritum": "schrumpfte",
+        "perfekt": "ist geschrumpft",
+        "example": "Nach dem Tree-Shaking ist das Bundle um 30 Prozent geschrumpft.",
+        "exampleTranslation": "После tree-shaking бандл уменьшился на 30 процентов."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "schrumpfen"
+    },
+    {
+      "externalId": "de:schutz-vor",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Schutz",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "защита (от)",
+        "rektion": "vor + Dat.",
+        "example": "Der Schutz vor Cyberangriffen hat bei uns Priorität.",
+        "exampleTranslation": "Защита от кибератак у нас в приоритете."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "schutz vor"
+    },
+    {
+      "externalId": "de:schwanken",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schwanken",
+        "pos": "verb",
+        "translation": "колебаться",
+        "praeteritum": "schwankte",
+        "perfekt": "hat geschwankt",
+        "note": "zwischen A und B schwanken — колебаться в выборе",
+        "example": "Die Serverauslastung schwankt im Laufe des Tages stark.",
+        "exampleTranslation": "Загрузка сервера в течение дня сильно колеблется."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "schwanken"
+    },
+    {
+      "externalId": "de:schweben",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schweben",
+        "pos": "verb",
+        "translation": "парить, висеть (в воздухе)",
+        "praeteritum": "schwebte",
+        "perfekt": "hat geschwebt",
+        "example": "Sobald die Maus über dem Element schwebt, wird der Tooltip angezeigt.",
+        "exampleTranslation": "Как только мышь зависает над элементом, появляется подсказка."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "schweben"
+    },
+    {
+      "externalId": "de:schweigen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schweigen",
+        "pos": "verb",
+        "translation": "молчать",
+        "praeteritum": "schwieg",
+        "perfekt": "hat geschwiegen",
+        "note": "молчать о чём-то — über etw. (Akk.) schweigen",
+        "example": "Im Meeting haben alle geschwiegen, als der Teamleiter nach Freiwilligen gefragt hat.",
+        "exampleTranslation": "На встрече все молчали, когда тимлид спросил, кто вызовется."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "schweigen"
+    },
+    {
+      "externalId": "de:schwindel-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Schwindel",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "головокружение",
+        "hint": "медицина",
+        "example": "Seit gestern leide ich unter Schwindel und gehe deshalb zum Hausarzt.",
+        "exampleTranslation": "Со вчерашнего дня у меня головокружение, поэтому я иду к терапевту."
+      },
+      "tags": [
+        "noji",
+        "arzt",
+        "noun"
+      ],
+      "_src": "schwindel"
+    },
+    {
+      "externalId": "de:schwindel-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Schwindel",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "обман, надувательство",
+        "hint": "мошенничество",
+        "register": "umgs",
+        "example": "Das angebliche Gewinnspiel per SMS ist ein Schwindel.",
+        "exampleTranslation": "Этот якобы розыгрыш по SMS — надувательство."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:schwören",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schwören",
+        "pos": "verb",
+        "translation": "клясться",
+        "praeteritum": "schwor",
+        "perfekt": "hat geschworen",
+        "example": "Ich schwöre, dass dieser Code gestern noch funktioniert hat!",
+        "exampleTranslation": "Клянусь, вчера этот код ещё работал!"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "schwören"
+    },
+    {
+      "externalId": "de:schädigen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schädigen",
+        "pos": "verb",
+        "translation": "наносить ущерб, вредить",
+        "hint": "нанести урон чему-то (Akk.)",
+        "praeteritum": "schädigte",
+        "perfekt": "hat geschädigt",
+        "rektion": "Akk.",
+        "example": "Das Datenleck hat den Ruf der Firma massiv geschädigt.",
+        "exampleTranslation": "Утечка данных сильно повредила репутации фирмы."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "schädigen"
+    },
+    {
+      "externalId": "de:schälen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "schälen",
+        "pos": "verb",
+        "translation": "чистить (от кожуры)",
+        "praeteritum": "schälte",
+        "perfekt": "hat geschält",
+        "example": "Ich schäle noch schnell die Kartoffeln, dann können wir kochen.",
+        "exampleTranslation": "Я быстро почищу картошку, и можно готовить."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "essen",
+        "verb"
+      ],
+      "_src": "schälen"
+    },
+    {
+      "externalId": "de:sich-schämen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sich schämen",
+        "pos": "verb",
+        "translation": "стыдиться, стесняться",
+        "praeteritum": "schämte sich",
+        "perfekt": "hat sich geschämt",
+        "rektion": "für + Akk.",
+        "example": "Krank zu sein ist kein Grund, sich zu schämen.",
+        "exampleTranslation": "Болеть — не повод стыдиться."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "schämen"
+    },
+    {
+      "externalId": "de:sich-etw-selbst-beibringen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sich (Dat.) etw. selbst beibringen",
+        "pos": "phrase",
+        "translation": "научиться самостоятельно",
+        "note": "brachte bei, hat beigebracht",
+        "example": "Ich habe mir das Programmieren selbst beigebracht.",
+        "exampleTranslation": "Я научился программированию самостоятельно."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "phrase"
+      ],
+      "_src": "selbst beibringen"
+    },
+    {
+      "externalId": "de:senken",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "senken",
+        "pos": "verb",
+        "translation": "снижать, понижать",
+        "hint": "что-то (≠ sinken)",
+        "praeteritum": "senkte",
+        "perfekt": "hat gesenkt",
+        "example": "Durch Lazy Loading konnten wir die Ladezeit deutlich senken.",
+        "exampleTranslation": "Благодаря ленивой загрузке мы смогли заметно снизить время загрузки."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "senken"
+    },
+    {
+      "externalId": "de:serverlast",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Serverlast",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "нагрузка на сервер",
+        "example": "Am Black Friday war die Serverlast dreimal so hoch wie sonst.",
+        "exampleTranslation": "В Чёрную пятницу нагрузка на сервер была втрое выше обычного."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "serverlast"
+    },
+    {
+      "externalId": "de:sicherheitsbegehung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Sicherheitsbegehung",
+        "article": "die",
+        "plural": "die Sicherheitsbegehungen",
+        "pos": "noun",
+        "translation": "обход (проверка) по технике безопасности",
+        "register": "formell",
+        "example": "Die jährliche Sicherheitsbegehung im Büro ist Pflicht.",
+        "exampleTranslation": "Ежегодная проверка техники безопасности в офисе обязательна."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ],
+      "_src": "sicherheitsbegehung"
+    },
+    {
+      "externalId": "de:sicherlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sicherlich",
+        "pos": "adv",
+        "translation": "несомненно, наверняка",
+        "example": "Sie kennen dieses Problem sicherlich aus eigenen Projekten.",
+        "exampleTranslation": "Вы наверняка знаете эту проблему по своим проектам."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ],
+      "_src": "sicherlich"
+    },
+    {
+      "externalId": "de:sichern-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sichern",
+        "pos": "verb",
+        "translation": "делать резервную копию, сохранять",
+        "hint": "бэкап",
+        "praeteritum": "sicherte",
+        "perfekt": "hat gesichert",
+        "example": "Du solltest deine Daten regelmäßig auf einer externen Festplatte sichern.",
+        "exampleTranslation": "Тебе стоит регулярно делать резервную копию данных на внешний диск."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "sichern"
+    },
+    {
+      "externalId": "de:sichern-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sichern",
+        "pos": "verb",
+        "translation": "обеспечивать, гарантировать",
+        "hint": "закрепить, обеспечить",
+        "praeteritum": "sicherte",
+        "perfekt": "hat gesichert",
+        "example": "Der neue Großkunde sichert uns die Finanzierung für das nächste Jahr.",
+        "exampleTranslation": "Новый крупный клиент обеспечивает нам финансирование на следующий год."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:sicherstellen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sicherstellen",
+        "pos": "verb",
+        "translation": "обеспечивать, удостоверяться",
+        "hint": "dass …",
+        "praeteritum": "stellte sicher",
+        "perfekt": "hat sichergestellt",
+        "example": "Wir müssen sicherstellen, dass das System nach dem Update stabil läuft.",
+        "exampleTranslation": "Нам нужно убедиться, что система после обновления работает стабильно."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "sicherstellen"
+    },
+    {
+      "externalId": "de:sichtung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Sichtung",
+        "article": "die",
+        "plural": "die Sichtungen",
+        "pos": "noun",
+        "translation": "просмотр, отбор (документов)",
+        "example": "Die Sichtung der Lebensläufe nimmt viel Zeit in Anspruch.",
+        "exampleTranslation": "Просмотр резюме отнимает много времени."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "noun"
+      ],
+      "_src": "sichtung"
+    },
+    {
+      "externalId": "de:signieren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "signieren",
+        "pos": "verb",
+        "translation": "подписывать (цифровой подписью, автографом)",
+        "hint": "≠ unterschreiben",
+        "praeteritum": "signierte",
+        "perfekt": "hat signiert",
+        "example": "Vor dem Release müssen wir die App mit unserem Zertifikat signieren.",
+        "exampleTranslation": "Перед релизом нам нужно подписать приложение нашим сертификатом."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "signieren"
+    },
+    {
+      "externalId": "de:silbe",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Silbe",
+        "article": "die",
+        "plural": "die Silben",
+        "pos": "noun",
+        "translation": "слог",
+        "example": "Im Deutschen wird meistens die erste Silbe betont.",
+        "exampleTranslation": "В немецком ударение обычно падает на первый слог."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "silbe"
+    },
+    {
+      "externalId": "de:singsang",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Singsang",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "монотонное напевание, однообразный говор",
+        "example": "Er las den Bericht in einem monotonen Singsang vor.",
+        "exampleTranslation": "Он зачитывал отчёт монотонным голосом нараспев."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ],
+      "_src": "singsang"
+    },
+    {
+      "externalId": "de:umbenennen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umbenennen",
+        "pos": "verb",
+        "translation": "переименовывать",
+        "praeteritum": "benannte um",
+        "perfekt": "hat umbenannt",
+        "example": "Bitte benenne die Funktion so um, dass man sieht, was sie zurückgibt.",
+        "exampleTranslation": "Пожалуйста, переименуй функцию так, чтобы было видно, что она возвращает."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "sinnfremd umbenennen"
+    },
+    {
+      "externalId": "de:skizze",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Skizze",
+        "article": "die",
+        "plural": "die Skizzen",
+        "pos": "noun",
+        "translation": "набросок, эскиз",
+        "example": "Ich habe eine erste Skizze für das neue Dashboard gemacht.",
+        "exampleTranslation": "Я сделал первый набросок нового дашборда."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "skizze"
+    },
+    {
+      "externalId": "de:skonto-gewähren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Skonto gewähren",
+        "pos": "phrase",
+        "translation": "предоставлять скидку за быструю оплату",
+        "note": "das (auch: der) Skonto",
+        "register": "formell",
+        "example": "Bei Zahlung innerhalb von zehn Tagen gewähren wir 2 % Skonto.",
+        "exampleTranslation": "При оплате в течение десяти дней мы даём скидку 2 %."
+      },
+      "tags": [
+        "noji",
+        "geld",
+        "phrase"
+      ],
+      "_src": "skonto gewähren"
+    },
+    {
+      "externalId": "de:solch",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "solch",
+        "pos": "other",
+        "translation": "такой, подобный",
+        "hint": "формальнее, чем so ein",
+        "example": "Eine solche Lösung haben wir im letzten Projekt schon getestet.",
+        "exampleTranslation": "Подобное решение мы уже тестировали в прошлом проекте."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "other"
+      ],
+      "_src": "solch"
+    },
+    {
+      "externalId": "de:somit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "somit",
+        "pos": "adv",
+        "translation": "таким образом, тем самым",
+        "hint": "следовательно",
+        "example": "Der Bug ist behoben, somit können wir heute deployen.",
+        "exampleTranslation": "Баг исправлен, таким образом, мы можем сегодня деплоить."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ],
+      "_src": "somit"
+    },
+    {
+      "externalId": "de:sorgen-für",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sorgen",
+        "pos": "verb",
+        "translation": "обеспечивать, заботиться о",
+        "hint": "позаботиться, чтобы было",
+        "praeteritum": "sorgte",
+        "perfekt": "hat gesorgt",
+        "rektion": "für + Akk.",
+        "example": "Wer sorgt dafür, dass die Backups jede Nacht laufen?",
+        "exampleTranslation": "Кто следит за тем, чтобы бэкапы запускались каждую ночь?"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "sorgen für"
+    },
+    {
+      "externalId": "de:sorgfältig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sorgfältig",
+        "pos": "adj",
+        "translation": "тщательный, аккуратный",
+        "example": "Bitte prüf den Code sorgfältig, bevor du ihn mergst.",
+        "exampleTranslation": "Пожалуйста, тщательно проверь код, прежде чем мёржить."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "sorgfältig"
+    },
+    {
+      "externalId": "de:abwicklung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Abwicklung",
+        "article": "die",
+        "plural": "die Abwicklungen",
+        "pos": "noun",
+        "translation": "проведение, оформление (заказа, сделки)",
+        "hint": "процесс от начала до конца",
+        "note": "также: ликвидация (фирмы)",
+        "example": "Die Abwicklung der Rücksendung hat nur zwei Tage gedauert.",
+        "exampleTranslation": "Оформление возврата заняло всего два дня."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "sorgfältige abwicklung"
+    },
+    {
+      "externalId": "de:sowas",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sowas",
+        "pos": "other",
+        "translation": "такое, что-то подобное",
+        "note": "= so etwas",
+        "register": "umgs",
+        "example": "Sowas habe ich vorher noch nie gesehen.",
+        "exampleTranslation": "Такого я раньше никогда не видел."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "other"
+      ],
+      "_src": "sowas"
+    },
+    {
+      "externalId": "de:soweit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "soweit",
+        "pos": "other",
+        "translation": "насколько (мне известно)",
+        "hint": "союз",
+        "example": "Soweit ich weiß, läuft der Server wieder.",
+        "exampleTranslation": "Насколько я знаю, сервер снова работает."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "other"
+      ],
+      "_src": "soweit"
+    },
+    {
+      "externalId": "de:so-weit-sein",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "so weit sein",
+        "pos": "phrase",
+        "translation": "быть готовым; наступить (о моменте)",
+        "note": "es ist so weit — время пришло; пишется раздельно",
+        "example": "Sag Bescheid, wenn du mit dem Review so weit bist.",
+        "exampleTranslation": "Скажи, когда будешь готов с ревью."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:sowieso",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sowieso",
+        "pos": "adv",
+        "translation": "всё равно, и так",
+        "example": "Wir müssen diese Komponente sowieso in React neu schreiben.",
+        "exampleTranslation": "Нам всё равно придётся переписать этот компонент на React."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adv"
+      ],
+      "_src": "sowieso"
+    },
+    {
+      "externalId": "de:spaced-repetition",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Spaced Repetition",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "интервальные повторения",
+        "example": "Mit Spaced Repetition lerne ich jeden Tag zwanzig neue Vokabeln.",
+        "exampleTranslation": "С помощью интервальных повторений я учу каждый день двадцать новых слов."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "spaced repetition"
+    },
+    {
+      "externalId": "de:spalte",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Spalte",
+        "article": "die",
+        "plural": "die Spalten",
+        "pos": "noun",
+        "translation": "столбец, колонка",
+        "hint": "в таблице, на доске",
+        "example": "Füg in die Tabelle eine neue Spalte für das Erstelldatum ein.",
+        "exampleTranslation": "Добавь в таблицу новый столбец для даты создания."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "spalte"
+    },
+    {
+      "externalId": "de:speichern",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "speichern",
+        "pos": "verb",
+        "translation": "сохранять, хранить",
+        "hint": "файл, данные",
+        "praeteritum": "speicherte",
+        "perfekt": "hat gespeichert",
+        "example": "Die Nutzerdaten werden auf Servern in Frankfurt gespeichert.",
+        "exampleTranslation": "Данные пользователей хранятся на серверах во Франкфурте."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "speichern"
+    },
+    {
+      "externalId": "de:sperren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sperren",
+        "pos": "verb",
+        "translation": "блокировать; перекрывать",
+        "praeteritum": "sperrte",
+        "perfekt": "hat gesperrt",
+        "example": "Wir müssen diesen Account aus Sicherheitsgründen sperren.",
+        "exampleTranslation": "Нам нужно заблокировать этот аккаунт из соображений безопасности."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "sperren"
+    },
+    {
+      "externalId": "de:spezialisiert-auf",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "spezialisiert",
+        "pos": "adj",
+        "translation": "специализирующийся (на)",
+        "rektion": "auf + Akk.",
+        "example": "Unsere Agentur ist auf barrierefreie Webanwendungen spezialisiert.",
+        "exampleTranslation": "Наше агентство специализируется на доступных веб-приложениях."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "adj"
+      ],
+      "_src": "spezialisiert auf"
+    },
+    {
+      "externalId": "de:sprechen-mit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sprechen",
+        "pos": "verb",
+        "translation": "говорить (с кем-то)",
+        "praeteritum": "sprach",
+        "perfekt": "hat gesprochen",
+        "rektion": "mit + Dat.",
+        "note": "du sprichst",
+        "example": "Ich muss nach dem Daily kurz mit dem Teamleiter sprechen.",
+        "exampleTranslation": "Мне нужно после дейли коротко поговорить с тимлидом."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "sprechen mit"
+    },
+    {
+      "externalId": "de:sprechen-über",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sprechen",
+        "pos": "verb",
+        "translation": "говорить (о чём-то)",
+        "praeteritum": "sprach",
+        "perfekt": "hat gesprochen",
+        "rektion": "über + Akk.",
+        "note": "du sprichst",
+        "example": "In der Retro sprechen wir über die Ziele für das nächste Quartal.",
+        "exampleTranslation": "На ретро мы говорим о целях на следующий квартал."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "sprechen über"
+    },
+    {
+      "externalId": "de:sprechhemmung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Sprechhemmung",
+        "article": "die",
+        "plural": "die Sprechhemmungen",
+        "pos": "noun",
+        "translation": "скованность в речи, страх говорить",
+        "hint": "≠ Sprachbarriere",
+        "note": "обычно во мн. ч.",
+        "example": "Regelmäßiges Üben hilft, Sprechhemmungen abzubauen.",
+        "exampleTranslation": "Регулярная практика помогает избавиться от страха говорить."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "sprechhemmungen"
+    },
+    {
+      "externalId": "de:sprit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Sprit",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "бензин, горючее",
+        "register": "umgs",
+        "example": "Ich muss noch tanken, der Sprit reicht nicht bis Köln.",
+        "exampleTranslation": "Мне ещё надо заправиться, бензина не хватит до Кёльна."
+      },
+      "tags": [
+        "noji",
+        "auto",
+        "noun"
+      ],
+      "_src": "sprit"
+    },
+    {
+      "externalId": "de:spuren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "spuren",
+        "pos": "verb",
+        "translation": "слушаться, подчиняться",
+        "praeteritum": "spurte",
+        "perfekt": "hat gespurt",
+        "note": "≠ spüren (чувствовать); spurten — рвануть, бежать спринтом",
+        "register": "umgs",
+        "example": "Bei unserem alten Chef musste jeder spuren.",
+        "exampleTranslation": "У нашего старого шефа все должны были ходить по струнке."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "spurten / spuren"
+    },
+    {
+      "externalId": "de:spüren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "spüren",
+        "pos": "verb",
+        "translation": "чувствовать, ощущать",
+        "hint": "ощущать (атмосферу, эффект)",
+        "praeteritum": "spürte",
+        "perfekt": "hat gespürt",
+        "example": "Vor der Deadline kann man die Anspannung im Team deutlich spüren.",
+        "exampleTranslation": "Перед дедлайном в команде отчётливо ощущается напряжение."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "spüren"
+    },
+    {
+      "externalId": "de:stakeholder",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Stakeholder",
+        "article": "der",
+        "plural": "die Stakeholder",
+        "pos": "noun",
+        "translation": "стейкхолдер, заинтересованное лицо",
+        "example": "Wir müssen die Änderungen mit den wichtigsten Stakeholdern abstimmen.",
+        "exampleTranslation": "Нам нужно согласовать изменения с ключевыми стейкхолдерами."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "stakeholder"
+    },
+    {
+      "externalId": "de:stammen-aus",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stammen",
+        "pos": "verb",
+        "translation": "происходить, быть родом (из)",
+        "praeteritum": "stammte",
+        "perfekt": "hat gestammt",
+        "rektion": "aus + Dat.",
+        "example": "Diese Daten stammen aus dem alten Legacy-System.",
+        "exampleTranslation": "Эти данные взяты из старой легаси-системы."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "stammen"
+    },
+    {
+      "externalId": "de:standardmäßig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "standardmäßig",
+        "pos": "adv",
+        "translation": "по умолчанию",
+        "example": "Standardmäßig ist der Dark Mode deaktiviert.",
+        "exampleTranslation": "По умолчанию тёмная тема выключена."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adv"
+      ],
+      "_src": "standardmäßig"
+    },
+    {
+      "externalId": "de:starren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "starren",
+        "pos": "verb",
+        "translation": "пристально смотреть, уставиться",
+        "praeteritum": "starrte",
+        "perfekt": "hat gestarrt",
+        "rektion": "auf + Akk.",
+        "example": "Er starrte eine Stunde auf den Monitor, ohne den Fehler zu finden.",
+        "exampleTranslation": "Он час пялился в монитор, но так и не нашёл ошибку."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "starren"
+    },
+    {
+      "externalId": "de:starr",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "starr",
+        "pos": "adj",
+        "translation": "жёсткий, негибкий",
+        "hint": "о правилах, процессах",
+        "example": "Ein starres Verfahren bremst oft Innovationen.",
+        "exampleTranslation": "Жёсткая процедура часто тормозит инновации."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ],
+      "_src": "starres verfahren"
+    },
+    {
+      "externalId": "de:staub",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Staub",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "пыль",
+        "example": "Staub im Serverraum ist ein echtes Problem für die Hardware.",
+        "exampleTranslation": "Пыль в серверной — настоящая проблема для железа."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "staub"
+    },
+    {
+      "externalId": "de:stauchen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stauchen",
+        "pos": "verb",
+        "translation": "сжимать, сплющивать",
+        "praeteritum": "stauchte",
+        "perfekt": "hat gestaucht",
+        "example": "Das Logo darf beim Skalieren nicht gestaucht werden.",
+        "exampleTranslation": "При масштабировании логотип нельзя сплющивать."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "stauchen"
+    },
+    {
+      "externalId": "de:stecken-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stecken",
+        "pos": "verb",
+        "translation": "торчать, находиться (внутри)",
+        "hint": "ключ, флешка",
+        "praeteritum": "steckte",
+        "perfekt": "hat gesteckt",
+        "note": "переходное: etw. in etw. stecken — вставлять, совать",
+        "example": "Der Schlüssel steckt noch im Schloss.",
+        "exampleTranslation": "Ключ всё ещё торчит в замке."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "stecken"
+    },
+    {
+      "externalId": "de:stecken-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stecken",
+        "pos": "verb",
+        "translation": "находиться (на стадии, в ситуации)",
+        "hint": "застрять на этапе",
+        "praeteritum": "steckte",
+        "perfekt": "hat gesteckt",
+        "rektion": "in + Dat.",
+        "example": "Das Projekt steckt noch in der Testphase.",
+        "exampleTranslation": "Проект всё ещё находится на стадии тестирования."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:stecken-bleiben",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stecken bleiben",
+        "pos": "verb",
+        "translation": "застрять",
+        "praeteritum": "blieb stecken",
+        "perfekt": "ist stecken geblieben",
+        "note": "допустимо и слитно: steckenbleiben",
+        "example": "Der Ladebalken ist bei 90 Prozent stecken geblieben.",
+        "exampleTranslation": "Прогресс-бар застрял на 90 процентах."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "steckenbleiben"
+    },
+    {
+      "externalId": "de:stehen-für",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stehen",
+        "pos": "verb",
+        "translation": "означать, обозначать",
+        "praeteritum": "stand",
+        "perfekt": "hat gestanden",
+        "rektion": "für + Akk.",
+        "example": "Die Abkürzung PR steht für Pull Request.",
+        "exampleTranslation": "Аббревиатура PR означает Pull Request."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "stehen für"
+    },
+    {
+      "externalId": "de:im-vordergrund-stehen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "im Vordergrund stehen",
+        "pos": "phrase",
+        "translation": "быть на первом плане, в приоритете",
+        "example": "Bei uns steht die Zufriedenheit der Nutzer im Vordergrund.",
+        "exampleTranslation": "У нас на первом месте — удовлетворённость пользователей."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ],
+      "_src": "stehen im vordergrund"
+    },
+    {
+      "externalId": "de:stehlen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stehlen",
+        "pos": "verb",
+        "translation": "красть, воровать",
+        "praeteritum": "stahl",
+        "perfekt": "hat gestohlen",
+        "note": "du stiehlst, er stiehlt",
+        "example": "Mir wurde am Bonner Hauptbahnhof das Fahrrad gestohlen.",
+        "exampleTranslation": "У меня на главном вокзале Бонна украли велосипед."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "stehlen"
+    },
+    {
+      "externalId": "de:stellung-beziehen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Stellung beziehen",
+        "pos": "phrase",
+        "translation": "занимать позицию, высказываться",
+        "rektion": "zu + Dat.",
+        "note": "bezog, hat bezogen",
+        "example": "Bitte bezieh zum Vorschlag des Architekten Stellung, bevor wir abstimmen.",
+        "exampleTranslation": "Пожалуйста, выскажись по предложению архитектора, прежде чем мы будем голосовать."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ],
+      "_src": "stellung beziehen"
+    },
+    {
+      "externalId": "de:sterben",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sterben",
+        "pos": "verb",
+        "translation": "умирать",
+        "praeteritum": "starb",
+        "perfekt": "ist gestorben",
+        "note": "du stirbst, er stirbt",
+        "example": "Die Pflanzen im Büro sterben, weil niemand sie gießt.",
+        "exampleTranslation": "Растения в офисе гибнут, потому что их никто не поливает."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "sterben"
+    },
+    {
+      "externalId": "de:stets",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stets",
+        "pos": "adv",
+        "translation": "всегда, неизменно",
+        "note": "«stets bemüht» в Arbeitszeugnis — завуалированная плохая оценка",
+        "register": "formell",
+        "example": "Jeder Commit muss stets durch ein Review, bevor er in main landet.",
+        "exampleTranslation": "Каждый коммит всегда должен пройти ревью, прежде чем попасть в main."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ],
+      "_src": "stets"
+    },
+    {
+      "externalId": "de:steuern",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "steuern",
+        "pos": "verb",
+        "translation": "управлять, регулировать",
+        "hint": "процессом, системой",
+        "praeteritum": "steuerte",
+        "perfekt": "hat gesteuert",
+        "note": "≠ die Steuern — налоги",
+        "example": "Über Feature-Flags steuern wir, welche Nutzer die neue Funktion sehen.",
+        "exampleTranslation": "Через фича-флаги мы управляем тем, какие пользователи видят новую функцию."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "steuern"
+    },
+    {
+      "externalId": "de:steuerung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Steuerung",
+        "article": "die",
+        "plural": "die Steuerungen",
+        "pos": "noun",
+        "translation": "управление",
+        "example": "Die Steuerung dieser App ist sehr intuitiv.",
+        "exampleTranslation": "Управление этим приложением очень интуитивное."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "steuerung"
+    },
+    {
+      "externalId": "de:stil",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Stil",
+        "article": "der",
+        "plural": "die Stile",
+        "pos": "noun",
+        "translation": "стиль",
+        "example": "Im ganzen Projekt halten wir uns an denselben Stil, dafür sorgt Prettier.",
+        "exampleTranslation": "Во всём проекте мы придерживаемся одного стиля, за этим следит Prettier."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "stil"
+    },
+    {
+      "externalId": "de:stilllegung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Stilllegung",
+        "article": "die",
+        "plural": "die Stilllegungen",
+        "pos": "noun",
+        "translation": "вывод из эксплуатации, закрытие",
+        "example": "Nach der Stilllegung des alten Servers laufen alle Dienste in der Cloud.",
+        "exampleTranslation": "После вывода старого сервера из эксплуатации все сервисы работают в облаке."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "stilllegung"
+    },
+    {
+      "externalId": "de:stimmen-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stimmen",
+        "pos": "verb",
+        "translation": "быть верным, соответствовать",
+        "hint": "о фактах, данных",
+        "praeteritum": "stimmte",
+        "perfekt": "hat gestimmt",
+        "example": "Die Zahlen im Report stimmen nicht, bitte prüf die Query noch mal.",
+        "exampleTranslation": "Цифры в отчёте неверные, проверь, пожалуйста, запрос ещё раз."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:stimmen-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stimmen",
+        "pos": "verb",
+        "translation": "настраивать (инструмент)",
+        "hint": "музыка",
+        "praeteritum": "stimmte",
+        "perfekt": "hat gestimmt",
+        "example": "Bevor man spielt, muss man die Gitarre richtig stimmen.",
+        "exampleTranslation": "Перед игрой гитару нужно правильно настроить."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "stimmen"
+    }
+  ],
+  "_dropped": [
+    {
+      "key": "schweigen von",
+      "reason": "дубль группы schweigen (de:schweigen); «schweigen von» неверно, правильно über + Akk."
+    },
+    {
+      "key": "selbstverständlich ist mir bewusst, dass",
+      "reason": "дубль de:sich-bewusst-sein (шаблонная фраза из письма)"
+    },
+    {
+      "key": "stammen aus",
+      "reason": "дубль группы stammen (de:stammen-aus)"
+    }
+  ]
+}
