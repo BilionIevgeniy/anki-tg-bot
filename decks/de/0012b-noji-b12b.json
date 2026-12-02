@@ -22,8 +22,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "etwas kommt zur anwendung"
+      ]
     },
     {
       "externalId": "de:mindern",
@@ -43,8 +42,7 @@
         "noji",
         "geld",
         "verb"
-      ],
-      "_src": "etwas mindern"
+      ]
     },
     {
       "externalId": "de:sich-etwas-reinprügeln",
@@ -53,8 +51,8 @@
         "lemma": "sich etwas reinprügeln",
         "pos": "verb",
         "translation": "вдалбливать себе в голову, зубрить",
-        "praeteritum": "prügelte sich rein",
-        "perfekt": "hat sich reingeprügelt",
+        "praeteritum": "prügelte sich etw. rein",
+        "perfekt": "hat sich etw. reingeprügelt",
         "rektion": "sich (Dat.) + Akk.",
         "register": "umgs",
         "example": "Vor der Prüfung musste ich mir die ganzen Paragraphen in einer Nacht reinprügeln.",
@@ -64,8 +62,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "etwas reinprügeln"
+      ]
     },
     {
       "externalId": "de:streichen",
@@ -85,8 +82,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "etwas streichen"
+      ]
     },
     {
       "externalId": "de:sich-etwas-vorbehalten",
@@ -107,8 +103,7 @@
         "noji",
         "behörde",
         "verb"
-      ],
-      "_src": "etwas vorbehalten"
+      ]
     },
     {
       "externalId": "de:sich-etwas-vornehmen",
@@ -129,8 +124,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "etwas vornehmen"
+      ]
     },
     {
       "externalId": "de:zur-diskussion-stellen",
@@ -148,8 +142,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "etwas zur diskussion stellen"
+      ]
     },
     {
       "externalId": "de:existieren",
@@ -167,8 +160,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "existieren"
+      ]
     },
     {
       "externalId": "de:experimentieren",
@@ -187,8 +179,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "experimentieren mit"
+      ]
     },
     {
       "externalId": "de:explizit",
@@ -204,8 +195,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "explizit"
+      ]
     },
     {
       "externalId": "de:fahrgeschäft",
@@ -223,8 +213,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "fahrgeschäft"
+      ]
     },
     {
       "externalId": "de:fairness",
@@ -243,8 +232,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "fairness"
+      ]
     },
     {
       "externalId": "de:fallstrick",
@@ -262,8 +250,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "fallstrick"
+      ]
     },
     {
       "externalId": "de:fangen",
@@ -282,8 +269,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "fangen"
+      ]
     },
     {
       "externalId": "de:fassen",
@@ -303,8 +289,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "fassen"
+      ]
     },
     {
       "externalId": "de:fazit",
@@ -324,8 +309,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "fazit"
+      ]
     },
     {
       "externalId": "de:anpassung",
@@ -344,8 +328,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "fehlende anpassung an"
+      ]
     },
     {
       "externalId": "de:fehlerhaft",
@@ -361,8 +344,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "fehlerhaft"
+      ]
     },
     {
       "externalId": "de:irrtümlich",
@@ -379,8 +361,7 @@
         "noji",
         "behörde",
         "adj"
-      ],
-      "_src": "fehlerhaft / irrtümlich"
+      ]
     },
     {
       "externalId": "de:feilen-an",
@@ -399,8 +380,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "feilen an"
+      ]
     },
     {
       "externalId": "de:feinheit",
@@ -419,8 +399,7 @@
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "feinheit"
+      ]
     },
     {
       "externalId": "de:fenstergriff",
@@ -432,14 +411,13 @@
         "pos": "noun",
         "translation": "оконная ручка",
         "example": "Der Fenstergriff im Schlafzimmer ist locker, ich rufe den Hausmeister an.",
-        "exampleTranslation": "Оконная ручка в спальне шатается, позвоню завхозу."
+        "exampleTranslation": "Оконная ручка в спальне шатается, позвоню хаусмайстеру (завхозу)."
       },
       "tags": [
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "fenstergriff"
+      ]
     },
     {
       "externalId": "de:ferse",
@@ -457,8 +435,7 @@
         "noji",
         "arzt",
         "noun"
-      ],
-      "_src": "ferse"
+      ]
     },
     {
       "externalId": "de:fertigbekommen",
@@ -477,8 +454,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "fertigbekommen"
+      ]
     },
     {
       "externalId": "de:fertigstellung",
@@ -496,8 +472,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "fertigstellung"
+      ]
     },
     {
       "externalId": "de:fest-entschlossen-sein",
@@ -514,8 +489,7 @@
         "noji",
         "bewerbung",
         "phrase"
-      ],
-      "_src": "fest entschlossen sein"
+      ]
     },
     {
       "externalId": "de:fester-arbeitsplatz",
@@ -535,8 +509,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "feste arbeitsplatz"
+      ]
     },
     {
       "externalId": "de:festgefahren",
@@ -552,8 +525,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "festgefahren"
+      ]
     },
     {
       "externalId": "de:festhalten",
@@ -573,8 +545,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "festhalten"
+      ]
     },
     {
       "externalId": "de:festlegen",
@@ -593,8 +564,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "festlegen"
+      ]
     },
     {
       "externalId": "de:feststellen",
@@ -613,8 +583,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "feststellen"
+      ]
     },
     {
       "externalId": "de:sich-fetzen",
@@ -634,8 +603,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "fetzen wegen"
+      ]
     },
     {
       "externalId": "de:feucht",
@@ -652,8 +620,7 @@
         "noji",
         "alltag",
         "adj"
-      ],
-      "_src": "feucht"
+      ]
     },
     {
       "externalId": "de:feuchtigkeit",
@@ -671,8 +638,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "feuchtigkeit"
+      ]
     },
     {
       "externalId": "de:flach",
@@ -688,8 +654,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "flach"
+      ]
     },
     {
       "externalId": "de:flachzange-1",
@@ -701,15 +666,14 @@
         "pos": "noun",
         "translation": "плоскогубцы",
         "hint": "инструмент",
-        "example": "Für die Montage des Regals brauchst du eine Flachzange.",
-        "exampleTranslation": "Для сборки стеллажа тебе понадобятся плоскогубцы."
+        "example": "Mit der Flachzange habe ich den verbogenen Draht wieder geradegebogen.",
+        "exampleTranslation": "Плоскогубцами я снова выпрямил погнутую проволоку."
       },
       "tags": [
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:flachzange-2",
@@ -729,8 +693,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "flachzange"
+      ]
     },
     {
       "externalId": "de:fleißig",
@@ -740,14 +703,13 @@
         "pos": "adj",
         "translation": "прилежный, усердный",
         "example": "Die neue Werkstudentin ist sehr fleißig und schreibt sogar Tests ohne Aufforderung.",
-        "exampleTranslation": "Новая студентка-практикантка очень усердная и даже без напоминаний пишет тесты."
+        "exampleTranslation": "Новая студентка-совместительница (Werkstudentin) очень усердная и даже без просьб пишет тесты."
       },
       "tags": [
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "fleißig / einbürgern"
+      ]
     },
     {
       "externalId": "de:einbürgern",
@@ -767,8 +729,7 @@
         "noji",
         "behörde",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:sich-einbürgern",
@@ -787,8 +748,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:floskel",
@@ -806,8 +766,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "floskel"
+      ]
     },
     {
       "externalId": "de:flucht",
@@ -826,8 +785,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "flucht"
+      ]
     },
     {
       "externalId": "de:flöten-gehen",
@@ -846,8 +804,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "flöten gehen"
+      ]
     },
     {
       "externalId": "de:forum",
@@ -865,8 +822,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "foren"
+      ]
     },
     {
       "externalId": "de:fortfahren",
@@ -888,8 +844,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "fortfahren"
+      ]
     },
     {
       "externalId": "de:fortgeschritten",
@@ -905,8 +860,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "fortgeschritten"
+      ]
     },
     {
       "externalId": "de:frage-nach",
@@ -926,8 +880,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "frage nach"
+      ]
     },
     {
       "externalId": "de:freigabe",
@@ -940,14 +893,13 @@
         "translation": "одобрение, разрешение",
         "hint": "зелёный свет на релиз",
         "example": "Ohne die fachliche Freigabe vom Product Owner dürfen wir nicht deployen.",
-        "exampleTranslation": "Без предметного одобрения от продакт-оунера нам нельзя деплоить."
+        "exampleTranslation": "Без согласования по содержанию от продакт-оунера нам нельзя деплоить."
       },
       "tags": [
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "freigabe"
+      ]
     },
     {
       "externalId": "de:sich-freuen-auf",
@@ -967,8 +919,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "freuen auf/über"
+      ]
     },
     {
       "externalId": "de:sich-freuen-über",
@@ -988,8 +939,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:fristgemäß",
@@ -1006,8 +956,7 @@
         "noji",
         "behörde",
         "adj"
-      ],
-      "_src": "fristgemäß"
+      ]
     },
     {
       "externalId": "de:froh-über",
@@ -1024,8 +973,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "froh über"
+      ]
     },
     {
       "externalId": "de:fröhlich",
@@ -1042,8 +990,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "fröhlich"
+      ]
     },
     {
       "externalId": "de:fungieren-als",
@@ -1062,8 +1009,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "fungieren als"
+      ]
     },
     {
       "externalId": "de:furcht",
@@ -1083,8 +1029,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "furcht vor"
+      ]
     },
     {
       "externalId": "de:fähig-zu",
@@ -1102,8 +1047,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "fähig zu"
+      ]
     },
     {
       "externalId": "de:fördern",
@@ -1122,8 +1066,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "fördern"
+      ]
     },
     {
       "externalId": "de:förderung",
@@ -1142,8 +1085,7 @@
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "förderung"
+      ]
     },
     {
       "externalId": "de:sich-fügen",
@@ -1163,8 +1105,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "fügen"
+      ]
     },
     {
       "externalId": "de:fürsprecher",
@@ -1174,17 +1115,16 @@
         "lemma": "Fürsprecher",
         "plural": "die Fürsprecher",
         "pos": "noun",
-        "translation": "заступник, ходатай",
+        "translation": "заступник, ходатай, сторонник",
         "example": "Unser Teamlead war im Management ein starker Fürsprecher für mehr Homeoffice.",
-        "exampleTranslation": "Наш тимлид был перед руководством сильным заступником за больше удалёнки.",
+        "exampleTranslation": "Наш тимлид перед руководством горячо отстаивал идею расширить удалёнку.",
         "note": "weiblich: die Fürsprecherin"
       },
       "tags": [
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "fürsprecher"
+      ]
     },
     {
       "externalId": "de:ganzheitlich",
@@ -1193,15 +1133,14 @@
         "lemma": "ganzheitlich",
         "pos": "adj",
         "translation": "целостный, комплексный",
-        "example": "Unsere Firma will die Gesundheit der Mitarbeitenden ganzheitlich fördern, mit Yoga und Rückenkursen.",
-        "exampleTranslation": "Наша фирма хочет комплексно заботиться о здоровье сотрудников: йога, курсы для спины."
+        "example": "Unsere Firma fördert die Gesundheit der Mitarbeitenden ganzheitlich – mit Yoga und Rückenkursen.",
+        "exampleTranslation": "Наша фирма комплексно заботится о здоровье сотрудников: йога, курсы для спины."
       },
       "tags": [
         "noji",
         "arzt",
         "adj"
-      ],
-      "_src": "ganzheitliche gesundheit fördern"
+      ]
     },
     {
       "externalId": "de:gedanke",
@@ -1221,8 +1160,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "gedanke"
+      ]
     },
     {
       "externalId": "de:gedenken",
@@ -1243,8 +1181,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "gedenken"
+      ]
     },
     {
       "externalId": "de:gedächtnisspur",
@@ -1263,8 +1200,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "gedächtnisspuren"
+      ]
     },
     {
       "externalId": "de:geeignet",
@@ -1281,8 +1217,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "geeignet"
+      ]
     },
     {
       "externalId": "de:gefolgt-von",
@@ -1299,8 +1234,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "gefolgt von"
+      ]
     },
     {
       "externalId": "de:gefährden",
@@ -1318,8 +1252,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "gefährden"
+      ]
     },
     {
       "externalId": "de:gefährdet",
@@ -1335,8 +1268,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "gefährdet"
+      ]
     },
     {
       "externalId": "de:gefängnis",
@@ -1354,8 +1286,7 @@
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "gefängnis"
+      ]
     },
     {
       "externalId": "de:gefüge",
@@ -1374,8 +1305,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "gefüge"
+      ]
     },
     {
       "externalId": "de:gegeben",
@@ -1391,8 +1321,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "gegeben"
+      ]
     },
     {
       "externalId": "de:gegebenenfalls",
@@ -1410,8 +1339,7 @@
         "noji",
         "behörde",
         "adv"
-      ],
-      "_src": "gegebenenfalls"
+      ]
     },
     {
       "externalId": "de:gegen-eine-wand-rennen",
@@ -1430,8 +1358,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "gegen eine wand rennen"
+      ]
     },
     {
       "externalId": "de:gegen-ende",
@@ -1448,8 +1375,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "gegen ende"
+      ]
     },
     {
       "externalId": "de:sich-wehren",
@@ -1468,8 +1394,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "gegen etwas wehren"
+      ]
     },
     {
       "externalId": "de:gegenfrage",
@@ -1487,8 +1412,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "gegenfragen erzwingen"
+      ]
     },
     {
       "externalId": "de:gegenwart",
@@ -1508,8 +1432,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "gegenwart"
+      ]
     },
     {
       "externalId": "de:gegner",
@@ -1527,8 +1450,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "gegner"
+      ]
     },
     {
       "externalId": "de:gehirn",
@@ -1546,8 +1468,7 @@
         "noji",
         "arzt",
         "noun"
-      ],
-      "_src": "gehirn"
+      ]
     },
     {
       "externalId": "de:gehorsam",
@@ -1565,8 +1486,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "gehorsam"
+      ]
     },
     {
       "externalId": "de:gelassen",
@@ -1583,8 +1503,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "gelassen"
+      ]
     },
     {
       "externalId": "de:gelegentlich",
@@ -1600,8 +1519,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "gelegentlich"
+      ]
     },
     {
       "externalId": "de:gelingen",
@@ -1621,8 +1539,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "gelingen"
+      ]
     },
     {
       "externalId": "de:gelungen",
@@ -1638,8 +1555,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "gelungen"
+      ]
     },
     {
       "externalId": "de:sitzecke",
@@ -1657,8 +1573,7 @@
         "noji",
         "office",
         "noun"
-      ],
-      "_src": "gemütliche sitzecke"
+      ]
     },
     {
       "externalId": "de:genehmigen",
@@ -1677,8 +1592,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "genehmigen"
+      ]
     },
     {
       "externalId": "de:gepflegt",
@@ -1694,26 +1608,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "gepflegt"
-    }
-  ],
-  "_dropped": [
-    {
-      "key": "etwas sehr anspricht",
-      "reason": "дубль de:ansprechen-2 в decks/de/0006-noji-b06.json"
-    },
-    {
-      "key": "geld ausgeben für",
-      "reason": "дубль de:ausgeben (für + Akk.) в decks/de/0002-noji-b02.json"
-    },
-    {
-      "key": "geeignet für",
-      "reason": "дубль группы geeignet"
-    },
-    {
-      "key": "gelassener",
-      "reason": "сравнительная степень, дубль группы gelassen"
+      ]
     }
   ]
 }

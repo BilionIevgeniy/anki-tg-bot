@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:geprägt-sein-von",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "geprägt sein von",
+        "pos": "phrase",
+        "translation": "характеризоваться (чем-то), складываться под влиянием",
+        "example": "Unsere Codebasis ist stark von funktionalen Mustern geprägt.",
+        "exampleTranslation": "Для нашей кодовой базы очень характерны функциональные паттерны.",
+        "rektion": "von + Dat.",
+        "hint": "о стиле, характере чего-то"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:geraten-in",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "geraten",
+        "pos": "verb",
+        "translation": "попадать, оказываться (в ситуации)",
+        "praeteritum": "geriet",
+        "perfekt": "ist geraten",
+        "example": "Mit dem Kunden sind wir in eine Endlosschleife von Änderungen geraten.",
+        "exampleTranslation": "С заказчиком мы попали в бесконечный круг правок.",
+        "rektion": "in + Akk.",
+        "note": "du gerätst, er gerät",
+        "hint": "в неприятную ситуацию, невольно"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:gerecht",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "gerecht",
+        "pos": "adj",
+        "translation": "справедливый",
+        "example": "Der Teamlead will die Bereitschaftsdienste gerecht im Team verteilen.",
+        "exampleTranslation": "Тимлид хочет справедливо распределить дежурства в команде."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:gering",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "gering",
+        "pos": "adj",
+        "translation": "незначительный, небольшой",
+        "example": "Der Aufwand für das Refactoring ist viel geringer, als wir dachten.",
+        "exampleTranslation": "Затраты на рефакторинг намного меньше, чем мы думали.",
+        "hint": "риск, затраты (не klein)",
+        "note": "geringer – am geringsten"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:gern-geschehen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "gern geschehen",
+        "pos": "phrase",
+        "translation": "не за что, пожалуйста",
+        "example": "„Danke fürs schnelle Review!“ – „Gern geschehen.“",
+        "exampleTranslation": "«Спасибо за быстрое ревью!» — «Не за что».",
+        "hint": "ответ на «спасибо»"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:geruch",
+      "type": "vocab_de",
+      "fields": {
+        "article": "der",
+        "lemma": "Geruch",
+        "plural": "die Gerüche",
+        "pos": "noun",
+        "translation": "запах",
+        "example": "Im Treppenhaus hängt seit gestern ein seltsamer Geruch.",
+        "exampleTranslation": "В подъезде со вчерашнего дня стоит странный запах.",
+        "hint": "любой, нейтрально (не Duft)"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:geräusch",
+      "type": "vocab_de",
+      "fields": {
+        "article": "das",
+        "lemma": "Geräusch",
+        "plural": "die Geräusche",
+        "pos": "noun",
+        "translation": "звук, шум",
+        "example": "Seit dem Update macht der Lüfter meines Laptops ein komisches Geräusch.",
+        "exampleTranslation": "После обновления вентилятор моего ноутбука издаёт странный звук.",
+        "hint": "отдельный звук (не Lärm)"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:gerüst",
+      "type": "vocab_de",
+      "fields": {
+        "article": "das",
+        "lemma": "Gerüst",
+        "plural": "die Gerüste",
+        "pos": "noun",
+        "translation": "строительные леса",
+        "example": "Vor unserem Haus steht seit Wochen ein Gerüst, weil die Fassade saniert wird.",
+        "exampleTranslation": "Перед нашим домом уже несколько недель стоят леса: ремонтируют фасад.",
+        "note": "переносно: каркас (чаще das Grundgerüst)"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:gesellig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "gesellig",
+        "pos": "adj",
+        "translation": "общительный, компанейский",
+        "example": "Unser Team ist ziemlich gesellig – freitags gehen wir oft zusammen essen.",
+        "exampleTranslation": "Наша команда довольно компанейская: по пятницам мы часто вместе ходим обедать."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:gesellschaft-1",
+      "type": "vocab_de",
+      "fields": {
+        "article": "die",
+        "lemma": "Gesellschaft",
+        "plural": "die Gesellschaften",
+        "pos": "noun",
+        "translation": "общество",
+        "example": "Die Digitalisierung verändert unsere Gesellschaft schneller als je zuvor.",
+        "exampleTranslation": "Цифровизация меняет наше общество быстрее, чем когда-либо.",
+        "hint": "люди, социум в целом"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:gesellschaft-2",
+      "type": "vocab_de",
+      "fields": {
+        "article": "die",
+        "lemma": "Gesellschaft",
+        "plural": "die Gesellschaften",
+        "pos": "noun",
+        "translation": "компания, хозяйственное общество",
+        "example": "Laut Handelsregister hat die Gesellschaft ihren Sitz in Bonn.",
+        "exampleTranslation": "Согласно торговому реестру, компания зарегистрирована в Бонне.",
+        "hint": "юрлицо: GmbH, AG (не Firma в быту)",
+        "note": "GmbH = Gesellschaft mit beschränkter Haftung"
+      },
+      "tags": [
+        "noji",
+        "geld",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:gesellschaftlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "gesellschaftlich",
+        "pos": "adj",
+        "translation": "общественный, социальный",
+        "example": "Barrierefreiheit im Web ist auch eine gesellschaftliche Verantwortung.",
+        "exampleTranslation": "Доступность в вебе — это ещё и общественная ответственность."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:gestatten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "gestatten",
+        "pos": "verb",
+        "translation": "разрешать, позволять",
+        "praeteritum": "gestattete",
+        "perfekt": "hat gestattet",
+        "example": "Der Arbeitsvertrag gestattet keine Nebentätigkeit ohne Zustimmung des Arbeitgebers.",
+        "exampleTranslation": "Трудовой договор не разрешает подработку без согласия работодателя.",
+        "register": "formell",
+        "hint": "договор, правила, вежливое «Gestatten Sie?» (≈ erlauben)"
+      },
+      "tags": [
+        "noji",
+        "behörde",
+        "verb"
+      ]
+    }
+  ]
+}
