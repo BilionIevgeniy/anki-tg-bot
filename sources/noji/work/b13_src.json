@@ -989,35 +989,6 @@
    "next": null
   }
  ],
- "hervorragend": [
-  {
-   "id": 6420230843,
-   "de": "hervorragend – Er hat bei der Testaufgabe hervorragende Ergebnisse erzielt.",
-   "ru": "выдающийся, превосходный — У него были превосходные результаты на тестовом задании.",
-   "state": "new",
-   "interval_min": null,
-   "ease": null,
-   "next": null
-  },
-  {
-   "id": 5638902685,
-   "de": "hervorragend – Das Team hat hervorragende Arbeit geleistet.",
-   "ru": "отличный, выдающийся - Команда проделала выдающуюся работу.",
-   "state": "new",
-   "interval_min": null,
-   "ease": null,
-   "next": null
-  },
-  {
-   "id": 6240800271,
-   "de": "hervorragend – Das ist eine hervorragende Lösung für das State-Management.",
-   "ru": "выдающийся / превосходный — Это превосходное решение для управления состоянием.",
-   "state": "new",
-   "interval_min": null,
-   "ease": null,
-   "next": null
-  }
- ],
  "hervorragend abzulesen": [
   {
    "id": 6481401671,

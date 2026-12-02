@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:disclaimer",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Disclaimer",
+        "article": "der",
+        "plural": "die Disclaimer",
+        "pos": "noun",
+        "translation": "дисклеймер, отказ от ответственности",
+        "example": "Nach dem Relaunch muss der Disclaimer im Footer der Website angepasst werden.",
+        "exampleTranslation": "После перезапуска сайта нужно поправить дисклеймер в футере."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:diskrepanz",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Diskrepanz",
+        "article": "die",
+        "plural": "die Diskrepanzen",
+        "pos": "noun",
+        "translation": "расхождение, несоответствие",
+        "example": "Zwischen der Schätzung im Ticket und dem tatsächlichen Aufwand gab es eine deutliche Diskrepanz.",
+        "exampleTranslation": "Между оценкой в тикете и реальными трудозатратами было заметное расхождение.",
+        "hint": "между двумя величинами",
+        "rektion": "zwischen + Dat."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:diskussion",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Diskussion",
+        "article": "die",
+        "plural": "die Diskussionen",
+        "pos": "noun",
+        "translation": "обсуждение, дискуссия",
+        "example": "Die Diskussion über die neue Ordnerstruktur verschieben wir lieber ins Refinement.",
+        "exampleTranslation": "Обсуждение новой структуры папок лучше перенесём на рефайнмент.",
+        "rektion": "über + Akk.",
+        "hint": "обмен мнениями"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:diskutieren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "diskutieren",
+        "pos": "verb",
+        "translation": "обсуждать, дискутировать",
+        "praeteritum": "diskutierte",
+        "perfekt": "hat diskutiert",
+        "example": "Ich möchte mit dem Teamlead noch über die Priorität des Tickets diskutieren.",
+        "exampleTranslation": "Я хочу ещё обсудить с тимлидом приоритет этого тикета.",
+        "rektion": "mit + Dat.; über + Akk.",
+        "hint": "обмениваться аргументами"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:disruptives-potenzial",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "disruptives Potenzial",
+        "pos": "phrase",
+        "translation": "прорывной потенциал",
+        "example": "Viele Investoren sehen in KI-Agenten ein disruptives Potenzial für die Softwarebranche.",
+        "exampleTranslation": "Многие инвесторы видят в ИИ-агентах прорывной потенциал для софтверной отрасли.",
+        "note": "способность перевернуть рынок/отрасль; ≠ «разрушительный» в бытовом смысле"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:divers",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "divers",
+        "pos": "adj",
+        "translation": "различные, разные",
+        "example": "Im Projekt werden diverse Libraries für Formulare und Validierung eingesetzt.",
+        "exampleTranslation": "В проекте используются разные библиотеки для форм и валидации.",
+        "hint": "несколько разных",
+        "note": "обычно во мн. ч.: diverse; в вакансиях (m/w/d): d = divers — третий пол"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:draufschauen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "draufschauen",
+        "pos": "verb",
+        "translation": "глянуть, посмотреть (проверить)",
+        "praeteritum": "schaute drauf",
+        "perfekt": "hat draufgeschaut",
+        "example": "Der Test schlägt immer noch fehl – kannst du da mal kurz draufschauen?",
+        "exampleTranslation": "Тест всё ещё падает — можешь быстро глянуть?",
+        "register": "umgs",
+        "hint": "быстро проверить",
+        "note": "обычно: da mal (kurz) draufschauen"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    }
+  ]
+}

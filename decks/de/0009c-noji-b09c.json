@@ -23,8 +23,7 @@
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "bund"
+      ]
     },
     {
       "externalId": "de:bußgeldbescheid",
@@ -36,15 +35,14 @@
         "pos": "noun",
         "translation": "постановление о штрафе",
         "register": "formell",
-        "example": "Ich habe einen Bußgeldbescheid bekommen, weil ich in Bonn 25 km/h zu schnell war.",
+        "example": "Ich habe einen Bußgeldbescheid bekommen, weil ich in Bonn 25 km/h zu schnell gefahren bin.",
         "exampleTranslation": "Мне пришло постановление о штрафе: я превысил скорость в Бонне на 25 км/ч."
       },
       "tags": [
         "noji",
         "auto",
         "noun"
-      ],
-      "_src": "bußgeldbescheid"
+      ]
     },
     {
       "externalId": "de:charakterzug",
@@ -62,8 +60,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "charakterzug"
+      ]
     },
     {
       "externalId": "de:dadurch",
@@ -81,8 +78,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "dadurch"
+      ]
     },
     {
       "externalId": "de:bei-der-arbeit-fehlen",
@@ -100,8 +96,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "dadurch bei der arbeit fehlen"
+      ]
     },
     {
       "externalId": "de:dahingestellt-bleiben",
@@ -115,14 +110,13 @@
         "register": "formell",
         "note": "Das sei dahingestellt. — Это ещё вопрос.",
         "example": "Es bleibt dahingestellt, wessen Idee das ursprünglich war.",
-        "exampleTranslation": "Оставим открытым вопрос, чья это изначально была идея."
+        "exampleTranslation": "Вопрос, чья это изначально была идея, пусть останется открытым."
       },
       "tags": [
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "dahingestellt bleiben"
+      ]
     },
     {
       "externalId": "de:dahinterstehen",
@@ -135,14 +129,14 @@
         "perfekt": "hat dahintergestanden",
         "note": "hinter etw. (Dat.) stehen — то же с объектом",
         "example": "Die Entscheidung war schwierig, aber das ganze Team steht dahinter.",
-        "exampleTranslation": "Решение было трудным, но вся команда его поддерживает."
+        "exampleTranslation": "Решение было трудным, но вся команда его поддерживает.",
+        "hint": "за решением, идеей"
       },
       "tags": [
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "dahinterstehen"
+      ]
     },
     {
       "externalId": "de:auf-dem-falschen-dampfer-sein",
@@ -160,8 +154,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "dampfer"
+      ]
     },
     {
       "externalId": "de:darauffolgend",
@@ -177,8 +170,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "darauffolgend"
+      ]
     },
     {
       "externalId": "de:daraufhin",
@@ -195,8 +187,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "daraufhin"
+      ]
     },
     {
       "externalId": "de:darlegen",
@@ -214,8 +205,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "darlegen"
+      ]
     },
     {
       "externalId": "de:darunter",
@@ -226,14 +216,14 @@
         "translation": "среди них, в том числе",
         "example": "Wir haben viele Kunden, darunter auch zwei Ministerien.",
         "exampleTranslation": "У нас много клиентов, в том числе два министерства.",
-        "note": "также: под этим (буквально)"
+        "note": "также: под этим (буквально)",
+        "hint": "в перечислении"
       },
       "tags": [
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "darunter"
+      ]
     },
     {
       "externalId": "de:darüber-hinaus",
@@ -250,8 +240,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "darüber hinaus"
+      ]
     },
     {
       "externalId": "de:darüberliegend",
@@ -267,8 +256,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "darüberliegend"
+      ]
     },
     {
       "externalId": "de:dasselbe",
@@ -286,8 +274,7 @@
         "noji",
         "it",
         "other"
-      ],
-      "_src": "dasselbe"
+      ]
     },
     {
       "externalId": "de:datenbeschaffung",
@@ -298,15 +285,14 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "сбор данных, получение данных",
-        "example": "Die Datenbeschaffung ist der erste Schritt jeder Analyse.",
-        "exampleTranslation": "Сбор данных — первый шаг любого анализа."
+        "example": "Die Datenbeschaffung über die alte SOAP-Schnittstelle kostet uns die meiste Zeit.",
+        "exampleTranslation": "Больше всего времени у нас отнимает получение данных через старый SOAP-интерфейс."
       },
       "tags": [
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "datenbeschaffung"
+      ]
     },
     {
       "externalId": "de:dauerbetrieb",
@@ -324,8 +310,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "dauerbetrieb"
+      ]
     },
     {
       "externalId": "de:dauerhaft",
@@ -342,8 +327,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "dauerhaft"
+      ]
     },
     {
       "externalId": "de:davon-ausgehen",
@@ -361,8 +345,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "davon ausgehen"
+      ]
     },
     {
       "externalId": "de:zeugen-von",
@@ -382,8 +365,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "davon zeugen"
+      ]
     },
     {
       "externalId": "de:deftig",
@@ -394,14 +376,13 @@
         "translation": "сытный, плотный (о еде)",
         "example": "Im Winter esse ich gern deftig, zum Beispiel Grünkohl mit Mettwurst.",
         "exampleTranslation": "Зимой я люблю поесть сытно, например кудрявую капусту с колбасой.",
-        "note": "deftige Preise (umgs) — кусачие цены"
+        "note": "deftige Preise — кусачие цены"
       },
       "tags": [
         "noji",
         "essen",
         "adj"
-      ],
-      "_src": "deftig"
+      ]
     },
     {
       "externalId": "de:dehnen",
@@ -421,8 +402,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "dehnen"
+      ]
     },
     {
       "externalId": "de:demnächst",
@@ -438,8 +418,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "demnächst"
+      ]
     },
     {
       "externalId": "de:den-bedarf-decken",
@@ -458,8 +437,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "den bedarf decken"
+      ]
     },
     {
       "externalId": "de:den-bedürfnissen-entsprechen",
@@ -478,8 +456,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "den bedürfnissen entsprechen"
+      ]
     },
     {
       "externalId": "de:den-drang-spüren",
@@ -497,8 +474,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "den drang spüren"
+      ]
     },
     {
       "externalId": "de:den-ganzen-tag-über",
@@ -514,8 +490,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "den ganzen tag über"
+      ]
     },
     {
       "externalId": "de:den-kürzeren-ziehen",
@@ -534,8 +509,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "den kürzeren ziehen"
+      ]
     },
     {
       "externalId": "de:den-rahmen-sprengen",
@@ -553,8 +527,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "den rahmen sprengen"
+      ]
     },
     {
       "externalId": "de:den-zugriff-sperren",
@@ -573,8 +546,7 @@
         "noji",
         "it",
         "phrase"
-      ],
-      "_src": "den zugriff sperren"
+      ]
     },
     {
       "externalId": "de:denken-sie-nur",
@@ -591,8 +563,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "denken sie nur"
+      ]
     },
     {
       "externalId": "de:beamte",
@@ -603,16 +574,15 @@
         "plural": "die Beamten",
         "pos": "noun",
         "translation": "чиновник, госслужащий",
-        "example": "Der Beamte im Bürgeramt hat mir die Meldebescheinigung sofort ausgedruckt.",
-        "exampleTranslation": "Чиновник в бюргерамте сразу распечатал мне справку о регистрации.",
+        "example": "Der Beamte beim Finanzamt hat meinen Einspruch innerhalb einer Woche bearbeitet.",
+        "exampleTranslation": "Чиновник в налоговой рассмотрел моё возражение за неделю.",
         "note": "ein Beamter (склоняется как прилаг.); женщина — die Beamtin"
       },
       "tags": [
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "der/die beamte"
+      ]
     },
     {
       "externalId": "de:der-einzige",
@@ -629,8 +599,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "der/die einzige"
+      ]
     },
     {
       "externalId": "de:geschätzt",
@@ -649,8 +618,7 @@
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "der/die geschätzte kunde/kundin"
+      ]
     },
     {
       "externalId": "de:dergleichen",
@@ -667,8 +635,7 @@
         "noji",
         "it",
         "other"
-      ],
-      "_src": "dergleichen"
+      ]
     },
     {
       "externalId": "de:aufblähen",
@@ -686,8 +653,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "dermaßen aufblähen"
+      ]
     },
     {
       "externalId": "de:dermaßen",
@@ -704,8 +670,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:des-weiteren",
@@ -723,8 +688,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "des weiteren"
+      ]
     },
     {
       "externalId": "de:aufstellung",
@@ -743,8 +707,7 @@
         "noji",
         "geld",
         "noun"
-      ],
-      "_src": "detaillierte aufstellung"
+      ]
     },
     {
       "externalId": "de:deuten-auf",
@@ -765,8 +728,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "deuten"
+      ]
     },
     {
       "externalId": "de:deutlich",
@@ -774,17 +736,17 @@
       "fields": {
         "lemma": "deutlich",
         "pos": "adj",
-        "translation": "явный, заметный; значительно",
+        "translation": "явный, заметный",
         "hint": "хорошо видно",
         "example": "Zwischen den beiden Versionen gibt es einen deutlichen Unterschied in der Ladezeit.",
-        "exampleTranslation": "Между двумя версиями заметная разница во времени загрузки."
+        "exampleTranslation": "Между двумя версиями есть заметная разница во времени загрузки.",
+        "note": "как наречие: deutlich schneller — значительно быстрее"
       },
       "tags": [
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "deutlich"
+      ]
     },
     {
       "externalId": "de:dienstschluss",
@@ -795,7 +757,7 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "конец рабочего дня",
-        "hint": "официально, ≈ Feierabend",
+        "hint": "в учреждении; ≈ Feierabend",
         "example": "Nach Dienstschluss ist im Bürgeramt niemand mehr telefonisch erreichbar.",
         "exampleTranslation": "После окончания рабочего дня в бюргерамт уже не дозвониться."
       },
@@ -803,8 +765,7 @@
         "noji",
         "behörde",
         "noun"
-      ],
-      "_src": "dienstschluss"
+      ]
     },
     {
       "externalId": "de:dimension",
@@ -814,26 +775,16 @@
         "lemma": "Dimension",
         "plural": "die Dimensionen",
         "pos": "noun",
-        "translation": "масштаб, размер; измерение",
+        "translation": "масштаб, размеры",
         "example": "Das Datenleck hat inzwischen Dimensionen angenommen, die keiner erwartet hatte.",
-        "exampleTranslation": "Утечка данных уже приобрела масштабы, которых никто не ожидал."
+        "exampleTranslation": "Утечка данных уже приобрела масштабы, которых никто не ожидал.",
+        "note": "также: измерение (die dritte Dimension)"
       },
       "tags": [
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "dimension"
-    }
-  ],
-  "_dropped": [
-    {
-      "key": "dafür einsetzen",
-      "reason": "уже есть в колоде: de:sich-einsetzen-für (decks/de/0003-noji-b03.json)"
-    },
-    {
-      "key": "davon ausgehen, dass",
-      "reason": "дубль группы davon ausgehen"
+      ]
     }
   ]
 }

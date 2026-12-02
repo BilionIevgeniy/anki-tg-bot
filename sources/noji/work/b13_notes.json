@@ -1569,23 +1569,6 @@
       "_src": "hervorholen"
     },
     {
-      "externalId": "de:hervorragend",
-      "type": "vocab_de",
-      "fields": {
-        "lemma": "hervorragend",
-        "pos": "adj",
-        "translation": "превосходный, выдающийся",
-        "example": "Das Team hat beim letzten Release hervorragende Arbeit geleistet.",
-        "exampleTranslation": "Команда проделала превосходную работу на последнем релизе."
-      },
-      "tags": [
-        "noji",
-        "office",
-        "adj"
-      ],
-      "_src": "hervorragend"
-    },
-    {
       "externalId": "de:ablesen",
       "type": "vocab_de",
       "fields": {

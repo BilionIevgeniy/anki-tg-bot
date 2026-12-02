@@ -558,26 +558,6 @@
    "next": null
   }
  ],
- "vergeben": [
-  {
-   "id": 6486814081,
-   "de": "vergeben (vergab; hat vergeben, du vergibst) – Zwischen zwei Polls können Slots doppelt vergeben werden.",
-   "ru": "выделять / присваивать (слоты, ресурсы) — Из-за задержки между опросами сервера слоты могут быть выделены дважды.",
-   "state": "new",
-   "interval_min": null,
-   "ease": null,
-   "next": null
-  },
-  {
-   "id": 6127832254,
-   "de": "vergeben (vergab; hat vergeben) – Freie Stellen werden oft schnell vergeben.",
-   "ru": "предоставлять, распределять — Вакантные места часто распределяются быстро.",
-   "state": "new",
-   "interval_min": null,
-   "ease": null,
-   "next": null
-  }
- ],
  "vergewaltigung": [
   {
    "id": 6442594611,

@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:hervorragend",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "hervorragend",
+        "pos": "adj",
+        "translation": "превосходный, отличный",
+        "example": "Die neue Teamleiterin hat die Migration hervorragend organisiert.",
+        "exampleTranslation": "Новая тимлидка превосходно организовала миграцию."
+      },
+      "tags": [
+        "office",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:weglegen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "weglegen",
+        "pos": "verb",
+        "translation": "отложить, убрать (в сторону)",
+        "praeteritum": "legte weg",
+        "perfekt": "hat weggelegt",
+        "example": "Leg das Handy weg, wir fangen mit dem Daily an.",
+        "exampleTranslation": "Убери телефон, мы начинаем дейли."
+      },
+      "tags": [
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:vorher",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "vorher",
+        "pos": "adv",
+        "translation": "заранее, перед этим",
+        "hint": "раньше какого-то момента (≠ früher — когда-то давно)",
+        "example": "Mindestens zwei Stunden vorher, sonst schafft es niemand.",
+        "exampleTranslation": "Минимум за два часа, иначе никто не успеет."
+      },
+      "tags": [
+        "alltag",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:vergeben",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "vergeben",
+        "pos": "verb",
+        "translation": "выдавать, распределять, назначать",
+        "hint": "термин, место, задачу (≠ прощать)",
+        "praeteritum": "vergab",
+        "perfekt": "hat vergeben",
+        "note": "du vergibst",
+        "example": "Und wie kurzfristig darf ein Termin noch vergeben werden?",
+        "exampleTranslation": "А за какой минимальный срок до приёма ещё можно назначить термин?"
+      },
+      "tags": [
+        "behörde",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:annahme-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Annahme",
+        "article": "die",
+        "plural": "die Annahmen",
+        "pos": "noun",
+        "translation": "приём, принятие",
+        "hint": "заявки, предложения, посылки (≠ предположение)",
+        "example": "Mit der Annahme des Angebots kommt der Vertrag zustande.",
+        "exampleTranslation": "С принятием предложения договор считается заключённым."
+      },
+      "tags": [
+        "behörde",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:testbetrieb",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Testbetrieb",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "тестовый режим, пробная эксплуатация",
+        "example": "Das neue Buchungssystem läuft bis Ende Januar im Testbetrieb.",
+        "exampleTranslation": "Новая система бронирования до конца января работает в тестовом режиме."
+      },
+      "tags": [
+        "it",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:unerwünscht",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unerwünscht",
+        "pos": "adj",
+        "translation": "нежелательный",
+        "example": "Ohne Dependency-Array läuft der Effekt bei jedem Render, und das ist meistens unerwünscht.",
+        "exampleTranslation": "Без массива зависимостей эффект запускается при каждом рендере, а это обычно нежелательно."
+      },
+      "tags": [
+        "it",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:danach-kräht-kein-hahn",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "danach kräht kein Hahn (mehr)",
+        "pos": "phrase",
+        "translation": "до этого никому нет дела",
+        "hint": "никто не хватится, не спросит",
+        "register": "umgs",
+        "example": "Den alten Prototyp kannst du löschen, danach kräht kein Hahn mehr.",
+        "exampleTranslation": "Старый прототип можешь удалить, его уже никто не хватится.",
+        "note": "дословно: «по этому ни один петух не кукарекает»"
+      },
+      "tags": [
+        "office",
+        "phrase"
+      ]
+    },
+    {
+      "externalId": "de:datensatz",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Datensatz",
+        "article": "der",
+        "plural": "die Datensätze",
+        "pos": "noun",
+        "translation": "запись (в базе данных)",
+        "hint": "одна строка таблицы (≠ Daten — данные вообще)",
+        "example": "Welche Daten hätte so ein Datensatz?",
+        "exampleTranslation": "Какие данные были бы в такой записи?"
+      },
+      "tags": [
+        "it",
+        "noun"
+      ]
+    }
+  ]
+}
