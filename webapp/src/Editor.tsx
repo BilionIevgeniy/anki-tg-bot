@@ -26,6 +26,8 @@ const VOCAB: FieldDef[] = [
   { key: 'lemma', label: 'Слово (без артикля)', kind: 'text', required: true },
   { key: 'plural', label: 'Множественное число', kind: 'text', placeholder: 'die Geräte / nur Sg.' },
   { key: 'translation', label: 'Перевод', kind: 'text', required: true },
+  { key: 'chunk', label: 'Словосочетание (DE)', kind: 'text', placeholder: 'eine Entscheidung treffen' },
+  { key: 'chunkTranslation', label: 'Словосочетание (RU)', kind: 'text', placeholder: 'принять решение' },
   { key: 'hint', label: 'Подсказка (видна на лицевой стороне)', kind: 'text' },
   { key: 'example', label: 'Пример (DE)', kind: 'area' },
   { key: 'exampleTranslation', label: 'Перевод примера (RU)', kind: 'area' },

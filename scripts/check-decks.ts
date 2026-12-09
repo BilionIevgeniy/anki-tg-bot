@@ -15,7 +15,11 @@ const list = process.argv.includes('--list');
 function wordOf(n: ImportNote): string {
   if (n.type === 'vocab_de') {
     const f = n.fields;
-    return [f.article, f.lemma].filter(Boolean).join(' ') + (f.rektion ? ` (${f.rektion})` : '');
+    return (
+      [f.article, f.lemma].filter(Boolean).join(' ') +
+      (f.rektion ? ` (${f.rektion})` : '') +
+      (f.chunk ? ` [${f.chunk}]` : '')
+    );
   }
   return n.fields.front;
 }

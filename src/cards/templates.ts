@@ -68,6 +68,12 @@ function headHtml(f: VocabDeFields): string {
   return `<b>${escapeHtml(germanWord(f))}</b>${rek}`;
 }
 
+/** The collocation line: "<b>eine Entscheidung treffen</b>" + the base word under it. */
+function chunkHeadHtml(f: VocabDeFields): string {
+  const word = germanWord(f) + (f.rektion ? ` ${f.rektion}` : '');
+  return `<b>${escapeHtml(f.chunk!)}</b>\n<i>${escapeHtml(word)} — ${escapeHtml(f.translation)}</i>`;
+}
+
 function vocabDetails(f: VocabDeFields, withExampleTranslation = true): string {
   const lines: string[] = [];
   if (f.plural) lines.push(`Pl.: ${escapeHtml(f.plural)}`);
@@ -97,12 +103,12 @@ export function renderFront(note: NoteLike, template: Template): string {
     const f = note.fields as VocabDeFields;
     switch (template) {
       case 'de_ru':
-        return headHtml(f);
+        return f.chunk ? `<b>${escapeHtml(f.chunk)}</b>` : headHtml(f);
       case 'ru_de': {
-        // like Noji: only Russian on the front — the word and the example sentence
+        // like Noji: only Russian on the front — the word (or its chunk) and the example sentence
         const hint = f.hint ? `\n<i>(${escapeHtml(f.hint)})</i>` : '';
         const ex = f.exampleTranslation ? `\n\n— ${escapeHtml(f.exampleTranslation)}` : '';
-        return `<b>${escapeHtml(f.translation)}</b>${hint}${ex}`;
+        return `<b>${escapeHtml(f.chunkTranslation ?? f.translation)}</b>${hint}${ex}`;
       }
       case 'article':
         return `Какой артикль?\n\n<b>___ ${escapeHtml(f.lemma)}</b>\n<i>${escapeHtml(f.translation)}</i>`;
@@ -122,10 +128,16 @@ export function renderBack(note: NoteLike, template: Template): string {
     const f = note.fields as VocabDeFields;
     if (template === 'ru_de') {
       // the Russian side is already visible above: German word, forms and the German example
+      const head = f.chunk ? chunkHeadHtml(f) : headHtml(f);
       const details = vocabDetails(f, false);
-      return details ? `${headHtml(f)}\n${details}` : headHtml(f);
+      return details ? `${head}\n${details}` : head;
     }
-    const head = template === 'de_ru' ? `<b>${escapeHtml(f.translation)}</b>` : headHtml(f);
+    const head =
+      template === 'de_ru'
+        ? f.chunk
+          ? `<b>${escapeHtml(f.chunkTranslation!)}</b>\n<i>${escapeHtml(germanWord(f))} — ${escapeHtml(f.translation)}</i>`
+          : `<b>${escapeHtml(f.translation)}</b>`
+        : headHtml(f);
     const details = vocabDetails(f);
     return details ? `${head}\n${details}` : head;
   }

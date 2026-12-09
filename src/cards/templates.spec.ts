@@ -112,3 +112,52 @@ describe('callback data', () => {
     expect(decode('garbage')).toBeNull();
   });
 });
+
+describe('chunk (Wortverbindung)', () => {
+  const entscheidung = {
+    type: 'vocab_de',
+    fields: {
+      lemma: 'Entscheidung',
+      article: 'die',
+      plural: 'die Entscheidungen',
+      pos: 'noun',
+      translation: 'решение',
+      chunk: 'eine Entscheidung treffen',
+      chunkTranslation: 'принять решение',
+      note: 'treffen: traf, hat getroffen',
+      example: 'Wir müssen bis Freitag eine Entscheidung treffen.',
+      exampleTranslation: 'Нам нужно принять решение до пятницы.',
+    },
+  };
+
+  it('asks for the whole chunk on RU→DE and shows the base word on the back', () => {
+    const front = renderFront(entscheidung, 'ru_de');
+    expect(front).toContain('<b>принять решение</b>');
+    expect(front).not.toContain('Entscheidung');
+    const back = renderBack(entscheidung, 'ru_de');
+    expect(back).toContain('<b>eine Entscheidung treffen</b>');
+    expect(back).toContain('die Entscheidung — решение');
+  });
+
+  it('shows the chunk on DE→RU and keeps the article card on the bare noun', () => {
+    expect(renderFront(entscheidung, 'de_ru')).toBe('<b>eine Entscheidung treffen</b>');
+    expect(renderBack(entscheidung, 'de_ru')).toContain('<b>принять решение</b>');
+    expect(renderFront(entscheidung, 'article')).toContain('___ Entscheidung');
+    expect(templatesFor(entscheidung)).toEqual(['de_ru', 'ru_de', 'article']);
+  });
+
+  it('requires chunk and chunkTranslation together', () => {
+    const file = (fields: Record<string, unknown>) =>
+      JSON.stringify({
+        schemaVersion: 1,
+        deck: { key: 'de', name: 'x' },
+        notes: [{ externalId: 'de:x', type: 'vocab_de', fields }],
+      });
+    const base = { lemma: 'Frage', article: 'die', pos: 'noun', translation: 'вопрос' };
+    expect(parseImport(file({ ...base, chunk: 'eine Frage stellen' })).ok).toBe(false);
+    expect(
+      parseImport(file({ ...base, chunk: 'eine Frage stellen', chunkTranslation: 'задать вопрос' }))
+        .ok,
+    ).toBe(true);
+  });
+});

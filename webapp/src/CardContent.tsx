@@ -6,6 +6,8 @@ interface Vocab {
   article?: 'der' | 'die' | 'das';
   plural?: string;
   translation: string;
+  chunk?: string;
+  chunkTranslation?: string;
   hint?: string;
   example?: string;
   exampleTranslation?: string;
@@ -45,6 +47,20 @@ function GermanWord({ f, big }: { f: Vocab; big?: boolean }) {
       <span>{f.lemma}</span>
       {f.rektion && <span className="rektion"> {f.rektion}</span>}
     </div>
+  );
+}
+
+/** Collocation in big letters, the base word with its translation small under it. */
+function Chunk({ f, ru }: { f: Vocab; ru?: boolean }) {
+  return (
+    <>
+      <div className={ru ? 'ru-word' : 'de-word big'}>{ru ? f.chunkTranslation : f.chunk}</div>
+      <div className="hint">
+        {f.article && <span className={`art ${ARTICLE_CLASS[f.article]}`}>{f.article} </span>}
+        {f.lemma}
+        {f.rektion && ` ${f.rektion}`} — {f.translation}
+      </div>
+    </>
   );
 }
 
@@ -89,15 +105,15 @@ export function Front({ card }: { card: CardDto }) {
   if (card.template === 'de_ru') {
     return (
       <div className="face-body">
-        <GermanWord f={f} big />
+        {f.chunk ? <div className="de-word big">{f.chunk}</div> : <GermanWord f={f} big />}
         {f.example && <div className="example de">{f.example}</div>}
       </div>
     );
   }
-  // ru_de — like Noji: only Russian on the front
+  // ru_de — like Noji: only Russian on the front (the chunk, if the word has one)
   return (
     <div className="face-body">
-      <div className="ru-word">{f.translation}</div>
+      <div className="ru-word">{f.chunkTranslation ?? f.translation}</div>
       {f.hint && <div className="hint">({f.hint})</div>}
       {f.exampleTranslation && <div className="example">— {f.exampleTranslation}</div>}
     </div>
@@ -130,7 +146,13 @@ export function Back({ card, articleVerdict }: { card: CardDto; articleVerdict?:
           {articleVerdict.ok ? '✓ Верно' : `✗ Ты выбрал «${articleVerdict.picked}»`}
         </div>
       )}
-      {card.template === 'de_ru' ? <div className="ru-word">{f.translation}</div> : <GermanWord f={f} big />}
+      {card.template !== 'article' && f.chunk ? (
+        <Chunk f={f} ru={card.template === 'de_ru'} />
+      ) : card.template === 'de_ru' ? (
+        <div className="ru-word">{f.translation}</div>
+      ) : (
+        <GermanWord f={f} big />
+      )}
       <Grammar f={f} />
       {f.example && <div className="example de">{f.example}</div>}
       {card.template !== 'ru_de' && f.exampleTranslation && <div className="example">{f.exampleTranslation}</div>}

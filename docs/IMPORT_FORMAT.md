@@ -35,6 +35,8 @@ Produces cards: `de_ru` (DE → RU), `ru_de` (RU → DE) and, for nouns with an 
 | `plural` | nouns | `die Geräte`, or `nur Sg.` |
 | `pos` | ✅ | `noun` `verb` `adj` `adv` `phrase` `other` |
 | `translation` | ✅ | `прибор, устройство` |
+| `chunk` | | collocation the word is learned in: `eine Entscheidung treffen` — the RU→DE card then asks for the whole chunk ([CARD_RULES §2a](CARD_RULES.md)) |
+| `chunkTranslation` | with `chunk` | `принять решение` (both fields or neither) |
 | `hint` | | context shown on the RU→DE side so the answer is unambiguous: `техника` |
 | `praeteritum` | verbs | `führte aus` |
 | `perfekt` | verbs | `hat ausgeführt` (with hat/ist) |

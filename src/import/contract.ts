@@ -10,28 +10,40 @@ const optText = z.string().trim().min(1).optional();
 export const ARTICLES = ['der', 'die', 'das'] as const;
 export type Article = (typeof ARTICLES)[number];
 
-export const vocabDeFields = z.object({
-  /** Word WITHOUT article: "Gerät", "sich kümmern", "ausgezeichnet". */
-  lemma: nonEmpty,
-  article: z.enum(ARTICLES).optional(),
-  plural: optText,
-  pos: z.enum(['noun', 'verb', 'adj', 'adv', 'phrase', 'other']).default('other'),
-  /** Translation shown on the back (RU, may include EN). */
-  translation: nonEmpty,
-  /** Disambiguating hint for the RU→DE side, e.g. "техника, прибор". */
-  hint: optText,
-  example: optText,
-  exampleTranslation: optText,
-  /** Verb forms, e.g. { praeteritum: "kümmerte", perfekt: "hat gekümmert" } */
-  praeteritum: optText,
-  perfekt: optText,
-  /** Government/collocation: "um + Akk" */
-  rektion: optText,
-  register: z.enum(['umgs', 'neutral', 'formell']).optional(),
-  /** Warning about a false friend, e.g. "≠ рус. «фамилия»" */
-  falseFriend: optText,
-  note: optText,
-});
+export const vocabDeFields = z
+  .object({
+    /** Word WITHOUT article: "Gerät", "sich kümmern", "ausgezeichnet". */
+    lemma: nonEmpty,
+    article: z.enum(ARTICLES).optional(),
+    plural: optText,
+    pos: z.enum(['noun', 'verb', 'adj', 'adv', 'phrase', 'other']).default('other'),
+    /** Translation shown on the back (RU, may include EN). */
+    translation: nonEmpty,
+    /**
+     * Collocation the word is learned in (Wortverbindung), e.g. "eine Entscheidung treffen".
+     * When set, the RU→DE card asks for the whole chunk instead of the bare word.
+     */
+    chunk: optText,
+    /** Russian of the chunk: "принять решение". Required together with `chunk`. */
+    chunkTranslation: optText,
+    /** Disambiguating hint for the RU→DE side, e.g. "техника, прибор". */
+    hint: optText,
+    example: optText,
+    exampleTranslation: optText,
+    /** Verb forms, e.g. { praeteritum: "kümmerte", perfekt: "hat gekümmert" } */
+    praeteritum: optText,
+    perfekt: optText,
+    /** Government/collocation: "um + Akk" */
+    rektion: optText,
+    register: z.enum(['umgs', 'neutral', 'formell']).optional(),
+    /** Warning about a false friend, e.g. "≠ рус. «фамилия»" */
+    falseFriend: optText,
+    note: optText,
+  })
+  .refine((f) => !f.chunk === !f.chunkTranslation, {
+    message: 'chunk и chunkTranslation заполняются только вместе',
+    path: ['chunkTranslation'],
+  });
 export type VocabDeFields = z.infer<typeof vocabDeFields>;
 
 export const basicFields = z.object({
