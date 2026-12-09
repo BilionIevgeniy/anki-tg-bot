@@ -17,7 +17,9 @@
         "praeteritum": "fragte nach",
         "perfekt": "hat nachgefragt",
         "example": "Ich muss beim Support nachfragen, warum das Deployment hängt.",
-        "exampleTranslation": "Мне нужно уточнить у поддержки, почему завис деплой."
+        "exampleTranslation": "Мне нужно уточнить у поддержки, почему завис деплой.",
+        "chunk": "bei jdm. nachfragen",
+        "chunkTranslation": "уточнить у кого-то"
       },
       "tags": [
         "noji",
@@ -104,7 +106,9 @@
         "praeteritum": "rüstete nach",
         "perfekt": "hat nachgerüstet",
         "example": "Wir können den Server später mit mehr RAM nachrüsten.",
-        "exampleTranslation": "Позже мы можем дооснастить сервер дополнительной оперативной памятью."
+        "exampleTranslation": "Позже мы можем дооснастить сервер дополнительной оперативной памятью.",
+        "chunk": "etw. mit etw. (Dat.) nachrüsten",
+        "chunkTranslation": "дооснастить что-то чем-то"
       },
       "tags": [
         "noji",
@@ -122,7 +126,9 @@
         "pos": "noun",
         "translation": "дополнение, приписка",
         "example": "Kleiner Nachtrag zu meiner Mail von gestern: Das Meeting beginnt erst um zehn.",
-        "exampleTranslation": "Небольшое дополнение к моему вчерашнему письму: встреча начнётся только в десять."
+        "exampleTranslation": "Небольшое дополнение к моему вчерашнему письму: встреча начнётся только в десять.",
+        "chunk": "ein kleiner Nachtrag zu etw.",
+        "chunkTranslation": "небольшое дополнение к чему-то"
       },
       "tags": [
         "noji",
@@ -139,8 +145,10 @@
         "plural": "die Nachwuchskräfte",
         "pos": "noun",
         "translation": "молодой специалист",
-        "example": "Unser Team sucht eine Nachwuchskraft für das Frontend.",
-        "exampleTranslation": "Наша команда ищет молодого специалиста во фронтенд."
+        "example": "Unsere Firma fördert Nachwuchskräfte mit einem eigenen Mentoring-Programm.",
+        "exampleTranslation": "Наша компания развивает молодых специалистов с помощью собственной программы менторства.",
+        "chunk": "Nachwuchskräfte fördern",
+        "chunkTranslation": "развивать молодых специалистов"
       },
       "tags": [
         "noji",
@@ -161,7 +169,9 @@
         "perfekt": "hat nahegelegt",
         "note": "также: наводить на мысль (Die Logs legen nahe, dass …)",
         "example": "Der Teamlead hat mir nahegelegt, mehr Tests zu schreiben.",
-        "exampleTranslation": "Тимлид посоветовал мне писать больше тестов."
+        "exampleTranslation": "Тимлид посоветовал мне писать больше тестов.",
+        "chunk": "jdm. nahelegen, etw. zu tun",
+        "chunkTranslation": "посоветовать кому-то что-то сделать"
       },
       "tags": [
         "noji",
@@ -248,8 +258,10 @@
         "hint": "черта характера",
         "rektion": "zu + Dat.",
         "note": "также: наклон (крыши, дороги)",
-        "example": "Ich habe die Neigung, meinen Code zehnmal zu überprüfen.",
-        "exampleTranslation": "У меня есть склонность проверять свой код по десять раз."
+        "example": "Ich habe eine Neigung zum Perfektionismus und prüfe meinen Code zehnmal.",
+        "exampleTranslation": "У меня есть склонность к перфекционизму, и я проверяю свой код по десять раз.",
+        "chunk": "eine Neigung zu etw. (Dat.) haben",
+        "chunkTranslation": "иметь склонность к чему-то"
       },
       "tags": [
         "noji",
@@ -269,7 +281,9 @@
         "praeteritum": "wies zu",
         "perfekt": "hat zugewiesen",
         "example": "Das Ticket wurde mir neu zugewiesen, weil die Kollegin krank ist.",
-        "exampleTranslation": "Тикет переназначили на меня, потому что коллега заболела."
+        "exampleTranslation": "Тикет переназначили на меня, потому что коллега заболела.",
+        "chunk": "jdm. ein Ticket zuweisen",
+        "chunkTranslation": "назначить тикет на кого-то"
       },
       "tags": [
         "noji",
@@ -289,7 +303,9 @@
         "perfekt": "hat entworfen",
         "note": "du entwirfst",
         "example": "Unsere Designerin entwirft gerade ein neues Layout für die Startseite.",
-        "exampleTranslation": "Наш дизайнер сейчас разрабатывает новый макет главной страницы."
+        "exampleTranslation": "Наш дизайнер сейчас разрабатывает новый макет главной страницы.",
+        "chunk": "ein Layout entwerfen",
+        "chunkTranslation": "разработать макет"
       },
       "tags": [
         "noji",
@@ -358,8 +374,11 @@
         "pos": "noun",
         "translation": "поражение",
         "hint": "в споре, матче, конкурсе",
-        "example": "Nach der Niederlage gegen Köln war die Stimmung im Stadion im Keller.",
-        "exampleTranslation": "После поражения от «Кёльна» настроение на стадионе было ниже плинтуса."
+        "example": "Gestern hat der 1. FC Köln zu Hause eine bittere Niederlage eingesteckt.",
+        "exampleTranslation": "Вчера «Кёльн» потерпел дома горькое поражение.",
+        "chunk": "eine Niederlage einstecken",
+        "chunkTranslation": "потерпеть поражение",
+        "note": "auch: eine Niederlage erleiden (erlitt, hat erlitten)"
       },
       "tags": [
         "noji",
@@ -391,8 +410,10 @@
         "pos": "adj",
         "translation": "имеющийся в наличии",
         "hint": "на складе, в запасе",
-        "example": "Sind die Winterreifen in meiner Größe noch vorrätig?",
-        "exampleTranslation": "Зимние шины моего размера ещё есть в наличии?"
+        "example": "Haben Sie die Winterreifen in meiner Größe noch vorrätig?",
+        "exampleTranslation": "У вас ещё есть в наличии зимние шины моего размера?",
+        "chunk": "etw. vorrätig haben",
+        "chunkTranslation": "иметь что-то в наличии"
       },
       "tags": [
         "noji",
@@ -519,7 +540,9 @@
         "praeteritum": "orientierte sich",
         "perfekt": "hat sich orientiert",
         "example": "Beim Design orientieren wir uns an den Material-Guidelines.",
-        "exampleTranslation": "В дизайне мы ориентируемся на гайдлайны Material."
+        "exampleTranslation": "В дизайне мы ориентируемся на гайдлайны Material.",
+        "chunk": "sich an etw. (Dat.) orientieren",
+        "chunkTranslation": "ориентироваться на что-то"
       },
       "tags": [
         "noji",
@@ -611,9 +634,11 @@
         "translation": "ездить на работу (из другого города)",
         "praeteritum": "pendelte",
         "perfekt": "ist gependelt",
-        "note": "hat gependelt — качаться (о маятнике)",
-        "example": "Ich pendle jeden Tag von Bonn nach Köln ins Büro.",
-        "exampleTranslation": "Я каждый день езжу из Бонна в Кёльн в офис."
+        "note": "ist gependelt; hat gependelt — качаться (о маятнике)",
+        "example": "Ich pendle jeden Tag mit der Bahn von Bonn nach Köln zur Arbeit.",
+        "exampleTranslation": "Я каждый день езжу на работу на поезде из Бонна в Кёльн.",
+        "chunk": "zur Arbeit pendeln",
+        "chunkTranslation": "ездить на работу (из другого города)"
       },
       "tags": [
         "noji",
@@ -669,8 +694,11 @@
         "hint": "в актуальном состоянии",
         "praeteritum": "pflegte",
         "perfekt": "hat gepflegt",
-        "example": "Es ist wichtig, sein GitHub-Profil regelmäßig zu pflegen.",
-        "exampleTranslation": "Важно регулярно поддерживать свой профиль на GitHub в актуальном состоянии."
+        "example": "Wer pflegt eigentlich die Dokumentation zu unserer API?",
+        "exampleTranslation": "А кто вообще поддерживает в актуальном состоянии документацию к нашему API?",
+        "chunk": "die Dokumentation pflegen",
+        "chunkTranslation": "вести документацию",
+        "note": "auch: Kontakte pflegen (поддерживать контакты)"
       },
       "tags": [
         "noji",
@@ -706,9 +734,11 @@
         "plural": "die Pflichten",
         "pos": "noun",
         "translation": "обязанность, долг",
-        "hint": "то, что должен",
+        "hint": "о работе, должности",
         "example": "Zu meinen Pflichten gehört auch das Code-Review für die Juniors.",
-        "exampleTranslation": "В мои обязанности входит и код-ревью для джунов."
+        "exampleTranslation": "В мои обязанности входит и код-ревью для джунов.",
+        "chunk": "zu jds. Pflichten gehören",
+        "chunkTranslation": "входить в чьи-то обязанности"
       },
       "tags": [
         "noji",
@@ -793,13 +823,15 @@
         "lemma": "pressen",
         "pos": "verb",
         "translation": "втискивать, загонять (в рамки)",
-        "hint": "в схему, шаблон",
+        "hint": "в рамки, шаблон",
         "rektion": "in + Akk.",
         "praeteritum": "presste",
         "perfekt": "hat gepresst",
         "note": "буквально: прессовать, выжимать",
         "example": "Bewerber wollen nicht in ein starres Schema gepresst werden.",
-        "exampleTranslation": "Кандидаты не хотят, чтобы их загоняли в жёсткую схему."
+        "exampleTranslation": "Кандидаты не хотят, чтобы их загоняли в жёсткую схему.",
+        "chunk": "jdn. in ein Schema pressen",
+        "chunkTranslation": "загнать кого-то в схему"
       },
       "tags": [
         "noji",
@@ -868,7 +900,9 @@
         "pos": "adj",
         "translation": "лаконичный, ёмкий",
         "example": "Dein Lebenslauf sollte kurz und prägnant sein.",
-        "exampleTranslation": "Твоё резюме должно быть кратким и ёмким."
+        "exampleTranslation": "Твоё резюме должно быть кратким и ёмким.",
+        "chunk": "kurz und prägnant",
+        "chunkTranslation": "кратко и ёмко"
       },
       "tags": [
         "noji",
@@ -924,7 +958,9 @@
         "perfekt": "hat gerahmt",
         "note": "чаще: einrahmen",
         "example": "Wir haben unser Hochzeitsfoto rahmen lassen.",
-        "exampleTranslation": "Мы отдали наше свадебное фото оформить в рамку."
+        "exampleTranslation": "Мы оформили наше свадебное фото в рамку в мастерской.",
+        "chunk": "etw. rahmen lassen",
+        "chunkTranslation": "оформить что-то в рамку (в мастерской)"
       },
       "tags": [
         "noji",
@@ -1050,13 +1086,15 @@
         "lemma": "rauskommen",
         "pos": "verb",
         "translation": "получиться (в итоге)",
-        "hint": "dabei rauskommen",
+        "hint": "о результате",
         "praeteritum": "kam raus",
         "perfekt": "ist rausgekommen",
         "register": "umgs",
         "note": "также: выходить (наружу; о релизе)",
         "example": "Bei dem langen Meeting ist am Ende nichts rausgekommen.",
-        "exampleTranslation": "Из этой долгой встречи в итоге ничего не вышло."
+        "exampleTranslation": "Из этой долгой встречи в итоге ничего не вышло.",
+        "chunk": "bei etw. (Dat.) rauskommen",
+        "chunkTranslation": "получиться из чего-то (в итоге)"
       },
       "tags": [
         "noji",
@@ -1115,7 +1153,9 @@
         "hint": "на что-то",
         "rektion": "auf + Akk.",
         "example": "Bei mehr als sechs Stunden Arbeit hat man ein Recht auf mindestens 30 Minuten Pause.",
-        "exampleTranslation": "Если работаешь больше шести часов, у тебя есть право минимум на 30 минут перерыва."
+        "exampleTranslation": "Если работаешь больше шести часов, у тебя есть право минимум на 30 минут перерыва.",
+        "chunk": "ein Recht auf etw. (Akk.) haben",
+        "chunkTranslation": "иметь право на что-то"
       },
       "tags": [
         "noji",
@@ -1131,7 +1171,7 @@
         "pos": "adv",
         "translation": "довольно, весьма",
         "hint": "≈ ziemlich",
-        "example": "Das Feedback im Code-Review war recht krass, aber fair.",
+        "example": "Das Feedback im Code-Review war recht hart, aber fair.",
         "exampleTranslation": "Отзыв на код-ревью был довольно жёстким, но справедливым."
       },
       "tags": [
@@ -1170,7 +1210,9 @@
         "praeteritum": "redete",
         "perfekt": "hat geredet",
         "example": "Ich rede morgen mit dem Teamlead über die Gehaltserhöhung.",
-        "exampleTranslation": "Завтра я поговорю с тимлидом о повышении зарплаты."
+        "exampleTranslation": "Завтра я поговорю с тимлидом о повышении зарплаты.",
+        "chunk": "mit jdm. über etw. (Akk.) reden",
+        "chunkTranslation": "поговорить с кем-то о чём-то"
       },
       "tags": [
         "noji",
@@ -1207,8 +1249,10 @@
         "plural": "die Reihenfolgen",
         "pos": "noun",
         "translation": "порядок, последовательность",
-        "example": "Die Reihenfolge der Middleware ist hier entscheidend.",
-        "exampleTranslation": "Порядок middleware здесь имеет решающее значение."
+        "example": "Die Middleware muss in der richtigen Reihenfolge registriert werden.",
+        "exampleTranslation": "Middleware нужно регистрировать в правильном порядке.",
+        "chunk": "in der richtigen Reihenfolge",
+        "chunkTranslation": "в правильном порядке"
       },
       "tags": [
         "noji",
@@ -1298,8 +1342,10 @@
         "hint": "тщательно, ≠ putzen",
         "praeteritum": "reinigte",
         "perfekt": "hat gereinigt",
-        "example": "Wie reinige ich die Tastatur meines MacBooks am besten?",
-        "exampleTranslation": "Как лучше всего почистить клавиатуру моего MacBook?"
+        "example": "Meinen Wintermantel lasse ich jedes Frühjahr chemisch reinigen.",
+        "exampleTranslation": "Своё зимнее пальто я каждую весну сдаю в химчистку.",
+        "chunk": "etw. chemisch reinigen lassen",
+        "chunkTranslation": "сдать что-то в химчистку"
       },
       "tags": [
         "noji",
@@ -1415,7 +1461,9 @@
         "praeteritum": "rettete",
         "perfekt": "hat gerettet",
         "example": "Das Backup hat uns vor dem kompletten Datenverlust gerettet.",
-        "exampleTranslation": "Бэкап спас нас от полной потери данных."
+        "exampleTranslation": "Бэкап спас нас от полной потери данных.",
+        "chunk": "jdn. vor etw. (Dat.) retten",
+        "chunkTranslation": "спасти кого-то от чего-то"
       },
       "tags": [
         "noji",
@@ -1434,7 +1482,9 @@
         "translation": "раскаяние",
         "hint": "за проступок",
         "example": "Er zeigte keine Reue, obwohl er die Produktionsdatenbank gelöscht hatte.",
-        "exampleTranslation": "Он не выказал никакого раскаяния, хотя удалил продакшн-базу."
+        "exampleTranslation": "Он не выказал никакого раскаяния, хотя удалил продакшн-базу.",
+        "chunk": "Reue zeigen",
+        "chunkTranslation": "выказывать раскаяние"
       },
       "tags": [
         "noji",
@@ -1453,8 +1503,11 @@
         "rektion": "auf + Akk.",
         "praeteritum": "richtete",
         "perfekt": "hat gerichtet",
-        "example": "Bitte richten Sie Ihre Aufmerksamkeit auf den Bildschirm.",
-        "exampleTranslation": "Пожалуйста, обратите внимание на экран."
+        "example": "Jetzt sollten wir unsere Aufmerksamkeit auf die Performance richten.",
+        "exampleTranslation": "Сейчас нам стоит направить внимание на производительность.",
+        "chunk": "die Aufmerksamkeit auf etw. richten",
+        "chunkTranslation": "направить внимание на что-то",
+        "note": "auch: eine Frage an jdn. richten"
       },
       "tags": [
         "noji",
@@ -1514,7 +1567,9 @@
         "perfekt": "hat gerochen",
         "example": "In der Büroküche riecht es nach frischem Kaffee.",
         "exampleTranslation": "На офисной кухне пахнет свежим кофе.",
-        "note": "также: нюхать (an + Dat.)"
+        "note": "также: нюхать (an + Dat.)",
+        "chunk": "nach etw. (Dat.) riechen",
+        "chunkTranslation": "пахнуть чем-то"
       },
       "tags": [
         "noji",
@@ -1658,8 +1713,10 @@
         "pos": "noun",
         "translation": "возврат (денег)",
         "hint": "деньги назад",
-        "example": "Für die stornierte Bestellung bekomme ich eine Rückerstattung von 50 Euro.",
-        "exampleTranslation": "За отменённый заказ мне вернут 50 евро."
+        "example": "Für die stornierte Bestellung habe ich online eine Rückerstattung beantragt.",
+        "exampleTranslation": "За отменённый заказ я онлайн подал заявку на возврат денег.",
+        "chunk": "eine Rückerstattung beantragen",
+        "chunkTranslation": "подать заявку на возврат денег"
       },
       "tags": [
         "noji",
@@ -1676,8 +1733,10 @@
         "plural": "die Rückgänge",
         "pos": "noun",
         "translation": "спад, снижение",
-        "example": "Seit dem Update gibt es einen deutlichen Rückgang der aktiven Nutzer.",
-        "exampleTranslation": "После обновления заметно снизилось число активных пользователей."
+        "example": "Seit dem Update verzeichnen wir einen deutlichen Rückgang der aktiven Nutzer.",
+        "exampleTranslation": "С момента обновления мы фиксируем заметное снижение числа активных пользователей.",
+        "chunk": "einen Rückgang verzeichnen",
+        "chunkTranslation": "фиксировать спад"
       },
       "tags": [
         "noji",
@@ -1732,10 +1791,13 @@
         "plural": "die Rücksprachen",
         "pos": "noun",
         "translation": "согласование, консультация",
-        "hint": "nach Rücksprache mit",
+        "hint": "с начальством, коллегой",
         "register": "formell",
-        "example": "Nach Rücksprache mit dem Teamlead habe ich das Ticket geschlossen.",
-        "exampleTranslation": "Согласовав с тимлидом, я закрыл тикет."
+        "example": "Ich halte kurz Rücksprache mit dem Teamlead, bevor ich das Ticket schließe.",
+        "exampleTranslation": "Я быстро согласую это с тимлидом, прежде чем закрывать тикет.",
+        "chunk": "mit jdm. Rücksprache halten",
+        "chunkTranslation": "согласовать с кем-то",
+        "note": "halten: hielt, hat gehalten; auch: nach Rücksprache mit jdm."
       },
       "tags": [
         "noji",

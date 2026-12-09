@@ -15,9 +15,11 @@
         "pos": "noun",
         "translation": "влияние, последствие",
         "example": "Das neue Bundling hat kaum Auswirkungen auf die Ladezeit der Seite.",
-        "exampleTranslation": "Новая сборка почти не влияет на время загрузки страницы.",
+        "exampleTranslation": "Новая сборка почти не сказывается на времени загрузки страницы.",
         "rektion": "auf + Akk.",
-        "hint": "результат воздействия"
+        "hint": "результат воздействия",
+        "chunk": "Auswirkungen auf etw. (Akk.) haben",
+        "chunkTranslation": "сказываться на чём-то"
       },
       "tags": [
         "noji",
@@ -34,7 +36,9 @@
         "translation": "вне дома, не дома (поесть и т.п.)",
         "example": "Freitags essen wir als Team oft auswärts, meistens beim Italiener um die Ecke.",
         "exampleTranslation": "По пятницам мы всей командой часто обедаем в городе, обычно у итальянца за углом.",
-        "note": "в спорте: auswärts spielen — играть на выезде"
+        "note": "auch: essen gehen; в спорте: auswärts spielen — играть на выезде",
+        "chunk": "auswärts essen",
+        "chunkTranslation": "есть не дома (в кафе, ресторане)"
       },
       "tags": [
         "noji",
@@ -51,9 +55,12 @@
         "plural": "die Auszeiten",
         "pos": "noun",
         "translation": "перерыв, передышка",
-        "example": "Nach dem großen Release nehme ich mir zwei Wochen Auszeit.",
+        "example": "Nach dem großen Release nehme ich mir eine zweiwöchige Auszeit.",
         "exampleTranslation": "После большого релиза я возьму двухнедельную передышку.",
-        "hint": "длительная пауза от работы"
+        "hint": "длительная пауза от работы",
+        "chunk": "sich eine Auszeit nehmen",
+        "chunkTranslation": "взять паузу (от работы)",
+        "note": "nehmen: nahm, hat genommen; du nimmst"
       },
       "tags": [
         "noji",
@@ -107,7 +114,9 @@
         "example": "Am Wochenende bastle ich ein bisschen an meinem Telegram-Bot.",
         "exampleTranslation": "На выходных я немного вожусь со своим Telegram-ботом.",
         "rektion": "an + Dat.",
-        "note": "ich bast(e)le"
+        "note": "ich bast(e)le",
+        "chunk": "an etw. (Dat.) basteln",
+        "chunkTranslation": "возиться с чем-то (проектом)"
       },
       "tags": [
         "noji",
@@ -184,7 +193,9 @@
         "example": "Der Teamlead hat mich mit dem Code-Review für dieses Modul beauftragt.",
         "exampleTranslation": "Тимлид поручил мне код-ревью этого модуля.",
         "rektion": "mit + Dat.",
-        "note": "eine Firma beauftragen — нанять (внешнюю) фирму"
+        "note": "eine Firma beauftragen — нанять (внешнюю) фирму",
+        "chunk": "jdn. mit etw. (Dat.) beauftragen",
+        "chunkTranslation": "поручить кому-то что-то"
       },
       "tags": [
         "noji",
@@ -220,10 +231,12 @@
         "plural": "die Bedenken",
         "pos": "noun",
         "translation": "сомнения, опасения",
-        "example": "Ich habe Bedenken, die Library ohne Tests in Produktion zu bringen.",
-        "exampleTranslation": "У меня есть сомнения, стоит ли выкатывать библиотеку в прод без тестов.",
+        "example": "Im Review habe ich Bedenken gegen ein Deployment ohne Tests geäußert.",
+        "exampleTranslation": "На ревью я высказал опасения насчёт деплоя без тестов.",
         "hint": "возражения по существу",
-        "note": "обычно во мн. ч.: Bedenken haben / äußern"
+        "note": "обычно во мн. ч.; auch: Bedenken haben",
+        "chunk": "Bedenken äußern",
+        "chunkTranslation": "высказать опасения"
       },
       "tags": [
         "noji",
@@ -275,9 +288,11 @@
         "plural": "die Bedrohungen",
         "pos": "noun",
         "translation": "угроза",
-        "example": "Phishing-Mails sind eine große Bedrohung für kleine Firmen.",
-        "exampleTranslation": "Фишинговые письма — большая угроза для небольших фирм.",
-        "rektion": "für + Akk."
+        "example": "Phishing-Mails stellen eine große Bedrohung für kleine Firmen dar.",
+        "exampleTranslation": "Фишинговые письма представляют большую угрозу для небольших фирм.",
+        "rektion": "für + Akk.",
+        "chunk": "eine Bedrohung für etw. darstellen",
+        "chunkTranslation": "представлять угрозу для чего-то"
       },
       "tags": [
         "noji",
@@ -312,10 +327,13 @@
         "plural": "die Bedürfnisse",
         "pos": "noun",
         "translation": "потребность, нужда",
-        "example": "Bei der Planung müssen wir die Bedürfnisse von Nutzern mit Sehbehinderung berücksichtigen.",
-        "exampleTranslation": "При планировании нужно учитывать потребности пользователей с нарушениями зрения.",
+        "example": "Bei der Planung müssen wir besser auf die Bedürfnisse sehbehinderter Nutzer eingehen.",
+        "exampleTranslation": "При планировании нужно лучше учитывать потребности пользователей с нарушениями зрения.",
         "rektion": "nach + Dat.",
-        "hint": "≠ Bedarf (спрос, надобность)"
+        "hint": "≠ Bedarf (спрос, надобность)",
+        "chunk": "auf jds. Bedürfnisse eingehen",
+        "chunkTranslation": "учитывать чьи-то потребности (идти им навстречу)",
+        "note": "eingehen: ging ein, ist eingegangen; auch: Bedürfnisse berücksichtigen"
       },
       "tags": [
         "noji",
@@ -372,7 +390,9 @@
         "example": "In diesem Sprint befassen wir uns mit der Performance der Startseite.",
         "exampleTranslation": "В этом спринте мы занимаемся производительностью главной страницы.",
         "rektion": "mit + Dat.",
-        "hint": "всерьёз изучать тему, вопрос"
+        "hint": "всерьёз изучать тему, вопрос",
+        "chunk": "sich mit etw. (Dat.) befassen",
+        "chunkTranslation": "заниматься чем-то (вопросом, темой)"
       },
       "tags": [
         "noji",
@@ -389,8 +409,10 @@
         "plural": "die Befehle",
         "pos": "noun",
         "translation": "команда, приказ",
-        "example": "Mit welchem Befehl startest du den Dev-Server lokal?",
-        "exampleTranslation": "Какой командой ты запускаешь dev-сервер локально?"
+        "example": "Führ den Befehl bitte im Projekt-Root aus, nicht im src-Ordner.",
+        "exampleTranslation": "Выполни команду, пожалуйста, в корне проекта, а не в папке src.",
+        "chunk": "einen Befehl ausführen",
+        "chunkTranslation": "выполнить команду"
       },
       "tags": [
         "noji",
@@ -483,7 +505,9 @@
         "example": "Sie hat eine echte Begabung dafür, komplizierte Dinge einfach zu erklären.",
         "exampleTranslation": "У неё настоящий талант просто объяснять сложные вещи.",
         "rektion": "für + Akk.",
-        "hint": "врождённая способность"
+        "hint": "врождённая способность",
+        "chunk": "eine Begabung für etw. (Akk.) haben",
+        "chunkTranslation": "иметь талант к чему-то"
       },
       "tags": [
         "noji",
@@ -541,7 +565,10 @@
         "perfekt": "hat begangen",
         "example": "Diesen Fehler darf man in der Produktion nur einmal begehen.",
         "exampleTranslation": "Такую ошибку в продакшене можно совершить только один раз.",
-        "note": "также: einen Feiertag begehen — отмечать праздник"
+        "note": "нейтрально: einen Fehler machen; также: einen Feiertag begehen — отмечать праздник",
+        "chunk": "einen Fehler begehen",
+        "chunkTranslation": "совершить ошибку",
+        "hint": "книжнее, чем machen"
       },
       "tags": [
         "noji",
@@ -672,7 +699,9 @@
         "perfekt": "hat begründet",
         "example": "Der Teamlead begründete die Verschiebung des Releases mit fehlenden Tests.",
         "exampleTranslation": "Тимлид обосновал перенос релиза отсутствием тестов.",
-        "rektion": "mit + Dat."
+        "rektion": "mit + Dat.",
+        "chunk": "etw. mit etw. (Dat.) begründen",
+        "chunkTranslation": "обосновать что-то чем-то"
       },
       "tags": [
         "noji",
@@ -745,7 +774,10 @@
         "praeteritum": "behob",
         "perfekt": "hat behoben",
         "example": "Wir müssen diesen kritischen Bug schnellstmöglich beheben.",
-        "exampleTranslation": "Нам нужно как можно быстрее устранить этот критический баг."
+        "exampleTranslation": "Нам нужно как можно быстрее устранить этот критический баг.",
+        "chunk": "einen Bug beheben",
+        "chunkTranslation": "устранить баг",
+        "note": "auch: einen Fehler beheben; umgs: einen Bug fixen"
       },
       "tags": [
         "noji",
@@ -855,7 +887,9 @@
         "example": "Programmieren habe ich mir selbst beigebracht – mit Online-Kursen und eigenen Projekten.",
         "exampleTranslation": "Программированию я научился сам — по онлайн-курсам и на своих проектах.",
         "rektion": "jdm. (Dat.) etw. (Akk.)",
-        "hint": "≠ lernen (учиться самому)"
+        "hint": "≠ lernen (учиться самому)",
+        "chunk": "sich (Dat.) etw. selbst beibringen",
+        "chunkTranslation": "научиться чему-то самостоятельно"
       },
       "tags": [
         "noji",
@@ -874,7 +908,10 @@
         "perfekt": "hat beigefügt",
         "example": "Bitte fügen Sie dem Antrag eine Kopie Ihres Mietvertrags bei.",
         "exampleTranslation": "Пожалуйста, приложите к заявлению копию договора аренды.",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "einem Antrag etw. beifügen",
+        "chunkTranslation": "приложить что-то к заявлению",
+        "note": "auch: beilegen"
       },
       "tags": [
         "noji",
@@ -950,7 +987,9 @@
         "perfekt": "hat beirrt",
         "example": "Lass dich von den vielen Kommentaren im Review nicht beirren – dein Ansatz ist richtig.",
         "exampleTranslation": "Не дай многочисленным комментариям на ревью сбить тебя с толку — твой подход правильный.",
-        "note": "почти всегда: sich nicht beirren lassen"
+        "note": "lassen: ließ, hat gelassen",
+        "chunk": "sich nicht beirren lassen",
+        "chunkTranslation": "не дать сбить себя с толку"
       },
       "tags": [
         "noji",
@@ -967,7 +1006,9 @@
         "translation": "известный (чем-то)",
         "example": "Bonn ist vor allem für das Beethoven-Haus bekannt.",
         "exampleTranslation": "Бонн известен прежде всего Домом-музеем Бетховена.",
-        "rektion": "für + Akk."
+        "rektion": "für + Akk.",
+        "chunk": "für etw. (Akk.) bekannt sein",
+        "chunkTranslation": "быть известным чем-то"
       },
       "tags": [
         "noji",
@@ -987,7 +1028,9 @@
         "example": "Sie hat sich beim Teamlead über die vielen Überstunden beklagt.",
         "exampleTranslation": "Она пожаловалась тимлиду на множество переработок.",
         "rektion": "bei + Dat. über + Akk.",
-        "hint": "сетовать (≠ sich beschweren — с требованием решения)"
+        "hint": "сетовать (≠ sich beschweren — с требованием решения)",
+        "chunk": "sich über etw. (Akk.) beklagen",
+        "chunkTranslation": "сетовать на что-то"
       },
       "tags": [
         "noji",
@@ -1059,7 +1102,9 @@
         "perfekt": "hat belegt",
         "example": "Ich habe bei der VHS einen C1-Kurs belegt.",
         "exampleTranslation": "Я записался на курс C1 в народном университете (VHS).",
-        "hint": "курс, место"
+        "hint": "курс, место",
+        "chunk": "einen Kurs belegen",
+        "chunkTranslation": "записаться на курс"
       },
       "tags": [
         "noji",
@@ -1350,7 +1395,10 @@
         "exampleTranslation": "Вы имеете право запросить копию ваших сохранённых данных.",
         "rektion": "zu + Dat.",
         "hint": "о человеке",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "berechtigt sein, etw. zu tun",
+        "chunkTranslation": "иметь право что-то сделать",
+        "note": "auch: zu etw. (Dat.) berechtigt sein"
       },
       "tags": [
         "noji",
@@ -1405,7 +1453,9 @@
         "perfekt": "hat bereitgestanden",
         "example": "Die neue Version steht ab morgen zum Download bereit.",
         "exampleTranslation": "Новая версия будет доступна для скачивания с завтрашнего дня.",
-        "note": "südd./österr.: ist bereitgestanden"
+        "note": "südd./österr.: ist bereitgestanden",
+        "chunk": "zum Download bereitstehen",
+        "chunkTranslation": "быть доступным для скачивания"
       },
       "tags": [
         "noji",
@@ -1441,9 +1491,12 @@
         "plural": "die Berichte",
         "pos": "noun",
         "translation": "отчёт, доклад",
-        "example": "Bis Freitag schreibe ich einen kurzen Bericht über die Performance-Probleme.",
-        "exampleTranslation": "До пятницы я напишу короткий отчёт о проблемах с производительностью.",
-        "rektion": "über + Akk."
+        "example": "Bis Freitag erstelle ich einen kurzen Bericht über die Performance-Probleme.",
+        "exampleTranslation": "До пятницы я подготовлю короткий отчёт о проблемах с производительностью.",
+        "rektion": "über + Akk.",
+        "chunk": "einen Bericht erstellen",
+        "chunkTranslation": "подготовить отчёт",
+        "note": "auch: einen Bericht schreiben"
       },
       "tags": [
         "noji",
@@ -1648,7 +1701,9 @@
         "example": "Ich habe mich beim Vermieter über die kaputte Heizung beschwert.",
         "exampleTranslation": "Я пожаловался арендодателю на сломанное отопление.",
         "rektion": "bei + Dat. über + Akk.",
-        "hint": "с претензией, требуя решения"
+        "hint": "с претензией, требуя решения",
+        "chunk": "sich über etw. (Akk.) beschweren",
+        "chunkTranslation": "жаловаться на что-то"
       },
       "tags": [
         "noji",
@@ -1684,7 +1739,9 @@
         "example": "In meiner Freizeit beschäftige ich mich gerade mit Next.js.",
         "exampleTranslation": "В свободное время я сейчас занимаюсь Next.js.",
         "rektion": "mit + Dat.",
-        "hint": "проводить время за чем-то"
+        "hint": "проводить время за чем-то",
+        "chunk": "sich mit etw. (Dat.) beschäftigen",
+        "chunkTranslation": "заниматься чем-то"
       },
       "tags": [
         "noji",
@@ -1737,7 +1794,10 @@
         "pos": "noun",
         "translation": "составная часть, компонент",
         "example": "Tests sind bei uns ein fester Bestandteil jedes Pull-Requests.",
-        "exampleTranslation": "Тесты у нас — обязательная составная часть каждого пул-реквеста."
+        "exampleTranslation": "Тесты у нас — неотъемлемая часть каждого пул-реквеста.",
+        "chunk": "ein fester Bestandteil von etw. sein",
+        "chunkTranslation": "быть неотъемлемой частью чего-то",
+        "note": "oft + Gen.: fester Bestandteil des Prozesses"
       },
       "tags": [
         "noji",

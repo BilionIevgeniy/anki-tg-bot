@@ -45,8 +45,8 @@
         "pos": "adv",
         "translation": "заранее, перед этим",
         "hint": "раньше какого-то момента (≠ früher — когда-то давно)",
-        "example": "Mindestens zwei Stunden vorher, sonst schafft es niemand.",
-        "exampleTranslation": "Минимум за два часа, иначе никто не успеет."
+        "example": "Sag mir bitte vorher Bescheid, wenn du morgen später zum Daily kommst.",
+        "exampleTranslation": "Предупреди меня, пожалуйста, заранее, если завтра придёшь на дейли позже."
       },
       "tags": [
         "alltag",
@@ -65,7 +65,9 @@
         "perfekt": "hat vergeben",
         "note": "du vergibst",
         "example": "Und wie kurzfristig darf ein Termin noch vergeben werden?",
-        "exampleTranslation": "А за какой минимальный срок до приёма ещё можно назначить термин?"
+        "exampleTranslation": "А за какой минимальный срок до приёма ещё можно назначить термин?",
+        "chunk": "einen Termin vergeben",
+        "chunkTranslation": "выдать термин (о практике, ведомстве)"
       },
       "tags": [
         "behörde",
@@ -82,8 +84,10 @@
         "pos": "noun",
         "translation": "приём, принятие",
         "hint": "заявки, предложения, посылки (≠ предположение)",
-        "example": "Mit der Annahme des Angebots kommt der Vertrag zustande.",
-        "exampleTranslation": "С принятием предложения договор считается заключённым."
+        "example": "Wenn du die Annahme verweigerst, geht das Paket an den Absender zurück.",
+        "exampleTranslation": "Если ты откажешься принять посылку, она вернётся отправителю.",
+        "chunk": "die Annahme verweigern",
+        "chunkTranslation": "отказаться принять (посылку, письмо)"
       },
       "tags": [
         "behörde",
@@ -100,7 +104,10 @@
         "pos": "noun",
         "translation": "тестовый режим, пробная эксплуатация",
         "example": "Das neue Buchungssystem läuft bis Ende Januar im Testbetrieb.",
-        "exampleTranslation": "Новая система бронирования до конца января работает в тестовом режиме."
+        "exampleTranslation": "Новая система бронирования до конца января работает в тестовом режиме.",
+        "chunk": "im Testbetrieb laufen",
+        "chunkTranslation": "работать в тестовом режиме",
+        "note": "laufen: lief, ist gelaufen"
       },
       "tags": [
         "it",
@@ -150,8 +157,10 @@
         "pos": "noun",
         "translation": "запись (в базе данных)",
         "hint": "одна строка таблицы (≠ Daten — данные вообще)",
-        "example": "Welche Daten hätte so ein Datensatz?",
-        "exampleTranslation": "Какие данные были бы в такой записи?"
+        "example": "Für jeden neuen Patienten legt das System automatisch einen Datensatz an.",
+        "exampleTranslation": "Для каждого нового пациента система автоматически создаёт запись.",
+        "chunk": "einen Datensatz anlegen",
+        "chunkTranslation": "создать запись (в базе)"
       },
       "tags": [
         "it",

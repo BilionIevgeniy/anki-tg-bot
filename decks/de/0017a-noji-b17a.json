@@ -14,7 +14,9 @@
         "translation": "деловой, объективный, по существу",
         "hint": "без эмоций и личностей",
         "example": "Bei einem Code-Review ist es wichtig, sachlich zu bleiben und nur über den Code zu sprechen.",
-        "exampleTranslation": "На код-ревью важно оставаться объективным и говорить только о коде."
+        "exampleTranslation": "На код-ревью важно оставаться объективным и говорить только о коде.",
+        "chunk": "sachlich bleiben",
+        "chunkTranslation": "оставаться объективным, не переходить на личности"
       },
       "tags": [
         "noji",
@@ -69,8 +71,10 @@
         "praeteritum": "schadete",
         "perfekt": "hat geschadet",
         "rektion": "Dat.",
-        "example": "Zu viele unnötige Re-Renders schaden der Performance.",
-        "exampleTranslation": "Слишком много лишних перерендеров вредят производительности."
+        "example": "Ein paar zusätzliche Tests können vor dem Deployment nicht schaden.",
+        "exampleTranslation": "Пара дополнительных тестов перед деплоем не помешает.",
+        "chunk": "etw. kann nicht schaden",
+        "chunkTranslation": "что-то не помешает"
       },
       "tags": [
         "noji",
@@ -88,8 +92,10 @@
         "hint": "справиться с задачей",
         "praeteritum": "schaffte",
         "perfekt": "hat geschafft",
-        "example": "Schaffen wir das Ticket noch bis zum Ende des Sprints?",
-        "exampleTranslation": "Успеем ли мы сделать этот тикет до конца спринта?"
+        "example": "Schaffen wir es noch, das Ticket bis zum Sprintende fertigzumachen?",
+        "exampleTranslation": "Успеем ли мы закончить этот тикет до конца спринта?",
+        "chunk": "es schaffen, etw. zu tun",
+        "chunkTranslation": "успеть, суметь что-то сделать"
       },
       "tags": [
         "noji",
@@ -108,8 +114,10 @@
         "praeteritum": "schuf",
         "perfekt": "hat geschaffen",
         "note": "в значении «создавать» — сильные формы schuf, hat geschaffen",
-        "example": "Mit dem neuen Onboarding wollen wir eine Umgebung schaffen, in der Juniors schnell lernen.",
-        "exampleTranslation": "Новым онбордингом мы хотим создать среду, в которой джуниоры быстро учатся."
+        "example": "Mit dem neuen Onboarding schaffen wir die Voraussetzungen dafür, dass Juniors schnell lernen.",
+        "exampleTranslation": "Новым онбордингом мы создаём условия для того, чтобы джуниоры быстро учились.",
+        "chunk": "Voraussetzungen schaffen",
+        "chunkTranslation": "создать условия"
       },
       "tags": [
         "noji",
@@ -259,9 +267,11 @@
         "translation": "избегать, бояться (чего-то)",
         "praeteritum": "scheute",
         "perfekt": "hat gescheut",
-        "note": "keine Mühe/Kosten scheuen — не жалеть усилий/затрат",
-        "example": "Viele Teams scheuen große Refactorings kurz vor dem Release.",
-        "exampleTranslation": "Многие команды избегают больших рефакторингов прямо перед релизом."
+        "note": "auch: keine Kosten scheuen — не жалеть затрат",
+        "example": "Bei meiner Einarbeitung hat der Mentor keine Mühe gescheut und alles geduldig erklärt.",
+        "exampleTranslation": "Во время моего ввода в работу наставник не жалел сил и всё терпеливо объяснял.",
+        "chunk": "keine Mühe scheuen",
+        "chunkTranslation": "не жалеть сил"
       },
       "tags": [
         "noji",
@@ -279,10 +289,12 @@
         "hint": "по времени",
         "praeteritum": "schob",
         "perfekt": "hat geschoben",
-        "note": "nach hinten schieben — отложить; нейтрально: verschieben",
+        "note": "нейтрально: verschieben",
         "register": "umgs",
-        "example": "Wir müssen dieses Ticket in den nächsten Sprint schieben.",
-        "exampleTranslation": "Нам придётся перенести этот тикет на следующий спринт."
+        "example": "Das Refactoring schieben wir nach hinten, zuerst kommt der Hotfix.",
+        "exampleTranslation": "Рефакторинг мы отложим, сначала идёт хотфикс.",
+        "chunk": "etw. nach hinten schieben",
+        "chunkTranslation": "отложить, сдвинуть на потом"
       },
       "tags": [
         "noji",
@@ -338,7 +350,9 @@
         "rektion": "über + Akk.",
         "note": "jdn. ausschimpfen — отругать кого-то; поговорка: Nicht geschimpft ist genug gelobt.",
         "example": "Er schimpft ständig über die langsame Internetverbindung im Homeoffice.",
-        "exampleTranslation": "Он постоянно ругается на медленный интернет на удалёнке."
+        "exampleTranslation": "Он постоянно ругается на медленный интернет на удалёнке.",
+        "chunk": "über etw. (Akk.) schimpfen",
+        "chunkTranslation": "ругаться на что-то"
       },
       "tags": [
         "noji",
@@ -499,7 +513,9 @@
         "example": "Im Prompt lassen wir die KI in die Rolle eines Senior-Entwicklers schlüpfen.",
         "exampleTranslation": "В промпте мы заставляем ИИ вжиться в роль сеньор-разработчика.",
         "hint": "в роль, образ",
-        "note": "также: in die Jacke schlüpfen — быстро надеть; aus dem Ei schlüpfen — вылупиться"
+        "note": "также: in die Jacke schlüpfen — быстро надеть; aus dem Ei schlüpfen — вылупиться",
+        "chunk": "in eine Rolle schlüpfen",
+        "chunkTranslation": "вжиться в роль"
       },
       "tags": [
         "noji",
@@ -519,7 +535,10 @@
         "perfekt": "hat geschmissen",
         "register": "umgs",
         "example": "Er hat letzte Woche seinen Job geschmissen.",
-        "exampleTranslation": "На прошлой неделе он бросил работу."
+        "exampleTranslation": "На прошлой неделе он бросил работу.",
+        "chunk": "den Job schmeißen",
+        "chunkTranslation": "бросить работу",
+        "note": "auch: das Studium schmeißen"
       },
       "tags": [
         "noji",
@@ -591,7 +610,9 @@
         "praeteritum": "schnitt",
         "perfekt": "hat geschnitten",
         "example": "Ich muss mir am Samstag die Haare schneiden lassen.",
-        "exampleTranslation": "В субботу мне нужно подстричься."
+        "exampleTranslation": "В субботу мне нужно подстричься.",
+        "chunk": "sich (Dat.) die Haare schneiden lassen",
+        "chunkTranslation": "подстричься"
       },
       "tags": [
         "noji",
@@ -627,8 +648,10 @@
         "pos": "noun",
         "translation": "интерфейс, API, точка интеграции",
         "hint": "между системами",
-        "example": "Wir brauchen eine stabile Schnittstelle zum Zahlungsanbieter.",
-        "exampleTranslation": "Нам нужен стабильный интерфейс для связи с платёжным провайдером."
+        "example": "Der Zahlungsanbieter stellt eine Schnittstelle bereit, die wir nur noch anbinden müssen.",
+        "exampleTranslation": "Платёжный провайдер предоставляет REST-API, которое нам остаётся только подключить.",
+        "chunk": "eine Schnittstelle bereitstellen",
+        "chunkTranslation": "предоставить API (интерфейс)"
       },
       "tags": [
         "noji",
@@ -662,8 +685,10 @@
         "hint": "не перегружать",
         "praeteritum": "schonte",
         "perfekt": "hat geschont",
-        "example": "Wir cachen die Antworten, um den Server zu schonen.",
-        "exampleTranslation": "Мы кешируем ответы, чтобы не перегружать сервер."
+        "example": "Wir cachen die Antworten, um die Ressourcen des Servers zu schonen.",
+        "exampleTranslation": "Мы кешируем ответы, чтобы беречь ресурсы сервера.",
+        "chunk": "Ressourcen schonen",
+        "chunkTranslation": "беречь ресурсы"
       },
       "tags": [
         "noji",

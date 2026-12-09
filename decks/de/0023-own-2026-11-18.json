@@ -48,9 +48,11 @@
         "hint": "цены, взносы, лимит (≈ erhöhen)",
         "praeteritum": "hob an",
         "perfekt": "hat angehoben",
-        "example": "Meine Krankenkasse hebt den Zusatzbeitrag zum 1. Januar an.",
-        "exampleTranslation": "Моя больничная касса с 1 января повышает дополнительный взнос.",
-        "note": "буквально: приподнимать (eine Kiste anheben)"
+        "example": "Viele Krankenkassen heben zum 1. Januar ihre Beiträge an.",
+        "exampleTranslation": "Многие больничные кассы с 1 января повышают взносы.",
+        "note": "буквально: приподнимать (eine Kiste anheben); auch: die Beiträge erhöhen",
+        "chunk": "die Beiträge anheben",
+        "chunkTranslation": "повысить взносы"
       },
       "tags": [
         "behörde",
@@ -67,9 +69,11 @@
         "pos": "noun",
         "translation": "задержка",
         "hint": "в проекте, процессе (не о поезде)",
-        "example": "Wegen der Verzögerung beim Backend verschiebt sich der Release um eine Woche.",
-        "exampleTranslation": "Из-за задержки с бэкендом релиз сдвигается на неделю.",
-        "note": "о транспорте обычно: die Verspätung"
+        "example": "Beim Backend kommt es zu Verzögerungen, deshalb verschiebt sich der Release um eine Woche.",
+        "exampleTranslation": "С бэкендом возникают задержки, поэтому релиз сдвигается на неделю.",
+        "note": "о транспорте обычно: die Verspätung; kommen: kam, ist gekommen",
+        "chunk": "es kommt zu Verzögerungen",
+        "chunkTranslation": "возникают задержки"
       },
       "tags": [
         "it",
@@ -143,9 +147,11 @@
         "pos": "noun",
         "translation": "основа, база",
         "hint": "для решения, расчёта (не Basis)",
-        "example": "Die Zahlen aus dem Ticketsystem sind die Grundlage für unsere Sprintplanung.",
-        "exampleTranslation": "Цифры из тикет-системы — основа нашего планирования спринта.",
-        "note": "die Grundlagen (Pl.) — основы (предмета): die Grundlagen von React"
+        "example": "Die Zahlen aus dem Ticketsystem bilden die Grundlage für unsere Sprintplanung.",
+        "exampleTranslation": "Цифры из тикет-системы служат основой для нашего планирования спринта.",
+        "note": "die Grundlagen (Pl.) — основы (предмета): die Grundlagen von React",
+        "chunk": "die Grundlage für etw. bilden",
+        "chunkTranslation": "служить основой для чего-то"
       },
       "tags": [
         "office",

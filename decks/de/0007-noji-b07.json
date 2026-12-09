@@ -193,10 +193,12 @@
         "plural": "die Flughöhen",
         "pos": "noun",
         "translation": "уровень детализации (обсуждения)",
-        "example": "Lass uns das Thema erst mal auf einer höheren Flughöhe besprechen und später ins Detail gehen.",
+        "example": "Lass uns das Thema erst mal auf hoher Flughöhe besprechen und später ins Detail gehen.",
         "exampleTranslation": "Давай сначала обсудим тему в общих чертах, а в детали углубимся позже.",
         "hint": "офисный жаргон",
-        "note": "букв. высота полёта; auf hoher Flughöhe = в общих чертах"
+        "note": "букв. высота полёта",
+        "chunk": "etw. auf hoher Flughöhe besprechen",
+        "chunkTranslation": "обсуждать что-то в общих чертах"
       },
       "tags": [
         "noji",
@@ -215,7 +217,9 @@
         "perfekt": "hat geachtet",
         "example": "Achte beim Review bitte besonders auf die Fehlerbehandlung.",
         "exampleTranslation": "На ревью, пожалуйста, особенно обрати внимание на обработку ошибок.",
-        "rektion": "auf + Akk."
+        "rektion": "auf + Akk.",
+        "chunk": "auf etw. (Akk.) achten",
+        "chunkTranslation": "обращать внимание на что-то"
       },
       "tags": [
         "noji",
@@ -254,7 +258,9 @@
         "example": "Der Kunde besteht darauf, dass wir das Feature noch vor Weihnachten liefern.",
         "exampleTranslation": "Заказчик настаивает, чтобы мы поставили фичу ещё до Рождества.",
         "rektion": "auf + Dat.",
-        "note": "bestehen (+ Akk.) — сдать (экзамен); bestehen aus — состоять из"
+        "note": "bestehen (+ Akk.) — сдать (экзамен); bestehen aus — состоять из",
+        "chunk": "auf etw. (Dat.) bestehen",
+        "chunkTranslation": "настаивать на чём-то"
       },
       "tags": [
         "noji",
@@ -332,7 +338,9 @@
         "example": "Leg die Rechnungen bitte im Ordner „Buchhaltung“ auf dem Server ab.",
         "exampleTranslation": "Сохрани, пожалуйста, счета в папку «Бухгалтерия» на сервере.",
         "hint": "в папку, в архив",
-        "note": "также: снимать (пальто); eine Prüfung ablegen — сдавать экзамен"
+        "note": "также: снимать (пальто); eine Prüfung ablegen — сдавать экзамен",
+        "chunk": "etw. im Ordner ablegen",
+        "chunkTranslation": "сохранить что-то в папку"
       },
       "tags": [
         "noji",
@@ -481,9 +489,11 @@
         "plural": "die Auffrischungsschulungen",
         "pos": "noun",
         "translation": "повторный инструктаж, повторное обучение",
-        "example": "Einmal im Jahr müssen alle eine Auffrischungsschulung zum Datenschutz machen.",
+        "example": "Einmal im Jahr müssen alle an einer Auffrischungsschulung zum Datenschutz teilnehmen.",
         "exampleTranslation": "Раз в год все должны проходить повторное обучение по защите данных.",
-        "note": "повышение квалификации — Weiterbildung, Fortbildung"
+        "note": "повышение квалификации — Weiterbildung, Fortbildung; teilnehmen: nahm teil, hat teilgenommen",
+        "chunk": "an einer Auffrischungsschulung teilnehmen",
+        "chunkTranslation": "пройти повторное обучение"
       },
       "tags": [
         "noji",
@@ -519,7 +529,9 @@
         "example": "Im Lebenslauf solltest du nur die relevanten Projekte aufführen.",
         "exampleTranslation": "В резюме стоит указывать только релевантные проекты.",
         "hint": "в документе",
-        "note": "также: ставить (спектакль)"
+        "note": "также: ставить (спектакль); auch: etw. im Lebenslauf angeben",
+        "chunk": "etw. im Lebenslauf aufführen",
+        "chunkTranslation": "перечислить что-то в резюме"
       },
       "tags": [
         "noji",
@@ -591,7 +603,9 @@
         "example": "Ich will dich nicht lange aufhalten, nur eine kurze Frage zum Ticket.",
         "exampleTranslation": "Не хочу тебя надолго задерживать, только короткий вопрос по тикету.",
         "hint": "кого-то",
-        "note": "du hältst auf; sich aufhalten — находиться, пребывать"
+        "note": "du hältst auf; sich aufhalten — находиться, пребывать",
+        "chunk": "jdn. nicht lange aufhalten",
+        "chunkTranslation": "не задерживать кого-то надолго"
       },
       "tags": [
         "noji",
@@ -611,7 +625,9 @@
         "example": "Heb den Kassenbon auf, falls die Kopfhörer kaputtgehen.",
         "exampleTranslation": "Сохрани чек на случай, если наушники сломаются.",
         "hint": "оставить себе на потом",
-        "note": "также: поднимать (с пола); отменять (закон, запрет)"
+        "note": "также: поднимать (с пола); отменять (закон, запрет)",
+        "chunk": "den Kassenbon aufheben",
+        "chunkTranslation": "сохранить чек"
       },
       "tags": [
         "noji",
@@ -630,7 +646,9 @@
         "perfekt": "hat aufgehört",
         "example": "Wir sollten endlich damit aufhören, Hotfixes direkt auf main zu pushen.",
         "exampleTranslation": "Нам пора наконец перестать пушить хотфиксы прямо в main.",
-        "rektion": "mit + Dat."
+        "rektion": "mit + Dat.",
+        "chunk": "mit etw. (Dat.) aufhören",
+        "chunkTranslation": "перестать что-то делать"
       },
       "tags": [
         "noji",
@@ -649,7 +667,9 @@
         "translation": "запись (аудио, видео)",
         "example": "Ich starte jetzt die Aufnahme, damit die anderen sich das Meeting später ansehen können.",
         "exampleTranslation": "Я сейчас включу запись, чтобы остальные могли потом посмотреть встречу.",
-        "note": "также: приём (в больницу, в команду); снимок"
+        "note": "также: приём (в больницу, в команду); снимок",
+        "chunk": "die Aufnahme starten",
+        "chunkTranslation": "включить запись"
       },
       "tags": [
         "noji",
@@ -690,7 +710,9 @@
         "exampleTranslation": "Я внесу твоё предложение в бэклог как новый тикет.",
         "rektion": "in + Akk.",
         "hint": "в бэклог, протокол",
-        "note": "du nimmst auf"
+        "note": "du nimmst auf",
+        "chunk": "etw. ins Backlog aufnehmen",
+        "chunkTranslation": "внести что-то в бэклог"
       },
       "tags": [
         "noji",
@@ -740,10 +762,12 @@
         "translation": "заново поднимать, пересматривать",
         "praeteritum": "rollte auf",
         "perfekt": "hat aufgerollt",
-        "example": "Müssen wir die Diskussion über State-Management wirklich noch mal aufrollen?",
-        "exampleTranslation": "Нам правда нужно снова поднимать обсуждение стейт-менеджмента?",
+        "example": "Müssen wir das Thema State-Management wirklich neu aufrollen?",
+        "exampleTranslation": "Нам правда нужно заново поднимать тему стейт-менеджмента?",
         "hint": "старый вопрос, дело",
-        "note": "букв.: сворачивать в рулон"
+        "note": "букв.: сворачивать в рулон",
+        "chunk": "ein Thema neu aufrollen",
+        "chunkTranslation": "заново поднимать тему"
       },
       "tags": [
         "noji",
@@ -799,7 +823,9 @@
         "example": "Ich setze heute einen neuen Testserver mit Docker auf.",
         "exampleTranslation": "Сегодня я разверну новый тестовый сервер на Docker.",
         "hint": "сервер, проект",
-        "note": "также: составлять (договор, письмо); надевать (очки, шапку)"
+        "note": "также: составлять (договор, письмо); надевать (очки, шапку)",
+        "chunk": "einen Server aufsetzen",
+        "chunkTranslation": "развернуть сервер"
       },
       "tags": [
         "noji",
@@ -818,7 +844,9 @@
         "translation": "надзор, присмотр",
         "example": "Auf dem Spielplatz der Kita haben immer zwei Erzieherinnen die Aufsicht.",
         "exampleTranslation": "На площадке детсада всегда присматривают две воспитательницы.",
-        "note": "die Aufsicht haben/führen — присматривать"
+        "note": "auch: die Aufsicht führen",
+        "chunk": "die Aufsicht haben",
+        "chunkTranslation": "присматривать, дежурить"
       },
       "tags": [
         "noji",
@@ -838,7 +866,9 @@
         "example": "Lass uns klare Regeln für Commit-Messages aufstellen.",
         "exampleTranslation": "Давай установим чёткие правила для сообщений коммитов.",
         "hint": "правила, план",
-        "note": "также: ставить (мебель); выдвигать (кандидата)"
+        "note": "также: ставить (мебель); выдвигать (кандидата)",
+        "chunk": "Regeln aufstellen",
+        "chunkTranslation": "установить правила"
       },
       "tags": [
         "noji",
@@ -857,7 +887,9 @@
         "perfekt": "hat aufgeteilt",
         "example": "Lass uns das große Ticket in drei kleinere Tasks aufteilen.",
         "exampleTranslation": "Давай разобьём большой тикет на три задачи поменьше.",
-        "rektion": "in + Akk.; auf + Akk."
+        "rektion": "in + Akk.; auf + Akk.",
+        "chunk": "etw. in etw. (Akk.) aufteilen",
+        "chunkTranslation": "разбить что-то на части"
       },
       "tags": [
         "noji",
@@ -912,9 +944,11 @@
         "translation": "иметь, обнаруживать (свойства, недостатки)",
         "praeteritum": "wies auf",
         "perfekt": "hat aufgewiesen",
-        "example": "Der alte Code weist einige Sicherheitslücken auf.",
-        "exampleTranslation": "В старом коде есть ряд уязвимостей.",
-        "register": "formell"
+        "example": "Der alte Code weist bei der Sicherheit erhebliche Mängel auf.",
+        "exampleTranslation": "В старом коде серьёзные недостатки с точки зрения безопасности.",
+        "register": "formell",
+        "chunk": "Mängel aufweisen",
+        "chunkTranslation": "иметь недостатки"
       },
       "tags": [
         "noji",
@@ -931,9 +965,11 @@
         "translation": "затрачивать, тратить",
         "praeteritum": "wandte auf / wendete auf",
         "perfekt": "hat aufgewandt / hat aufgewendet",
-        "example": "Für die Migration auf React 19 haben wir fast zwei Sprints aufgewendet.",
-        "exampleTranslation": "На миграцию на React 19 мы потратили почти два спринта.",
-        "hint": "время, силы"
+        "example": "Für die Migration auf React 19 haben wir viel Zeit aufgewendet, fast zwei Sprints.",
+        "exampleTranslation": "На миграцию на React 19 мы потратили много времени, почти два спринта.",
+        "hint": "затрачивать на работу, задачу",
+        "chunk": "Zeit für etw. (Akk.) aufwenden",
+        "chunkTranslation": "тратить время на что-то"
       },
       "tags": [
         "noji",
@@ -1092,7 +1128,9 @@
         "perfekt": "hat ausgearbeitet",
         "example": "Bis Montag arbeite ich ein Konzept für die neue Rechteverwaltung aus.",
         "exampleTranslation": "К понедельнику я проработаю концепцию нового управления правами.",
-        "hint": "план, концепцию в деталях"
+        "hint": "план, концепцию в деталях",
+        "chunk": "ein Konzept ausarbeiten",
+        "chunkTranslation": "проработать концепцию"
       },
       "tags": [
         "noji",
@@ -1112,7 +1150,9 @@
         "example": "Manchmal ist es schwer, aus dem Alltagstrott auszubrechen.",
         "exampleTranslation": "Иногда трудно вырваться из рутины.",
         "rektion": "aus + Dat.",
-        "note": "du brichst aus; также: вспыхивать (пожар, эпидемия)"
+        "note": "du brichst aus; также: вспыхивать (пожар, эпидемия)",
+        "chunk": "aus dem Alltagstrott ausbrechen",
+        "chunkTranslation": "вырваться из рутины"
       },
       "tags": [
         "noji",
@@ -1222,7 +1262,9 @@
         "example": "Vor dem Interview solltest du dich mit dem Produkt der Firma auseinandersetzen.",
         "exampleTranslation": "Перед собеседованием стоит как следует вникнуть в продукт компании.",
         "rektion": "mit + Dat.",
-        "hint": "в тему, проблему"
+        "hint": "в тему, проблему",
+        "chunk": "sich mit etw. (Dat.) auseinandersetzen",
+        "chunkTranslation": "вникать во что-то"
       },
       "tags": [
         "noji",
@@ -1261,7 +1303,10 @@
         "translation": "спор, конфликт",
         "example": "Im Meeting kam es zu einer heftigen Auseinandersetzung über die Deadline.",
         "exampleTranslation": "На встрече вспыхнул жаркий спор из-за дедлайна.",
-        "hint": "ссора"
+        "hint": "ссора",
+        "chunk": "es kommt zu einer Auseinandersetzung",
+        "chunkTranslation": "дело доходит до спора",
+        "note": "kommen: kam, ist gekommen"
       },
       "tags": [
         "noji",
@@ -1280,7 +1325,9 @@
         "perfekt": "hat ausgeführt",
         "example": "Führ das Migrationsskript bitte zuerst auf Staging aus.",
         "exampleTranslation": "Запусти, пожалуйста, скрипт миграции сначала на стейджинге.",
-        "hint": "скрипт, команду"
+        "hint": "скрипт, команду",
+        "chunk": "ein Skript ausführen",
+        "chunkTranslation": "запустить скрипт"
       },
       "tags": [
         "noji",
@@ -1336,7 +1383,9 @@
         "example": "Uns geht im Büro schon wieder der Kaffee aus.",
         "exampleTranslation": "У нас в офисе опять заканчивается кофе.",
         "hint": "о запасах",
-        "note": "jdm. geht etw. aus; также: выходить (развлечься); гаснуть"
+        "note": "также: выходить (развлечься); гаснуть",
+        "chunk": "jdm. geht etw. aus",
+        "chunkTranslation": "у кого-то заканчивается что-то"
       },
       "tags": [
         "noji",
@@ -1356,7 +1405,9 @@
         "example": "Ich gehe davon aus, dass der Kunde das Feature bis Freitag abnimmt.",
         "exampleTranslation": "Я исхожу из того, что заказчик примет фичу до пятницы.",
         "rektion": "von + Dat.",
-        "hint": "считать заранее"
+        "hint": "считать заранее",
+        "chunk": "davon ausgehen, dass …",
+        "chunkTranslation": "исходить из того, что…"
       },
       "tags": [
         "noji",
@@ -1405,7 +1456,9 @@
         "pos": "adj",
         "translation": "признанный (о специалисте)",
         "example": "Unser neuer Architekt ist ein ausgewiesener Experte für Datensicherheit.",
-        "exampleTranslation": "Наш новый архитектор — признанный эксперт по безопасности данных."
+        "exampleTranslation": "Наш новый архитектор — признанный эксперт по безопасности данных.",
+        "chunk": "ein ausgewiesener Experte für etw. (Akk.)",
+        "chunkTranslation": "признанный эксперт в чём-то"
       },
       "tags": [
         "noji",
@@ -1440,7 +1493,9 @@
         "perfekt": "hat sich ausgekannt",
         "example": "Kennt sich jemand mit unserer Token-Logik aus?",
         "exampleTranslation": "Кто-нибудь разбирается в нашей логике токенов?",
-        "rektion": "mit + Dat.; in + Dat."
+        "rektion": "mit + Dat.; in + Dat.",
+        "chunk": "sich mit etw. (Dat.) auskennen",
+        "chunkTranslation": "разбираться в чём-то"
       },
       "tags": [
         "noji",
@@ -1498,7 +1553,9 @@
         "example": "Würde es dir etwas ausmachen, den Call auf 15 Uhr zu verschieben?",
         "exampleTranslation": "Ты не против перенести созвон на 15:00?",
         "hint": "тебя не затруднит?",
-        "note": "также: выключать (свет); договариваться (о встрече)"
+        "note": "также: выключать (свет); договариваться (о встрече)",
+        "chunk": "jdm. etwas ausmachen",
+        "chunkTranslation": "быть против, затруднять кого-то"
       },
       "tags": [
         "noji",
@@ -1568,10 +1625,12 @@
         "translation": "проводить, устраивать (мероприятие)",
         "praeteritum": "richtete aus",
         "perfekt": "hat ausgerichtet",
-        "example": "Unsere Firma richtet dieses Jahr ein Barcamp für Frontend-Entwickler aus.",
-        "exampleTranslation": "Наша компания в этом году проводит баркемп для фронтенд-разработчиков.",
+        "example": "Dieses Jahr richtet unsere Firma eine Veranstaltung für Frontend-Entwickler in Bonn aus.",
+        "exampleTranslation": "В этом году наша компания проводит мероприятие для фронтенд-разработчиков в Бонне.",
         "hint": "конференцию, праздник",
-        "note": "также: передавать (привет, сообщение); выравнивать"
+        "note": "также: передавать (привет, сообщение); выравнивать",
+        "chunk": "eine Veranstaltung ausrichten",
+        "chunkTranslation": "проводить мероприятие (как организатор)"
       },
       "tags": [
         "noji",
@@ -1721,10 +1780,12 @@
         "plural": "die Ausschreibungen",
         "pos": "noun",
         "translation": "объявление о вакансии",
-        "example": "Die Ausschreibung für die Frontend-Stelle läuft noch bis Ende November.",
-        "exampleTranslation": "Вакансия фронтенд-разработчика открыта до конца ноября.",
+        "example": "Auf diese Ausschreibung für eine Frontend-Stelle bewerbe ich mich noch heute.",
+        "exampleTranslation": "На это объявление о вакансии фронтендера я откликнусь сегодня же.",
         "hint": "публикация вакансии",
-        "note": "также: тендер (öffentliche Ausschreibung)"
+        "note": "bewerben: bewarb, hat beworben; auch: sich auf eine Stelle bewerben; также: тендер (öffentliche Ausschreibung)",
+        "chunk": "sich auf eine Ausschreibung bewerben",
+        "chunkTranslation": "откликнуться на объявление о вакансии"
       },
       "tags": [
         "noji",
@@ -1764,7 +1825,9 @@
         "example": "Mit Erfahrung in React hat man gute Aussichten auf eine Stelle in Köln oder Bonn.",
         "exampleTranslation": "С опытом в React есть хорошие шансы найти работу в Кёльне или Бонне.",
         "rektion": "auf + Akk.",
-        "note": "также: вид (из окна)"
+        "note": "также: вид (из окна)",
+        "chunk": "gute Aussichten auf etw. (Akk.) haben",
+        "chunkTranslation": "иметь хорошие шансы на что-то"
       },
       "tags": [
         "noji",
@@ -1840,7 +1903,9 @@
         "perfekt": "hat sich ausgetauscht",
         "example": "Ich tausche mich regelmäßig mit anderen Frontend-Entwicklern über Best Practices aus.",
         "exampleTranslation": "Я регулярно обмениваюсь с другими фронтенд-разработчиками лучшими практиками.",
-        "rektion": "mit + Dat.; über + Akk."
+        "rektion": "mit + Dat.; über + Akk.",
+        "chunk": "sich mit jdm. über etw. (Akk.) austauschen",
+        "chunkTranslation": "обмениваться с кем-то мнениями о чём-то"
       },
       "tags": [
         "noji",
@@ -1857,9 +1922,11 @@
         "plural": "die Auswahlen (selten)",
         "pos": "noun",
         "translation": "выбор, ассортимент",
-        "example": "Für State-Management gibt es inzwischen eine riesige Auswahl an Libraries.",
-        "exampleTranslation": "Для стейт-менеджмента сейчас огромный выбор библиотек.",
-        "rektion": "an + Dat."
+        "example": "Für State-Management gibt es inzwischen eine große Auswahl an Libraries.",
+        "exampleTranslation": "Для стейт-менеджмента сейчас большой выбор библиотек.",
+        "rektion": "an + Dat.",
+        "chunk": "eine große Auswahl an etw. (Dat.)",
+        "chunkTranslation": "большой выбор чего-то"
       },
       "tags": [
         "noji",

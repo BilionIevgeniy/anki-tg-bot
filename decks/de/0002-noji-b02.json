@@ -14,7 +14,10 @@
         "translation": "похожий, схожий",
         "example": "Dieser Bug sieht dem Fehler von letzter Woche sehr ähnlich.",
         "exampleTranslation": "Этот баг очень похож на ошибку с прошлой недели.",
-        "rektion": "+ Dat."
+        "rektion": "+ Dat.",
+        "chunk": "jdm. ähnlich sehen",
+        "chunkTranslation": "быть похожим (внешне) на кого-то/что-то",
+        "note": "sehen: sah, hat gesehen; du siehst; auch: jdm. ähnlich sein"
       },
       "tags": [
         "noji",
@@ -134,7 +137,10 @@
         "translation": "доверие",
         "example": "Nach drei Ausfällen in einer Woche haben die Kunden kein Vertrauen mehr in unser System.",
         "exampleTranslation": "После трёх сбоев за неделю у клиентов больше нет доверия к нашей системе.",
-        "rektion": "in + Akk. / zu + Dat."
+        "rektion": "in + Akk. / zu + Dat.",
+        "chunk": "Vertrauen in etw. (Akk.) haben",
+        "chunkTranslation": "испытывать доверие к чему-то",
+        "note": "auch: Vertrauen zu jdm. haben"
       },
       "tags": [
         "noji",
@@ -163,8 +169,11 @@
         "plural": "die Lautstärken",
         "pos": "noun",
         "translation": "громкость",
-        "example": "Die Lautstärke im Teams-Call kannst du direkt in den Geräteeinstellungen regeln.",
-        "exampleTranslation": "Громкость в звонке в Teams можно отрегулировать прямо в настройках устройств."
+        "example": "Kannst du die Lautstärke kurz herunterdrehen? Ich bin gleich im Call.",
+        "exampleTranslation": "Можешь убавить громкость? У меня сейчас начнётся звонок.",
+        "chunk": "die Lautstärke herunterdrehen",
+        "chunkTranslation": "убавить громкость",
+        "note": "auch: etw. leiser stellen / leiser machen"
       },
       "tags": [
         "noji",
@@ -389,7 +398,10 @@
         "translation": "верный, преданный",
         "example": "Heute bleiben nur wenige Entwickler ihrer Firma zehn Jahre lang treu.",
         "exampleTranslation": "Сегодня мало кто из разработчиков остаётся верен своей компании десять лет.",
-        "rektion": "+ Dat."
+        "rektion": "+ Dat.",
+        "chunk": "jdm. treu bleiben",
+        "chunkTranslation": "оставаться верным кому-то",
+        "note": "bleiben: blieb, ist geblieben"
       },
       "tags": [
         "noji",
@@ -479,9 +491,11 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "реклама",
-        "example": "Die Werbung auf YouTube nervt mich inzwischen so, dass ich über Premium nachdenke.",
-        "exampleTranslation": "Реклама на YouTube меня уже так раздражает, что я подумываю о Premium.",
-        "note": "die Online-Werbung — онлайн-реклама"
+        "example": "Auf LinkedIn mache ich gerade Werbung für mein Open-Source-Projekt.",
+        "exampleTranslation": "Сейчас я рекламирую на LinkedIn свой open-source-проект.",
+        "note": "die Online-Werbung — онлайн-реклама; auch: etw. bewerben",
+        "chunk": "für etw. (Akk.) Werbung machen",
+        "chunkTranslation": "рекламировать что-то"
       },
       "tags": [
         "noji",
@@ -709,9 +723,11 @@
         "plural": "die Risse",
         "pos": "noun",
         "translation": "трещина",
-        "example": "Nach dem Sturz hat das Display meines Handys Risse bekommen.",
-        "exampleTranslation": "После падения на экране моего телефона появились трещины.",
-        "note": "Risse bekommen — потрескаться"
+        "example": "Seit den Bauarbeiten nebenan hat die Wand im Flur Risse bekommen.",
+        "exampleTranslation": "С тех пор как по соседству идёт стройка, на стене в коридоре появились трещины.",
+        "chunk": "Risse bekommen",
+        "chunkTranslation": "покрыться трещинами, треснуть",
+        "note": "bekommen: bekam, hat bekommen"
       },
       "tags": [
         "noji",
@@ -740,9 +756,11 @@
         "plural": "die Nacken",
         "pos": "noun",
         "translation": "шея (сзади), загривок",
-        "example": "Nach zehn Stunden am Laptop schmerzt mir der Nacken.",
-        "exampleTranslation": "После десяти часов за ноутбуком у меня болит шея.",
-        "hint": "не Hals"
+        "example": "Nach zehn Stunden am Laptop habe ich einen steifen Nacken.",
+        "exampleTranslation": "После десяти часов за ноутбуком у меня затекла шея.",
+        "hint": "не Hals",
+        "chunk": "einen steifen Nacken haben",
+        "chunkTranslation": "затекла шея (у кого-то)"
       },
       "tags": [
         "noji",
@@ -802,7 +820,8 @@
         "example": "Unsere Website muss auch für Menschen mit Behinderungen gut bedienbar sein.",
         "exampleTranslation": "Нашим сайтом должны без проблем пользоваться и люди с инвалидностью.",
         "hint": "здоровье",
-        "note": "Menschen mit Behinderungen — люди с ограниченными возможностями (Barrierefreiheit)"
+        "chunk": "Menschen mit Behinderung",
+        "chunkTranslation": "люди с инвалидностью"
       },
       "tags": [
         "noji",
@@ -982,8 +1001,11 @@
         "plural": "die Gebühren",
         "pos": "noun",
         "translation": "сбор, пошлина, плата",
-        "example": "Für die Beglaubigung meiner Zeugnisse musste ich beim Bürgeramt eine Gebühr bezahlen.",
-        "exampleTranslation": "За заверение копий моих дипломов мне пришлось заплатить сбор в Bürgeramt."
+        "example": "Für die Beglaubigung meiner Zeugnisse hat das Bürgeramt eine Gebühr erhoben.",
+        "exampleTranslation": "За заверение копий моих дипломов Bürgeramt взял сбор.",
+        "chunk": "eine Gebühr erheben",
+        "chunkTranslation": "взимать плату, сбор",
+        "note": "erheben: erhob, hat erhoben"
       },
       "tags": [
         "noji",
@@ -1076,7 +1098,9 @@
         "example": "Sie gehört zu den erfahrensten Entwicklerinnen im Team.",
         "exampleTranslation": "Она входит в число самых опытных разработчиц в команде.",
         "rektion": "zu + Dat.",
-        "note": "gehören + Dat. (ohne zu) — принадлежать кому-то"
+        "note": "gehören + Dat. (ohne zu) — принадлежать кому-то",
+        "chunk": "zu den Besten gehören",
+        "chunkTranslation": "входить в число лучших"
       },
       "tags": [
         "noji",
@@ -1108,7 +1132,8 @@
         "example": "Nach dem Praktikum hat mich die Firma fest angestellt.",
         "exampleTranslation": "После стажировки компания взяла меня в штат.",
         "hint": "в штат, по трудовому договору",
-        "note": "fest anstellen — взять в штат на постоянной основе"
+        "chunk": "jdn. fest anstellen",
+        "chunkTranslation": "взять кого-то в штат"
       },
       "tags": [
         "noji",
@@ -1194,9 +1219,11 @@
         "plural": "die Gelegenheiten",
         "pos": "noun",
         "translation": "(удобный) случай, возможность",
-        "example": "Das Meetup war eine großartige Gelegenheit, mein Deutsch im Fachgespräch zu üben.",
-        "exampleTranslation": "Митап был отличной возможностью попрактиковать немецкий в профессиональном разговоре.",
-        "hint": "подходящий момент (не Möglichkeit)"
+        "example": "Auf dem Meetup habe ich die Gelegenheit genutzt, mein Deutsch im Fachgespräch zu üben.",
+        "exampleTranslation": "На митапе я воспользовался случаем попрактиковать немецкий в профессиональном разговоре.",
+        "hint": "подходящий момент (не Möglichkeit)",
+        "chunk": "die Gelegenheit nutzen",
+        "chunkTranslation": "воспользоваться случаем"
       },
       "tags": [
         "noji",
@@ -1318,7 +1345,9 @@
         "example": "Ich habe die Bestellung storniert, weil die Lieferung drei Wochen gedauert hätte.",
         "exampleTranslation": "Я отменил заказ, потому что доставка заняла бы три недели.",
         "hint": "заказ, бронь",
-        "note": "встречу/приём обычно absagen"
+        "note": "встречу/приём обычно absagen",
+        "chunk": "eine Bestellung stornieren",
+        "chunkTranslation": "отменить заказ"
       },
       "tags": [
         "noji",
@@ -1379,7 +1408,9 @@
         "translation": "убеждённый, уверенный",
         "example": "Ich bin davon überzeugt, dass TypeScript uns viele Bugs erspart.",
         "exampleTranslation": "Я убеждён, что TypeScript избавит нас от многих багов.",
-        "rektion": "von + Dat."
+        "rektion": "von + Dat.",
+        "chunk": "von etw. (Dat.) überzeugt sein",
+        "chunkTranslation": "быть убеждённым в чём-то"
       },
       "tags": [
         "noji",
@@ -1527,7 +1558,9 @@
         "praeteritum": "besichtigte",
         "perfekt": "hat besichtigt",
         "example": "Am Samstag besichtigen wir eine Wohnung in Bad Godesberg.",
-        "exampleTranslation": "В субботу мы смотрим квартиру в Бад-Годесберге."
+        "exampleTranslation": "В субботу мы смотрим квартиру в Бад-Годесберге.",
+        "chunk": "eine Wohnung besichtigen",
+        "chunkTranslation": "смотреть квартиру"
       },
       "tags": [
         "noji",
@@ -1589,7 +1622,9 @@
         "exampleTranslation": "На продукты мы тратим почти 600 евро в месяц.",
         "rektion": "für + Akk.",
         "hint": "деньги",
-        "note": "du gibst aus"
+        "note": "du gibst aus",
+        "chunk": "Geld für etw. (Akk.) ausgeben",
+        "chunkTranslation": "тратить деньги на что-то"
       },
       "tags": [
         "noji",
@@ -1648,9 +1683,10 @@
         "pos": "noun",
         "translation": "надежда",
         "example": "Nach dem zweiten Interview mache ich mir große Hoffnungen auf eine Zusage.",
-        "exampleTranslation": "После второго собеседования я очень надеюсь на оффер.",
+        "exampleTranslation": "После второго собеседования у меня большие надежды на оффер.",
         "rektion": "auf + Akk.",
-        "note": "sich (Dat.) Hoffnungen machen auf + Akk. — надеяться на"
+        "chunk": "sich (Dat.) Hoffnungen auf etw. (Akk.) machen",
+        "chunkTranslation": "питать надежды на что-то"
       },
       "tags": [
         "noji",
@@ -1832,7 +1868,9 @@
         "example": "Unser neuer Kollege versteht viel von Barrierefreiheit.",
         "exampleTranslation": "Наш новый коллега хорошо разбирается в доступности.",
         "rektion": "etwas von + Dat.",
-        "hint": "в какой-то области"
+        "hint": "в какой-то области",
+        "chunk": "viel von etw. (Dat.) verstehen",
+        "chunkTranslation": "хорошо разбираться в чём-то"
       },
       "tags": [
         "noji",
@@ -1863,7 +1901,9 @@
         "perfekt": "hat aufgestockt",
         "example": "Im nächsten Quartal stocken wir das Team um zwei Frontend-Entwickler auf.",
         "exampleTranslation": "В следующем квартале мы расширим команду на двух фронтенд-разработчиков.",
-        "note": "Aufstocker — получатель доплаты от Jobcenter к зарплате"
+        "note": "Aufstocker — получатель доплаты от Jobcenter к зарплате; auch: das Team vergrößern",
+        "chunk": "das Team aufstocken",
+        "chunkTranslation": "увеличить команду (нанять людей)"
       },
       "tags": [
         "noji",
@@ -2069,7 +2109,9 @@
         "translation": "разнообразие, многообразие",
         "example": "In Köln gibt es eine riesige Vielfalt an Tech-Meetups.",
         "exampleTranslation": "В Кёльне огромное разнообразие IT-митапов.",
-        "rektion": "an + Dat."
+        "rektion": "an + Dat.",
+        "chunk": "eine große Vielfalt an etw. (Dat.)",
+        "chunkTranslation": "большое разнообразие чего-то"
       },
       "tags": [
         "noji",
@@ -2134,7 +2176,9 @@
         "exampleTranslation": "Я ударился головой о кухонный шкаф.",
         "rektion": "sich (Dat.) + Akk.",
         "hint": "частью тела",
-        "note": "du schlägst an"
+        "note": "du schlägst an; auch: sich den Kopf stoßen",
+        "chunk": "sich (Dat.) den Kopf anschlagen",
+        "chunkTranslation": "удариться головой"
       },
       "tags": [
         "noji",
@@ -2183,10 +2227,13 @@
         "plural": "die Entscheidungen",
         "pos": "noun",
         "translation": "решение (выбор)",
-        "example": "Wir warten noch auf die Entscheidung über das Budget für Q1.",
-        "exampleTranslation": "Мы ещё ждём решения по бюджету на первый квартал.",
+        "example": "Über das Budget für Q1 wollen wir bis Freitag eine Entscheidung treffen.",
+        "exampleTranslation": "Решение по бюджету на первый квартал мы хотим принять до пятницы.",
         "rektion": "über + Akk.; für/gegen + Akk.",
-        "hint": "принятое решение (не Lösung)"
+        "hint": "принятое решение (не Lösung)",
+        "chunk": "eine Entscheidung treffen",
+        "chunkTranslation": "принять решение",
+        "note": "treffen: traf, hat getroffen; auch: eine Entscheidung fällen"
       },
       "tags": [
         "noji",
@@ -2248,9 +2295,11 @@
         "plural": "die Genehmigungen",
         "pos": "noun",
         "translation": "разрешение (официальное)",
-        "example": "Für die Halteverbotszone beim Umzug braucht man eine Genehmigung von der Stadt.",
-        "exampleTranslation": "Для зоны запрета парковки при переезде нужно разрешение от города.",
-        "hint": "официальное (не Erlaubnis)"
+        "example": "Für die Halteverbotszone beim Umzug muss man bei der Stadt eine Genehmigung beantragen.",
+        "exampleTranslation": "Для зоны запрета парковки при переезде нужно подать в город заявку на разрешение.",
+        "hint": "официальное (не Erlaubnis)",
+        "chunk": "eine Genehmigung beantragen",
+        "chunkTranslation": "подать заявку на разрешение"
       },
       "tags": [
         "noji",
@@ -2313,7 +2362,9 @@
         "example": "Ich arbeite gerade an einem neuen Filter für die Suchseite.",
         "exampleTranslation": "Сейчас я работаю над новым фильтром для страницы поиска.",
         "rektion": "an + Dat.",
-        "note": "bei + Firma (у/в компании), in + Abteilung/Branche"
+        "note": "bei + Firma (у/в компании), in + Abteilung/Branche",
+        "chunk": "an etw. (Dat.) arbeiten",
+        "chunkTranslation": "работать над чем-то"
       },
       "tags": [
         "noji",
@@ -2463,7 +2514,9 @@
         "perfekt": "hat erzählt",
         "example": "Im Interview hat er viel von seinen Erfahrungen bei einem Start-up erzählt.",
         "exampleTranslation": "На собеседовании он много рассказывал о своём опыте в стартапе.",
-        "rektion": "von + Dat. / über + Akk."
+        "rektion": "von + Dat. / über + Akk.",
+        "chunk": "von etw. (Dat.) erzählen",
+        "chunkTranslation": "рассказывать о чём-то"
       },
       "tags": [
         "noji",
@@ -2494,7 +2547,9 @@
         "translation": "уважение",
         "example": "Ich habe großen Respekt vor Leuten, die mit 40 noch in die IT wechseln.",
         "exampleTranslation": "Я очень уважаю людей, которые в 40 ещё переходят в IT.",
-        "rektion": "vor + Dat."
+        "rektion": "vor + Dat.",
+        "chunk": "Respekt vor jdm. haben",
+        "chunkTranslation": "испытывать уважение к кому-то"
       },
       "tags": [
         "noji",

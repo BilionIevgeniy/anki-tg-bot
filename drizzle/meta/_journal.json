@@ -36,6 +36,13 @@
       "when": 1794561218668,
       "tag": "0004_note_edit_delete",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1794561318668,
+      "tag": "0005_unlock_reworked_notes",
+      "breakpoints": true
     }
   ]
 }

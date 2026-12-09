@@ -14,10 +14,12 @@
         "translation": "мириться, смиряться (с чем-то)",
         "praeteritum": "nahm hin",
         "perfekt": "hat hingenommen",
-        "example": "Diesen Fehler im Release können wir nicht einfach hinnehmen.",
-        "exampleTranslation": "Мы не можем просто смириться с этой ошибкой в релизе.",
+        "example": "Die Vorgaben des Kunden sollten wir nicht einfach als gegeben hinnehmen.",
+        "exampleTranslation": "Нам не стоит просто принимать требования заказчика как данность.",
         "hint": "принять как есть, без возражений",
-        "note": "du nimmst hin"
+        "note": "du nimmst hin",
+        "chunk": "etw. als gegeben hinnehmen",
+        "chunkTranslation": "принимать что-то как данность"
       },
       "tags": [
         "noji",
@@ -52,10 +54,12 @@
         "translation": "гоняться (за чем-то), бегать следом",
         "praeteritum": "lief hinterher",
         "perfekt": "ist hinterhergelaufen",
-        "example": "Wir sollten nicht jedem neuen Framework hinterherlaufen.",
-        "exampleTranslation": "Нам не стоит гоняться за каждым новым фреймворком.",
+        "example": "Wir sollten nicht jedem Trend im Frontend hinterherlaufen.",
+        "exampleTranslation": "Нам не стоит гнаться за каждым трендом во фронтенде.",
         "rektion": "jdm./etw. (Dat.)",
-        "note": "du läufst hinterher"
+        "note": "du läufst hinterher",
+        "chunk": "jedem Trend hinterherlaufen",
+        "chunkTranslation": "гнаться за каждым трендом"
       },
       "tags": [
         "noji",
@@ -109,8 +113,12 @@
         "translation": "добавляться, прибавляться",
         "praeteritum": "kam hinzu",
         "perfekt": "ist hinzugekommen",
-        "example": "Zur Kaltmiete kommen noch die Nebenkosten hinzu.",
-        "exampleTranslation": "К базовой аренде (Kaltmiete) добавляются ещё коммунальные платежи."
+        "example": "Der Sprint ist schon knapp. Hinzu kommt, dass zwei Kollegen krank sind.",
+        "exampleTranslation": "Спринт и так впритык. К тому же двое коллег болеют.",
+        "chunk": "Hinzu kommt, dass …",
+        "chunkTranslation": "к этому добавляется (то), что …",
+        "note": "auch: dazu kommt, dass …",
+        "hint": "вводит ещё один довод"
       },
       "tags": [
         "noji",
@@ -130,7 +138,9 @@
         "translation": "синдром самозванца",
         "example": "Viele Juniors leiden in den ersten Monaten unter dem Hochstapler-Syndrom.",
         "exampleTranslation": "Многие джуны в первые месяцы страдают от синдрома самозванца.",
-        "note": "auch: Impostor-Syndrom"
+        "note": "auch: Impostor-Syndrom; leiden: litt, hat gelitten",
+        "chunk": "unter dem Hochstapler-Syndrom leiden",
+        "chunkTranslation": "страдать синдромом самозванца"
       },
       "tags": [
         "noji",
@@ -220,7 +230,9 @@
         "pos": "adj",
         "translation": "вежливый",
         "example": "Er hat den Kunden höflich, aber bestimmt auf die Deadline hingewiesen.",
-        "exampleTranslation": "Он вежливо, но твёрдо напомнил клиенту о дедлайне."
+        "exampleTranslation": "Он вежливо, но твёрдо напомнил клиенту о дедлайне.",
+        "chunk": "höflich, aber bestimmt",
+        "chunkTranslation": "вежливо, но твёрдо"
       },
       "tags": [
         "noji",
@@ -252,8 +264,10 @@
         "pos": "adj",
         "translation": "в нерешительности, колеблющийся",
         "example": "Ich bin noch unschlüssig, ob wir Next.js oder Astro nehmen sollen.",
-        "exampleTranslation": "Я ещё не решил, брать ли нам Next.js или Astro.",
-        "note": "auch: ich bin mir noch unschlüssig"
+        "exampleTranslation": "Я ещё колеблюсь, брать ли нам Next.js или Astro.",
+        "note": "auch: sich (Dat.) unschlüssig sein — ich bin mir noch unschlüssig",
+        "chunk": "unschlüssig sein, ob …",
+        "chunkTranslation": "колебаться, (делать) ли …"
       },
       "tags": [
         "noji",
@@ -347,7 +361,9 @@
         "exampleTranslation": "Без удостоверения меня не пустили в дата-центр.",
         "rektion": "jdm. (Dat.) etw. (Akk.)",
         "register": "formell",
-        "note": "≠ sich gegen etw. verwahren — протестовать против чего-то"
+        "note": "≠ sich gegen etw. verwahren — протестовать против чего-то",
+        "chunk": "jdm. den Zutritt verwehren",
+        "chunkTranslation": "не пустить кого-то, отказать в доступе"
       },
       "tags": [
         "noji",
@@ -661,9 +677,11 @@
         "translation": "ставить себя на место (другого)",
         "praeteritum": "versetzte sich hinein",
         "perfekt": "hat sich hineinversetzt",
-        "example": "Als Frontend-Entwickler muss man sich in den Nutzer hineinversetzen können.",
+        "example": "Als Frontend-Entwickler muss man sich in die Lage der Nutzer hineinversetzen können.",
         "exampleTranslation": "Фронтенд-разработчик должен уметь поставить себя на место пользователя.",
-        "rektion": "in + Akk."
+        "rektion": "in + Akk.",
+        "chunk": "sich in jds. Lage hineinversetzen",
+        "chunkTranslation": "поставить себя на чьё-то место"
       },
       "tags": [
         "noji",
@@ -1037,7 +1055,9 @@
         "translation": "банкротство, неплатёжеспособность",
         "example": "Das Start-up musste wegen fehlender Aufträge Insolvenz anmelden.",
         "exampleTranslation": "Стартапу пришлось объявить о банкротстве из-за отсутствия заказов.",
-        "note": "Insolvenz anmelden — подать на банкротство"
+        "chunk": "Insolvenz anmelden",
+        "chunkTranslation": "объявить о банкротстве",
+        "note": "auch: Insolvenz beantragen"
       },
       "tags": [
         "noji",
@@ -1110,9 +1130,11 @@
         "plural": "die Interessen",
         "pos": "noun",
         "translation": "интерес",
-        "example": "Das Interesse an KI-Tools ist in unserem Team enorm gestiegen.",
-        "exampleTranslation": "Интерес к ИИ-инструментам в нашей команде сильно вырос.",
-        "rektion": "an + Dat."
+        "example": "Der Recruiter hat großes Interesse an meinem Next.js-Projekt gezeigt.",
+        "exampleTranslation": "Рекрутер проявил большой интерес к моему проекту на Next.js.",
+        "rektion": "an + Dat.",
+        "chunk": "Interesse an etw. (Dat.) zeigen",
+        "chunkTranslation": "проявлять интерес к чему-то"
       },
       "tags": [
         "noji",
@@ -1456,8 +1478,11 @@
         "translation": "помечать, маркировать",
         "praeteritum": "kennzeichnete",
         "perfekt": "hat gekennzeichnet",
-        "example": "Bitte kennzeichne alle Breaking Changes im Changelog.",
-        "exampleTranslation": "Пожалуйста, помечай все ломающие изменения в чейнджлоге."
+        "example": "Bitte kennzeichne die alte API im Changelog als veraltet.",
+        "exampleTranslation": "Пожалуйста, пометь старый API в чейнджлоге как устаревший.",
+        "chunk": "etw. als … kennzeichnen",
+        "chunkTranslation": "помечать что-то как …",
+        "note": "auch: etw. als … markieren"
       },
       "tags": [
         "noji",
@@ -1474,8 +1499,12 @@
         "plural": "die Kerne",
         "pos": "noun",
         "translation": "суть, ядро",
-        "example": "Wir müssen uns auf den Kern des Problems konzentrieren.",
-        "exampleTranslation": "Нам нужно сосредоточиться на сути проблемы."
+        "example": "Mit deiner Frage im Review triffst du genau den Kern der Sache.",
+        "exampleTranslation": "Своим вопросом на ревью ты попадаешь точно в суть.",
+        "chunk": "den Kern der Sache treffen",
+        "chunkTranslation": "попасть в самую суть",
+        "note": "treffen: traf, hat getroffen",
+        "hint": "о вопросе, замечании"
       },
       "tags": [
         "noji",
@@ -1495,7 +1524,9 @@
         "example": "Wenn die Stimmung im Chat kippt, ruf lieber kurz an.",
         "exampleTranslation": "Если настроение в переписке портится, лучше коротко созвониться.",
         "hint": "о настроении",
-        "note": "переходное «опрокинуть что-то»: hat gekippt"
+        "note": "переходное «опрокинуть что-то»: hat gekippt",
+        "chunk": "die Stimmung kippt",
+        "chunkTranslation": "настроение портится"
       },
       "tags": [
         "noji",
@@ -1514,7 +1545,9 @@
         "translation": "скобка",
         "example": "Setz die Bedingung bitte in Klammern, sonst stimmt die Reihenfolge nicht.",
         "exampleTranslation": "Возьми, пожалуйста, условие в скобки, иначе порядок вычисления будет неверным.",
-        "note": "auch: зажим, прищепка (Wäscheklammer)"
+        "note": "auch: зажим, прищепка (Wäscheklammer)",
+        "chunk": "etw. in Klammern setzen",
+        "chunkTranslation": "взять что-то в скобки"
       },
       "tags": [
         "noji",

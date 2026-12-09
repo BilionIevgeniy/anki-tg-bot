@@ -17,7 +17,9 @@
         "hint": "в отличие от земель",
         "example": "Die Kosten für das Programm teilen sich Bund und Länder.",
         "exampleTranslation": "Расходы на программу делят между собой федерация и земли.",
-        "note": "в значении «союз» — die Bünde"
+        "note": "в значении «союз» — die Bünde",
+        "chunk": "Bund und Länder",
+        "chunkTranslation": "федерация и земли"
       },
       "tags": [
         "noji",
@@ -35,8 +37,10 @@
         "pos": "noun",
         "translation": "постановление о штрафе",
         "register": "formell",
-        "example": "Ich habe einen Bußgeldbescheid bekommen, weil ich in Bonn 25 km/h zu schnell gefahren bin.",
-        "exampleTranslation": "Мне пришло постановление о штрафе: я превысил скорость в Бонне на 25 км/ч."
+        "example": "Gegen den Bußgeldbescheid lege ich Einspruch ein, weil das Blitzerfoto völlig unscharf ist.",
+        "exampleTranslation": "Я обжалую постановление о штрафе, потому что фото с камеры совсем нечёткое.",
+        "chunk": "gegen einen Bußgeldbescheid Einspruch einlegen",
+        "chunkTranslation": "обжаловать постановление о штрафе"
       },
       "tags": [
         "noji",
@@ -163,8 +167,11 @@
         "lemma": "darauffolgend",
         "pos": "adj",
         "translation": "последующий, следующий (за этим)",
-        "example": "In den darauffolgenden Meetings besprechen wir die Anforderungen im Detail.",
-        "exampleTranslation": "На последующих встречах мы подробно обсудим требования."
+        "example": "Der Bug wurde am Freitag gemeldet, am darauffolgenden Montag war der Fix live.",
+        "exampleTranslation": "О баге сообщили в пятницу, а в следующий понедельник фикс уже был на проде.",
+        "chunk": "am darauffolgenden Tag",
+        "chunkTranslation": "на следующий день",
+        "hint": "книжнее, чем «am nächsten Tag»"
       },
       "tags": [
         "noji",
@@ -198,8 +205,10 @@
         "translation": "излагать, разъяснять",
         "praeteritum": "legte dar",
         "perfekt": "hat dargelegt",
-        "example": "Der Entwickler hat seine Architekturidee im Meeting detailliert dargelegt.",
-        "exampleTranslation": "Разработчик подробно изложил на встрече свою идею архитектуры."
+        "example": "Im Meeting hat er ausführlich seine Gründe für den Architekturwechsel dargelegt.",
+        "exampleTranslation": "На встрече он подробно изложил свои доводы в пользу смены архитектуры.",
+        "chunk": "seine Gründe darlegen",
+        "chunkTranslation": "изложить свои доводы"
       },
       "tags": [
         "noji",
@@ -303,8 +312,11 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "непрерывная работа, режим 24/7",
-        "example": "Der Server ist für den Dauerbetrieb ausgelegt.",
-        "exampleTranslation": "Сервер рассчитан на непрерывную работу."
+        "example": "Der Server läuft seit drei Jahren im Dauerbetrieb, ohne einen einzigen Ausfall.",
+        "exampleTranslation": "Сервер уже три года работает без перерыва, ни одного сбоя.",
+        "chunk": "im Dauerbetrieb laufen",
+        "chunkTranslation": "работать без перерыва, круглосуточно",
+        "note": "auch: für den Dauerbetrieb ausgelegt sein — рассчитан на работу 24/7"
       },
       "tags": [
         "noji",
@@ -320,8 +332,11 @@
         "pos": "adj",
         "translation": "долговременный, постоянный",
         "hint": "надолго, насовсем",
-        "example": "Wir brauchen eine dauerhafte Lösung, nicht nur einen schnellen Fix.",
-        "exampleTranslation": "Нам нужно долговременное решение, а не просто быстрый фикс."
+        "example": "Wir müssen eine dauerhafte Lösung finden, nicht nur einen schnellen Fix.",
+        "exampleTranslation": "Нам нужно найти постоянное решение, а не просто быстрый фикс.",
+        "chunk": "eine dauerhafte Lösung finden",
+        "chunkTranslation": "найти постоянное решение",
+        "note": "finden: fand, hat gefunden"
       },
       "tags": [
         "noji",
@@ -359,7 +374,9 @@
         "perfekt": "hat gezeugt",
         "example": "Die sauberen Tests zeugen von seiner großen Erfahrung.",
         "exampleTranslation": "Аккуратные тесты свидетельствуют о его большом опыте.",
-        "note": "без von: zeugen — зачать (ребёнка)"
+        "note": "без von: zeugen — зачать (ребёнка)",
+        "chunk": "von etw. (Dat.) zeugen",
+        "chunkTranslation": "свидетельствовать о чём-то"
       },
       "tags": [
         "noji",
@@ -700,8 +717,10 @@
         "pos": "noun",
         "translation": "перечень, список",
         "hint": "расходов, позиций",
-        "example": "Für die Steuererklärung brauche ich eine detaillierte Aufstellung meiner Werbungskosten.",
-        "exampleTranslation": "Для налоговой декларации мне нужен подробный перечень моих профессиональных расходов."
+        "example": "Für die Steuererklärung erstelle ich eine detaillierte Aufstellung meiner Werbungskosten.",
+        "exampleTranslation": "Для налоговой декларации я составляю подробный перечень своих профессиональных расходов.",
+        "chunk": "eine Aufstellung erstellen",
+        "chunkTranslation": "составить перечень"
       },
       "tags": [
         "noji",
@@ -722,7 +741,9 @@
         "perfekt": "hat gedeutet",
         "example": "Alle Fehlermeldungen deuten auf ein Problem mit dem Token.",
         "exampleTranslation": "Все сообщения об ошибках указывают на проблему с токеном.",
-        "note": "≈ hindeuten auf; также: толковать (einen Traum deuten)"
+        "note": "≈ hindeuten auf; также: толковать (einen Traum deuten)",
+        "chunk": "auf etw. (Akk.) deuten",
+        "chunkTranslation": "указывать на что-то"
       },
       "tags": [
         "noji",
@@ -759,7 +780,9 @@
         "translation": "конец рабочего дня",
         "hint": "в учреждении; ≈ Feierabend",
         "example": "Nach Dienstschluss ist im Bürgeramt niemand mehr telefonisch erreichbar.",
-        "exampleTranslation": "После окончания рабочего дня в бюргерамт уже не дозвониться."
+        "exampleTranslation": "После окончания рабочего дня в бюргерамт уже не дозвониться.",
+        "chunk": "nach Dienstschluss",
+        "chunkTranslation": "после окончания рабочего дня"
       },
       "tags": [
         "noji",
@@ -777,8 +800,10 @@
         "pos": "noun",
         "translation": "масштаб, размеры",
         "example": "Das Datenleck hat inzwischen Dimensionen angenommen, die keiner erwartet hatte.",
-        "exampleTranslation": "Утечка данных уже приобрела масштабы, которых никто не ожидал.",
-        "note": "также: измерение (die dritte Dimension)"
+        "exampleTranslation": "Утечка данных уже приняла масштабы, которых никто не ожидал.",
+        "note": "annehmen: nahm an, hat angenommen; auch: Ausmaße annehmen; также: измерение (die dritte Dimension)",
+        "chunk": "Dimensionen annehmen",
+        "chunkTranslation": "принять (огромные) масштабы"
       },
       "tags": [
         "noji",

@@ -34,7 +34,9 @@
         "translation": "образец, шаблон",
         "hint": "англицизм, IT/бизнес",
         "example": "Unser Auth-Modul dient als Blueprint für alle neuen Services.",
-        "exampleTranslation": "Наш модуль авторизации служит образцом для всех новых сервисов."
+        "exampleTranslation": "Наш модуль авторизации служит образцом для всех новых сервисов.",
+        "chunk": "als Blueprint für etw. dienen",
+        "chunkTranslation": "служить образцом для чего-то"
       },
       "tags": [
         "noji",
@@ -110,8 +112,10 @@
         "pos": "noun",
         "translation": "послание, главная мысль",
         "hint": "месседж",
-        "example": "Die zentrale Botschaft der Präsentation war: weniger Features, mehr Qualität.",
-        "exampleTranslation": "Главная мысль презентации: меньше фич, больше качества."
+        "example": "Mit der Präsentation wollten wir eine klare Botschaft vermitteln: weniger Features, mehr Qualität.",
+        "exampleTranslation": "Презентацией мы хотели донести ясную мысль: меньше фич, больше качества.",
+        "chunk": "eine Botschaft vermitteln",
+        "chunkTranslation": "донести мысль, месседж"
       },
       "tags": [
         "noji",
@@ -149,7 +153,9 @@
         "translation": "обычай",
         "hint": "традиция",
         "example": "Im Rheinland ist es Brauch, an Weiberfastnacht den Männern die Krawatte abzuschneiden.",
-        "exampleTranslation": "В Рейнской области есть обычай в Бабий четверг отрезать мужчинам галстуки."
+        "exampleTranslation": "В Рейнской области есть обычай в Бабий четверг отрезать мужчинам галстуки.",
+        "chunk": "es ist Brauch, etw. zu tun",
+        "chunkTranslation": "есть обычай (делать что-то)"
       },
       "tags": [
         "noji",
@@ -169,7 +175,9 @@
         "praeteritum": "brannte",
         "perfekt": "hat gebrannt",
         "example": "Ich brenne für sauberen Frontend-Code und gute UX.",
-        "exampleTranslation": "Я по-настоящему горю чистым фронтенд-кодом и хорошим UX."
+        "exampleTranslation": "Я по-настоящему горю чистым фронтенд-кодом и хорошим UX.",
+        "chunk": "für etw. (Akk.) brennen",
+        "chunkTranslation": "гореть чем-то, быть увлечённым"
       },
       "tags": [
         "noji",
@@ -206,10 +214,12 @@
         "pos": "noun",
         "translation": "разрыв, резкий отход",
         "hint": "с прошлым, со старым",
-        "example": "Die neue Version ist ein klarer Bruch mit dem alten API-Design.",
-        "exampleTranslation": "Новая версия — явный разрыв со старым дизайном API.",
-        "note": "der Vertragsbruch — нарушение договора; der Knochenbruch — перелом кости",
-        "rektion": "mit + Dat."
+        "example": "Die neue Version bedeutet einen klaren Bruch mit dem alten API-Design.",
+        "exampleTranslation": "Новая версия означает явный разрыв со старым дизайном API.",
+        "note": "auch: einen Bruch mit etw. darstellen; der Vertragsbruch — нарушение договора; der Knochenbruch — перелом кости",
+        "rektion": "mit + Dat.",
+        "chunk": "einen Bruch mit etw. (Dat.) bedeuten",
+        "chunkTranslation": "означать разрыв с чем-то"
       },
       "tags": [
         "noji",
@@ -227,7 +237,9 @@
         "pos": "noun",
         "translation": "доля, малая часть",
         "example": "Mit dem Cache lädt die Seite in einem Bruchteil der bisherigen Zeit.",
-        "exampleTranslation": "С кэшем страница грузится за малую долю прежнего времени."
+        "exampleTranslation": "С кэшем страница грузится за малую долю прежнего времени.",
+        "chunk": "in einem Bruchteil der Zeit",
+        "chunkTranslation": "за малую долю времени"
       },
       "tags": [
         "noji",

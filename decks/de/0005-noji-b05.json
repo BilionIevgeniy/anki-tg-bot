@@ -16,7 +16,9 @@
         "perfekt": "hat angestrengt",
         "example": "Stundenlanges Debuggen am Laptop strengt die Augen ziemlich an.",
         "exampleTranslation": "Многочасовая отладка за ноутбуком сильно напрягает глаза.",
-        "hint": "глаза, организм"
+        "hint": "глаза, организм",
+        "chunk": "die Augen anstrengen",
+        "chunkTranslation": "напрягать глаза"
       },
       "tags": [
         "noji",
@@ -95,7 +97,9 @@
         "translation": "обязательный, непременный",
         "example": "Für die Anmeldung beim Bürgeramt ist ein Termin zwingend erforderlich.",
         "exampleTranslation": "Для регистрации в Bürgeramt обязательно нужна запись.",
-        "note": "oft: zwingend erforderlich / notwendig"
+        "note": "auch: zwingend notwendig",
+        "chunk": "zwingend erforderlich sein",
+        "chunkTranslation": "быть строго обязательным"
       },
       "tags": [
         "noji",
@@ -127,7 +131,9 @@
         "example": "Auch wenn der Kunde laut wird, versuche ich, die Ruhe zu behalten.",
         "exampleTranslation": "Даже если клиент повышает голос, я стараюсь сохранять спокойствие.",
         "note": "du behältst; etw. im Kopf behalten — запомнить",
-        "hint": "не терять, не отдавать"
+        "hint": "не терять, не отдавать",
+        "chunk": "die Ruhe behalten",
+        "chunkTranslation": "сохранять спокойствие"
       },
       "tags": [
         "noji",
@@ -207,7 +213,9 @@
         "example": "Eine Migration kurz vor dem Release birgt viele Risiken.",
         "exampleTranslation": "Миграция прямо перед релизом таит в себе много рисков.",
         "note": "du birgst, er birgt; auch: спасать, извлекать (Verletzte bergen)",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "Risiken bergen",
+        "chunkTranslation": "таить в себе риски"
       },
       "tags": [
         "noji",
@@ -238,7 +246,9 @@
         "perfekt": "hat sich abgehoben",
         "example": "Mit einem eigenen Next.js-Projekt im Portfolio kannst du dich von anderen Bewerbern abheben.",
         "exampleTranslation": "С собственным проектом на Next.js в портфолио ты можешь выделиться среди других кандидатов.",
-        "rektion": "von + Dat."
+        "rektion": "von + Dat.",
+        "chunk": "sich von anderen abheben",
+        "chunkTranslation": "выделяться среди других"
       },
       "tags": [
         "noji",
@@ -267,10 +277,12 @@
         "translation": "снимать (деньги)",
         "praeteritum": "hob ab",
         "perfekt": "hat abgehoben",
-        "example": "Am Automaten meiner Bank kann ich kostenlos Bargeld abheben.",
-        "exampleTranslation": "В банкомате своего банка я могу бесплатно снять наличные.",
+        "example": "Am Automaten meiner Bank kann ich kostenlos Geld abheben.",
+        "exampleTranslation": "В банкомате своего банка я могу бесплатно снять деньги.",
         "hint": "со счёта",
-        "note": "auch: снимать трубку; взлетать (самолёт)"
+        "note": "auch: снимать трубку; взлетать (самолёт)",
+        "chunk": "Geld abheben",
+        "chunkTranslation": "снять деньги"
       },
       "tags": [
         "noji",
@@ -287,9 +299,11 @@
         "translation": "прятать, скрывать",
         "praeteritum": "versteckte",
         "perfekt": "hat versteckt",
-        "example": "Den Admin-Button verstecken wir für normale Nutzer per Feature-Flag.",
-        "exampleTranslation": "Кнопку админки мы скрываем от обычных пользователей с помощью feature flag.",
-        "note": "sich verstecken — прятаться"
+        "example": "Den Admin-Button verstecken wir per Feature-Flag vor normalen Nutzern.",
+        "exampleTranslation": "Кнопку админки мы прячем от обычных пользователей с помощью feature flag.",
+        "note": "sich verstecken — прятаться",
+        "chunk": "etw. vor jdm. verstecken",
+        "chunkTranslation": "прятать что-то от кого-то"
       },
       "tags": [
         "noji",
@@ -347,8 +361,10 @@
         "praeteritum": "klärte ab",
         "perfekt": "hat abgeklärt",
         "example": "Das muss ich erst mit dem Teamlead abklären, bevor ich zusage.",
-        "exampleTranslation": "Мне сначала нужно выяснить это с тимлидом, прежде чем соглашаться.",
-        "hint": "уточнить заранее"
+        "exampleTranslation": "Мне сначала нужно уточнить это с тимлидом, прежде чем соглашаться.",
+        "hint": "заранее, до решения",
+        "chunk": "etw. mit jdm. abklären",
+        "chunkTranslation": "уточнить что-то с кем-то"
       },
       "tags": [
         "noji",
@@ -434,7 +450,9 @@
         "pos": "adv",
         "translation": "постепенно, поэтапно",
         "example": "Wir führen die neue Navigation schrittweise ein, zuerst nur für zehn Prozent der Nutzer.",
-        "exampleTranslation": "Мы внедряем новую навигацию поэтапно, сначала только для десяти процентов пользователей."
+        "exampleTranslation": "Мы внедряем новую навигацию поэтапно, сначала только для десяти процентов пользователей.",
+        "chunk": "etw. schrittweise einführen",
+        "chunkTranslation": "поэтапно внедрять что-то"
       },
       "tags": [
         "noji",
@@ -492,9 +510,11 @@
         "lemma": "steif",
         "pos": "adj",
         "translation": "жёсткий; затёкший",
-        "example": "Nach acht Stunden am Schreibtisch ist mein Nacken total steif.",
+        "example": "Nach acht Stunden am Schreibtisch habe ich einen total steifen Nacken.",
         "exampleTranslation": "После восьми часов за столом у меня совсем затекла шея.",
-        "hint": "тело, материал"
+        "hint": "тело, материал",
+        "chunk": "einen steifen Nacken haben",
+        "chunkTranslation": "шея затекла"
       },
       "tags": [
         "noji",
@@ -631,11 +651,13 @@
         "translation": "предотвращать, отвращать",
         "praeteritum": "wendete ab",
         "perfekt": "hat abgewendet",
-        "example": "Durch den schnellen Rollback konnten wir einen kompletten Ausfall abwenden.",
-        "exampleTranslation": "Благодаря быстрому откату мы смогли предотвратить полный сбой.",
-        "note": "auch: wandte ab, hat abgewandt",
+        "example": "Durch den schnellen Rollback konnten wir größeren Schaden abwenden.",
+        "exampleTranslation": "Благодаря быстрому откату мы смогли предотвратить более серьёзный ущерб.",
+        "note": "wandte/wendete ab, hat abgewandt/abgewendet; auch: eine Gefahr abwenden",
         "hint": "беду, ущерб",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "Schaden abwenden",
+        "chunkTranslation": "предотвратить ущерб"
       },
       "tags": [
         "noji",
@@ -851,7 +873,10 @@
         "perfekt": "hat eingelöst",
         "example": "Der Teamlead hat sein Versprechen eingelöst und uns einen zusätzlichen Homeoffice-Tag gegeben.",
         "exampleTranslation": "Тимлид сдержал обещание и дал нам дополнительный день хоумофиса.",
-        "hint": "обещание"
+        "hint": "на деле, не halten",
+        "chunk": "ein Versprechen einlösen",
+        "chunkTranslation": "сдержать обещание",
+        "note": "auch: ein Versprechen halten"
       },
       "tags": [
         "noji",
@@ -879,9 +904,12 @@
         "translation": "погашать, обналичивать (купон, чек)",
         "praeteritum": "löste ein",
         "perfekt": "hat eingelöst",
-        "example": "Den Pfandbon kannst du direkt an der Kasse einlösen.",
-        "exampleTranslation": "Талон за сданную тару можно сразу обналичить на кассе.",
-        "hint": "купон, ваучер"
+        "example": "Den Gutschein vom Team-Event habe ich immer noch nicht eingelöst.",
+        "exampleTranslation": "Ваучером с тимбилдинга я до сих пор так и не воспользовался.",
+        "hint": "в магазине, на кассе",
+        "chunk": "einen Gutschein einlösen",
+        "chunkTranslation": "воспользоваться ваучером",
+        "note": "auch: den Pfandbon an der Kasse einlösen"
       },
       "tags": [
         "noji",
@@ -928,7 +956,9 @@
         "pos": "adj",
         "translation": "возобновляемый",
         "example": "Der Strom in unserem neuen Tarif stammt zu 100 Prozent aus erneuerbaren Energien.",
-        "exampleTranslation": "Электричество по нашему новому тарифу на 100 процентов из возобновляемых источников."
+        "exampleTranslation": "Электричество по нашему новому тарифу на 100 процентов из возобновляемых источников.",
+        "chunk": "erneuerbare Energien",
+        "chunkTranslation": "возобновляемые источники энергии"
       },
       "tags": [
         "noji",
@@ -954,9 +984,11 @@
         "lemma": "gravierend",
         "pos": "adj",
         "translation": "серьёзный, тяжёлый",
-        "example": "Das ist ein gravierender Fehler, der sofort gefixt werden muss.",
-        "exampleTranslation": "Это серьёзная ошибка, которую нужно исправить немедленно.",
-        "hint": "о последствиях, ошибках"
+        "example": "Ein Fehler in der Zahlungslogik kann für den Kunden gravierende Folgen haben.",
+        "exampleTranslation": "Ошибка в логике оплаты может иметь для клиента серьёзные последствия.",
+        "hint": "о последствиях, ошибках",
+        "chunk": "gravierende Folgen haben",
+        "chunkTranslation": "иметь серьёзные последствия"
       },
       "tags": [
         "noji",
@@ -1074,7 +1106,9 @@
         "perfekt": "hat weitergereicht",
         "example": "Bitte reich das Ticket an die QA weiter, wenn du fertig bist.",
         "exampleTranslation": "Пожалуйста, передай тикет дальше в QA, когда закончишь.",
-        "rektion": "an + Akk."
+        "rektion": "an + Akk.",
+        "chunk": "etw. an jdn. weiterreichen",
+        "chunkTranslation": "передать что-то дальше кому-то"
       },
       "tags": [
         "noji",
@@ -1151,7 +1185,9 @@
         "example": "Die Validierungslogik sollten wir in einen eigenen Hook auslagern.",
         "exampleTranslation": "Логику валидации стоит вынести в отдельный хук.",
         "rektion": "in + Akk.",
-        "note": "auch: передавать на аутсорсинг (Aufgaben an externe Firmen auslagern)"
+        "note": "auch: передавать на аутсорсинг (Aufgaben an externe Firmen auslagern)",
+        "chunk": "etw. in etw. (Akk.) auslagern",
+        "chunkTranslation": "вынести что-то в (отдельный модуль)"
       },
       "tags": [
         "noji",
@@ -1207,9 +1243,11 @@
         "plural": "die Abstimmungen",
         "pos": "noun",
         "translation": "согласование, координация",
-        "example": "Ein großer Teil meiner Arbeit ist Abstimmung mit Design und Backend.",
-        "exampleTranslation": "Большая часть моей работы — согласование с дизайном и бэкендом.",
-        "hint": "между людьми, командами"
+        "example": "Die neue Navigation entwickeln wir in enger Abstimmung mit Design und Backend.",
+        "exampleTranslation": "Новую навигацию мы разрабатываем в тесном взаимодействии с дизайном и бэкендом.",
+        "hint": "между людьми, командами",
+        "chunk": "in enger Abstimmung mit jdm.",
+        "chunkTranslation": "в тесном взаимодействии с кем-то"
       },
       "tags": [
         "noji",
@@ -1265,7 +1303,9 @@
         "example": "Wir müssen unsere Herangehensweise an diese Architekturaufgabe ändern.",
         "exampleTranslation": "Нам нужно изменить подход к этой архитектурной задаче.",
         "hint": "манера браться за задачу",
-        "rektion": "an + Akk."
+        "rektion": "an + Akk.",
+        "chunk": "die Herangehensweise an etw. (Akk.)",
+        "chunkTranslation": "подход к чему-то"
       },
       "tags": [
         "noji",
@@ -1321,7 +1361,9 @@
         "example": "Wer Fristen nicht einhält, verliert schnell das Vertrauen des Kunden.",
         "exampleTranslation": "Кто не соблюдает сроки, быстро теряет доверие клиента.",
         "note": "du hältst ein",
-        "hint": "сроки, правила"
+        "hint": "сроки, правила",
+        "chunk": "eine Frist einhalten",
+        "chunkTranslation": "соблюдать срок"
       },
       "tags": [
         "noji",
@@ -1409,7 +1451,9 @@
         "translation": "надлежащий, должным образом",
         "example": "Alte Laptops müssen sachgerecht entsorgt werden, nicht im Hausmüll.",
         "exampleTranslation": "Старые ноутбуки нужно утилизировать надлежащим образом, а не выбрасывать в бытовой мусор.",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "etw. sachgerecht entsorgen",
+        "chunkTranslation": "утилизировать как положено"
       },
       "tags": [
         "noji",
@@ -1427,8 +1471,11 @@
         "praeteritum": "verschwieg",
         "perfekt": "hat verschwiegen",
         "example": "Eine kritische Sicherheitslücke darf man dem Kunden nicht verschweigen.",
-        "exampleTranslation": "Нельзя умалчивать перед клиентом о критической уязвимости.",
-        "rektion": "jdm (Dat.) etw. (Akk.)"
+        "exampleTranslation": "Нельзя скрывать от клиента критическую уязвимость.",
+        "rektion": "jdm (Dat.) etw. (Akk.)",
+        "chunk": "jdm. etw. verschweigen",
+        "chunkTranslation": "скрыть что-то от кого-то",
+        "note": "verschwieg, hat verschwiegen"
       },
       "tags": [
         "noji",
@@ -1461,9 +1508,13 @@
         "translation": "разбивать, разбирать (на части)",
         "praeteritum": "zerlegte",
         "perfekt": "hat zerlegt",
-        "example": "Vor dem Sprint zerlegen wir das große Ticket in kleinere Teilaufgaben.",
+        "example": "Vor dem Sprint zerlegen wir das große Ticket in kleine Teilaufgaben.",
         "exampleTranslation": "Перед спринтом мы разбиваем большой тикет на подзадачи.",
-        "rektion": "in + Akk."
+        "rektion": "in + Akk.",
+        "chunk": "etw. in Teilaufgaben zerlegen",
+        "chunkTranslation": "разбить что-то на подзадачи",
+        "hint": "дробить на мелкие куски",
+        "note": "auch: aufteilen"
       },
       "tags": [
         "noji",
@@ -1496,8 +1547,10 @@
         "translation": "разгребать, выполнять (по списку)",
         "praeteritum": "arbeitete ab",
         "perfekt": "hat abgearbeitet",
-        "example": "Ich muss erst die offenen Tickets abarbeiten, bevor ich Neues anfange.",
-        "exampleTranslation": "Сначала мне нужно разгрести открытые тикеты, прежде чем браться за новое."
+        "example": "Ich muss erst die offenen Aufgaben abarbeiten, bevor ich Neues anfange.",
+        "exampleTranslation": "Сначала мне нужно разгрести оставшиеся задачи, прежде чем браться за новое.",
+        "chunk": "offene Aufgaben abarbeiten",
+        "chunkTranslation": "разгрести оставшиеся задачи"
       },
       "tags": [
         "noji",
@@ -1516,7 +1569,10 @@
         "translation": "сокращение, снижение",
         "example": "Die Firma plant einen Abbau von 200 Stellen.",
         "exampleTranslation": "Компания планирует сокращение 200 рабочих мест.",
-        "hint": "штата, бюрократии"
+        "hint": "штата, бюрократии",
+        "chunk": "der Abbau von Stellen",
+        "chunkTranslation": "сокращение рабочих мест",
+        "note": "auch: der Stellenabbau"
       },
       "tags": [
         "noji",
@@ -1552,10 +1608,12 @@
         "translation": "прерывать, отменять",
         "praeteritum": "brach ab",
         "perfekt": "hat abgebrochen",
-        "example": "Der Build wurde wegen eines Fehlers in den Tests abgebrochen.",
-        "exampleTranslation": "Сборка была прервана из-за ошибки в тестах.",
+        "example": "Wenn der Upload hängt, kannst du den Vorgang einfach abbrechen und neu starten.",
+        "exampleTranslation": "Если загрузка зависла, можно просто прервать операцию и запустить заново.",
         "note": "du brichst ab",
-        "hint": "процесс, встречу"
+        "hint": "процесс, встречу",
+        "chunk": "einen Vorgang abbrechen",
+        "chunkTranslation": "прервать операцию"
       },
       "tags": [
         "noji",
@@ -1574,7 +1632,9 @@
         "perfekt": "hat abgebracht",
         "example": "Niemand kann mich von der Idee abbringen, das Projekt in TypeScript zu schreiben.",
         "exampleTranslation": "Никто не отговорит меня от идеи писать проект на TypeScript.",
-        "rektion": "jdn von + Dat."
+        "rektion": "jdn von + Dat.",
+        "chunk": "jdn. von einer Idee abbringen",
+        "chunkTranslation": "отговорить кого-то от идеи"
       },
       "tags": [
         "noji",
@@ -1594,7 +1654,9 @@
         "example": "Wegen eines Plagiats wurde ihm der Doktortitel nachträglich aberkannt.",
         "exampleTranslation": "Из-за плагиата его задним числом лишили докторской степени.",
         "rektion": "jdm (Dat.) etw. (Akk.)",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "jdm. etw. aberkennen",
+        "chunkTranslation": "лишить кого-то чего-то (права, статуса)"
       },
       "tags": [
         "noji",
@@ -1672,7 +1734,9 @@
         "example": "Die Steuererklärung muss ich bis Ende Juli abgeben.",
         "exampleTranslation": "Налоговую декларацию мне нужно сдать до конца июля.",
         "note": "du gibst ab",
-        "hint": "документ, работу"
+        "hint": "документ, работу",
+        "chunk": "die Steuererklärung abgeben",
+        "chunkTranslation": "подать налоговую декларацию"
       },
       "tags": [
         "noji",
@@ -1736,7 +1800,9 @@
         "pos": "adj",
         "translation": "защищённый, застрахованный",
         "example": "Unsere Server sind gegen DDoS-Angriffe gut abgesichert.",
-        "exampleTranslation": "Наши серверы хорошо защищены от DDoS-атак."
+        "exampleTranslation": "Наши серверы хорошо защищены от DDoS-атак.",
+        "chunk": "gegen etw. abgesichert sein",
+        "chunkTranslation": "быть защищённым от чего-то"
       },
       "tags": [
         "noji",
@@ -1771,9 +1837,11 @@
         "translation": "сверять, синхронизировать",
         "praeteritum": "glich ab",
         "perfekt": "hat abgeglichen",
-        "example": "Die Termine werden nur alle 15 Minuten abgeglichen, daher gibt es Doppelbuchungen.",
-        "exampleTranslation": "Записи в календаре синхронизируются лишь раз в 15 минут, поэтому бывают двойные бронирования.",
-        "rektion": "mit + Dat."
+        "example": "Die App gleicht die Daten nur alle 15 Minuten mit dem Server ab, daher gibt es Doppelbuchungen.",
+        "exampleTranslation": "Приложение сверяет данные с сервером лишь раз в 15 минут, поэтому бывают двойные бронирования.",
+        "rektion": "mit + Dat.",
+        "chunk": "Daten mit etw. abgleichen",
+        "chunkTranslation": "сверять данные с чем-то"
       },
       "tags": [
         "noji",
@@ -1794,7 +1862,9 @@
         "exampleTranslation": "Постоянные сообщения в Slack мешают мне заниматься основной работой.",
         "rektion": "jdn von + Dat.",
         "note": "du hältst ab",
-        "hint": "не давать сделать"
+        "hint": "не давать сделать",
+        "chunk": "jdn. von der Arbeit abhalten",
+        "chunkTranslation": "мешать кому-то работать"
       },
       "tags": [
         "noji",
@@ -1811,11 +1881,13 @@
         "translation": "проводить (собрание)",
         "praeteritum": "hielt ab",
         "perfekt": "hat abgehalten",
-        "example": "Die Retro halten wir alle zwei Wochen am Freitag ab.",
-        "exampleTranslation": "Ретро мы проводим раз в две недели по пятницам.",
+        "example": "Morgen halten wir mit dem Kunden ein kurzes Meeting zum Release ab.",
+        "exampleTranslation": "Завтра мы проводим с клиентом короткую встречу по релизу.",
         "hint": "встречу, мероприятие",
         "note": "du hältst ab",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "ein Meeting abhalten",
+        "chunkTranslation": "провести встречу"
       },
       "tags": [
         "noji",
@@ -1832,7 +1904,9 @@
         "translation": "зависимый, зависящий",
         "example": "Ob wir das Feature bauen, ist abhängig vom Budget.",
         "exampleTranslation": "Будем ли мы делать эту фичу, зависит от бюджета.",
-        "rektion": "von + Dat."
+        "rektion": "von + Dat.",
+        "chunk": "von etw. abhängig sein",
+        "chunkTranslation": "зависеть от чего-то"
       },
       "tags": [
         "noji",
@@ -1849,10 +1923,12 @@
         "translation": "отклоняться (от пути, темы)",
         "praeteritum": "kam ab",
         "perfekt": "ist abgekommen",
-        "example": "Wir dürfen nicht zu weit vom ursprünglichen Sprint-Plan abkommen.",
-        "exampleTranslation": "Нам нельзя слишком отклоняться от изначального плана спринта.",
+        "example": "Lass uns nicht vom Thema abkommen, wir haben nur noch zehn Minuten.",
+        "exampleTranslation": "Давай не будем отклоняться от темы, у нас осталось всего десять минут.",
         "rektion": "von + Dat.",
-        "hint": "сбиться с курса"
+        "hint": "сбиться с курса",
+        "chunk": "vom Thema abkommen",
+        "chunkTranslation": "отклониться от темы"
       },
       "tags": [
         "noji",
@@ -1869,10 +1945,13 @@
         "plural": "die Abkommen",
         "pos": "noun",
         "translation": "соглашение (договор)",
-        "example": "Deutschland und die Ukraine haben ein Abkommen zur Vermeidung der Doppelbesteuerung.",
-        "exampleTranslation": "У Германии и Украины есть соглашение об избежании двойного налогообложения.",
+        "example": "Deutschland und die Ukraine haben ein Abkommen zur Vermeidung der Doppelbesteuerung geschlossen.",
+        "exampleTranslation": "Германия и Украина заключили соглашение об избежании двойного налогообложения.",
         "hint": "между государствами, сторонами",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "ein Abkommen schließen",
+        "chunkTranslation": "заключить соглашение",
+        "note": "schließen: schloss, hat geschlossen"
       },
       "tags": [
         "noji",
@@ -1971,7 +2050,9 @@
         "example": "Im Frühjahr möchte ich die C1-Prüfung ablegen.",
         "exampleTranslation": "Весной я хочу сдать экзамен C1.",
         "hint": "экзамен, присягу",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "eine Prüfung ablegen",
+        "chunkTranslation": "сдать экзамен"
       },
       "tags": [
         "noji",
@@ -1990,7 +2071,10 @@
         "perfekt": "hat abgelegt",
         "example": "Bitte leg die Verträge im Ordner „Kunden“ ab.",
         "exampleTranslation": "Пожалуйста, положи договоры в папку «Клиенты».",
-        "hint": "документы, файлы"
+        "hint": "убрать на хранение, документы",
+        "chunk": "etw. in einem Ordner ablegen",
+        "chunkTranslation": "положить что-то в папку",
+        "note": "ablegen + Dat. (wo?): im Ordner, nicht in den Ordner"
       },
       "tags": [
         "noji",
@@ -2007,9 +2091,11 @@
         "translation": "отвлекать",
         "praeteritum": "lenkte ab",
         "perfekt": "hat abgelenkt",
-        "example": "Im Großraumbüro lenken mich die Gespräche ständig ab.",
-        "exampleTranslation": "В опенспейсе меня постоянно отвлекают разговоры.",
-        "rektion": "von + Dat."
+        "example": "Im Großraumbüro lenken mich die Gespräche ständig von der Arbeit ab.",
+        "exampleTranslation": "В опенспейсе разговоры постоянно отвлекают меня от работы.",
+        "rektion": "von + Dat.",
+        "chunk": "jdn. von der Arbeit ablenken",
+        "chunkTranslation": "отвлекать кого-то от работы"
       },
       "tags": [
         "noji",
@@ -2126,7 +2212,10 @@
         "perfekt": "hat abgerechnet",
         "example": "Als Freelancer rechne ich meine Stunden am Monatsende mit dem Kunden ab.",
         "exampleTranslation": "Как фрилансер я в конце месяца выставляю клиенту счёт за часы.",
-        "rektion": "mit + Dat."
+        "rektion": "mit + Dat.",
+        "chunk": "etw. mit jdm. abrechnen",
+        "chunkTranslation": "выставить кому-то счёт за что-то",
+        "hint": "по итогам работы"
       },
       "tags": [
         "noji",
@@ -2163,9 +2252,9 @@
         "plural": "die Abrisse",
         "pos": "noun",
         "translation": "краткий обзор, очерк",
-        "example": "Kannst du uns einen kurzen Abriss über die neue Architektur geben?",
+        "example": "Kannst du uns einen kurzen Abriss der neuen Architektur geben?",
         "exampleTranslation": "Можешь дать нам краткий обзор новой архитектуры?",
-        "hint": "о теме",
+        "hint": "краткий очерк темы (≈ Überblick)",
         "rektion": "über + Akk."
       },
       "tags": [
@@ -2199,9 +2288,11 @@
         "translation": "запрашивать, извлекать (данные)",
         "praeteritum": "rief ab",
         "perfekt": "hat abgerufen",
-        "example": "Die Komponente ruft die Nutzerdaten beim ersten Rendern von der API ab.",
-        "exampleTranslation": "Компонент запрашивает данные пользователя из API при первом рендере.",
-        "hint": "из базы, из памяти"
+        "example": "Die Komponente ruft die Daten beim ersten Rendern von der API ab.",
+        "exampleTranslation": "Компонент запрашивает данные из API при первом рендере.",
+        "hint": "из базы, из памяти",
+        "chunk": "Daten abrufen",
+        "chunkTranslation": "запрашивать данные"
       },
       "tags": [
         "noji",
@@ -2273,10 +2364,12 @@
         "translation": "отменять; отказываться",
         "praeteritum": "sagte ab",
         "perfekt": "hat abgesagt",
-        "example": "Der Kunde hat das Meeting kurzfristig abgesagt.",
-        "exampleTranslation": "Клиент отменил встречу в последний момент.",
+        "example": "Der Kunde hat den Termin heute Morgen kurzfristig abgesagt.",
+        "exampleTranslation": "Клиент сегодня утром отменил встречу в последний момент.",
         "rektion": "jdm (Dat.)",
-        "hint": "встречу, приглашение"
+        "hint": "встречу, приглашение",
+        "chunk": "einen Termin absagen",
+        "chunkTranslation": "отменить встречу"
       },
       "tags": [
         "noji",
@@ -2334,7 +2427,9 @@
         "example": "Er schiebt die Verantwortung für fehlende Tests gern auf das Backend-Team ab.",
         "exampleTranslation": "Он любит перекладывать ответственность за отсутствие тестов на бэкенд-команду.",
         "rektion": "auf + Akk.",
-        "register": "umgs"
+        "register": "umgs",
+        "chunk": "die Verantwortung auf jdn. abschieben",
+        "chunkTranslation": "перекладывать ответственность на кого-то"
       },
       "tags": [
         "noji",
@@ -2351,10 +2446,12 @@
         "translation": "справиться (с результатом)",
         "praeteritum": "schnitt ab",
         "perfekt": "hat abgeschnitten",
-        "example": "Wie hast du beim technischen Interview abgeschnitten?",
-        "exampleTranslation": "Как ты справился на техническом собеседовании?",
+        "example": "Beim technischen Interview habe ich besser abgeschnitten als erwartet.",
+        "exampleTranslation": "На техническом собеседовании я показал результат лучше, чем ожидал.",
         "hint": "на экзамене, тесте (gut/schlecht)",
-        "note": "das Abschneiden — результат"
+        "note": "das Abschneiden — результат",
+        "chunk": "gut abschneiden",
+        "chunkTranslation": "показать хороший результат"
       },
       "tags": [
         "noji",
@@ -2448,7 +2545,9 @@
         "perfekt": "hat abgesperrt",
         "example": "Die Polizei hat die Straße wegen eines Unfalls abgesperrt.",
         "exampleTranslation": "Полиция перекрыла улицу из-за аварии.",
-        "hint": "улицу, доступ"
+        "hint": "улицу, доступ",
+        "chunk": "eine Straße absperren",
+        "chunkTranslation": "перекрыть улицу"
       },
       "tags": [
         "noji",
@@ -2466,8 +2565,9 @@
         "pos": "noun",
         "translation": "договорённость",
         "example": "Das Feature haben wir in Absprache mit dem Product Owner gestrichen.",
-        "exampleTranslation": "Мы убрали эту фичу по договорённости с Product Owner.",
-        "note": "in Absprache mit — по согласованию с"
+        "exampleTranslation": "Мы убрали эту фичу по согласованию с Product Owner.",
+        "chunk": "in Absprache mit jdm.",
+        "chunkTranslation": "по согласованию с кем-то"
       },
       "tags": [
         "noji",
@@ -2524,7 +2624,9 @@
         "exampleTranslation": "Дизайн нам ещё нужно согласовать с клиентом.",
         "rektion": "mit + Dat.",
         "note": "sich (mit jdm) abstimmen — согласовываться",
-        "hint": "планы, детали"
+        "hint": "планы, детали",
+        "chunk": "etw. mit jdm. abstimmen",
+        "chunkTranslation": "согласовать что-то с кем-то"
       },
       "tags": [
         "noji",
@@ -2541,10 +2643,12 @@
         "translation": "голосовать",
         "praeteritum": "stimmte ab",
         "perfekt": "hat abgestimmt",
-        "example": "Lasst uns kurz abstimmen, welches Framework wir nehmen.",
+        "example": "Lasst uns kurz darüber abstimmen, welches Framework wir nehmen.",
         "exampleTranslation": "Давайте быстро проголосуем, какой фреймворк берём.",
         "rektion": "über + Akk.",
-        "hint": "выбор большинством"
+        "hint": "выбор большинством",
+        "chunk": "über etw. (Akk.) abstimmen",
+        "chunkTranslation": "проголосовать по какому-то вопросу"
       },
       "tags": [
         "noji",

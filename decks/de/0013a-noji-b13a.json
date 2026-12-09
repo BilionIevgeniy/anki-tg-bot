@@ -32,11 +32,13 @@
         "translation": "попадать, оказываться (в ситуации)",
         "praeteritum": "geriet",
         "perfekt": "ist geraten",
-        "example": "Mit dem Kunden sind wir in eine Endlosschleife von Änderungen geraten.",
-        "exampleTranslation": "С заказчиком мы попали в бесконечный круг правок.",
+        "example": "Wegen der vielen Kundenänderungen sind wir mit dem Release in Verzug geraten.",
+        "exampleTranslation": "Из-за множества правок заказчика мы выбились из графика с релизом.",
         "rektion": "in + Akk.",
-        "note": "du gerätst, er gerät",
-        "hint": "в неприятную ситуацию, невольно"
+        "note": "du gerätst, er gerät; auch: in Schwierigkeiten geraten",
+        "hint": "в неприятную ситуацию, невольно",
+        "chunk": "in Verzug geraten",
+        "chunkTranslation": "выбиться из графика, просрочить"
       },
       "tags": [
         "noji",
@@ -125,7 +127,9 @@
         "translation": "звук, шум",
         "example": "Seit dem Update macht der Lüfter meines Laptops ein komisches Geräusch.",
         "exampleTranslation": "После обновления вентилятор моего ноутбука издаёт странный звук.",
-        "hint": "отдельный звук (не Lärm)"
+        "hint": "отдельный звук (не Lärm)",
+        "chunk": "ein Geräusch machen",
+        "chunkTranslation": "издавать звук"
       },
       "tags": [
         "noji",

@@ -108,9 +108,11 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "готовность",
-        "example": "Im Vorstellungsgespräch fragten sie nach meiner Bereitschaft zu gelegentlichen Dienstreisen.",
-        "exampleTranslation": "На собеседовании спросили, готов ли я иногда ездить в командировки.",
-        "rektion": "zu + Dat."
+        "example": "Im Vorstellungsgespräch habe ich Bereitschaft zu gelegentlichen Dienstreisen gezeigt.",
+        "exampleTranslation": "На собеседовании я дал понять, что готов иногда ездить в командировки.",
+        "rektion": "zu + Dat.",
+        "chunk": "Bereitschaft zu etw. (Dat.) zeigen",
+        "chunkTranslation": "проявлять готовность к чему-то"
       },
       "tags": [
         "noji",
@@ -262,7 +264,8 @@
         "example": "Den Antrag auf Elterngeld habe ich online gestellt.",
         "exampleTranslation": "Заявление на Elterngeld я подал онлайн.",
         "rektion": "auf + Akk.",
-        "note": "einen Antrag stellen — подать заявление"
+        "chunk": "einen Antrag auf etw. (Akk.) stellen",
+        "chunkTranslation": "подать заявление на что-то"
       },
       "tags": [
         "noji",
@@ -320,9 +323,13 @@
         "plural": "die Freuden",
         "pos": "noun",
         "translation": "радость",
-        "example": "Die Freude über das erfolgreiche Release war im ganzen Team groß.",
-        "exampleTranslation": "Вся команда очень радовалась успешному релизу.",
-        "rektion": "über + Akk."
+        "example": "Ich habe viel Freude an der Arbeit mit React und TypeScript.",
+        "exampleTranslation": "Работа с React и TypeScript доставляет мне большое удовольствие.",
+        "rektion": "an + Dat.",
+        "chunk": "Freude an etw. (Dat.) haben",
+        "chunkTranslation": "получать удовольствие от чего-то",
+        "note": "Freude über etw. (Akk.) — радость по поводу чего-то",
+        "hint": "радость, не Spaß"
       },
       "tags": [
         "noji",
@@ -381,7 +388,9 @@
         "perfekt": "hat sich bedankt",
         "example": "Ich möchte mich beim Team für die schnelle Hilfe beim Hotfix bedanken.",
         "exampleTranslation": "Хочу поблагодарить команду за быструю помощь с хотфиксом.",
-        "rektion": "bei + Dat. (für + Akk.)"
+        "rektion": "bei + Dat. (für + Akk.)",
+        "chunk": "sich bei jdm. für etw. bedanken",
+        "chunkTranslation": "поблагодарить кого-то за что-то"
       },
       "tags": [
         "noji",
@@ -441,7 +450,9 @@
         "example": "Kannst du den zweiten Monitor an meinen Laptop anschließen?",
         "exampleTranslation": "Можешь подключить второй монитор к моему ноутбуку?",
         "hint": "устройство, кабель",
-        "rektion": "an + Akk."
+        "rektion": "an + Akk.",
+        "chunk": "etw. an etw. (Akk.) anschließen",
+        "chunkTranslation": "подключить что-то к чему-то"
       },
       "tags": [
         "noji",
@@ -531,7 +542,9 @@
         "translation": "заинтересованный",
         "example": "Ich bin sehr an einer Festanstellung in Ihrem Frontend-Team interessiert.",
         "exampleTranslation": "Я очень заинтересован в постоянной работе в вашей фронтенд-команде.",
-        "rektion": "an + Dat."
+        "rektion": "an + Dat.",
+        "chunk": "an etw. (Dat.) interessiert sein",
+        "chunkTranslation": "быть заинтересованным в чём-то"
       },
       "tags": [
         "noji",
@@ -562,7 +575,9 @@
         "perfekt": "hat geträumt",
         "example": "Ich träume von einem eigenen Haus mit Garten in der Nähe von Bonn.",
         "exampleTranslation": "Я мечтаю о собственном доме с садом недалеко от Бонна.",
-        "rektion": "von + Dat."
+        "rektion": "von + Dat.",
+        "chunk": "von etw. (Dat.) träumen",
+        "chunkTranslation": "мечтать о чём-то"
       },
       "tags": [
         "noji",
@@ -592,7 +607,9 @@
         "praeteritum": "verschwendete",
         "perfekt": "hat verschwendet",
         "example": "Lass uns keine Zeit mit Diskussionen über Tabs und Spaces verschwenden.",
-        "exampleTranslation": "Давай не тратить время на споры про табы и пробелы."
+        "exampleTranslation": "Давай не тратить время на споры про табы и пробелы.",
+        "chunk": "Zeit mit etw. (Dat.) verschwenden",
+        "chunkTranslation": "тратить время впустую на что-то"
       },
       "tags": [
         "noji",
@@ -761,9 +778,11 @@
         "translation": "освещать, рассматривать",
         "praeteritum": "beleuchtete",
         "perfekt": "hat beleuchtet",
-        "example": "Im Workshop wollen wir das Problem aus verschiedenen Blickwinkeln beleuchten.",
-        "exampleTranslation": "На воркшопе мы хотим рассмотреть проблему с разных сторон.",
-        "hint": "тему, вопрос"
+        "example": "Im Workshop wollen wir das Problem von allen Seiten beleuchten.",
+        "exampleTranslation": "На воркшопе мы хотим рассмотреть проблему со всех сторон.",
+        "hint": "тему, вопрос; не betrachten",
+        "chunk": "etw. von allen Seiten beleuchten",
+        "chunkTranslation": "рассмотреть что-то со всех сторон"
       },
       "tags": [
         "noji",
@@ -792,8 +811,11 @@
         "plural": "die Begründungen",
         "pos": "noun",
         "translation": "обоснование",
-        "example": "Für diese Architekturentscheidung brauchen wir eine nachvollziehbare Begründung.",
-        "exampleTranslation": "Для этого архитектурного решения нам нужно понятное обоснование."
+        "example": "Für diese Architekturentscheidung musst du eine nachvollziehbare Begründung liefern.",
+        "exampleTranslation": "Для этого архитектурного решения тебе нужно привести понятное обоснование.",
+        "chunk": "eine Begründung liefern",
+        "chunkTranslation": "привести обоснование",
+        "note": "auch: eine Begründung angeben"
       },
       "tags": [
         "noji",
@@ -884,7 +906,10 @@
         "translation": "ответственный",
         "example": "Wer ist heute für das Deployment verantwortlich?",
         "exampleTranslation": "Кто сегодня отвечает за деплой?",
-        "rektion": "für + Akk."
+        "rektion": "für + Akk.",
+        "chunk": "für etw. (Akk.) verantwortlich sein",
+        "chunkTranslation": "отвечать за что-то",
+        "hint": "не zuständig"
       },
       "tags": [
         "noji",
@@ -962,7 +987,9 @@
         "perfekt": "hat gedacht",
         "example": "Denk bitte an die Fehlerbehandlung, bevor du den PR öffnest.",
         "exampleTranslation": "Не забудь, пожалуйста, про обработку ошибок, прежде чем открывать PR.",
-        "rektion": "an + Akk."
+        "rektion": "an + Akk.",
+        "chunk": "an etw. (Akk.) denken",
+        "chunkTranslation": "не забыть о чём-то, помнить о"
       },
       "tags": [
         "noji",
@@ -993,7 +1020,9 @@
         "perfekt": "hat profitiert",
         "example": "Vom neuen Design-System profitieren alle Teams.",
         "exampleTranslation": "От новой дизайн-системы выигрывают все команды.",
-        "rektion": "von + Dat."
+        "rektion": "von + Dat.",
+        "chunk": "von etw. (Dat.) profitieren",
+        "chunkTranslation": "выигрывать от чего-то"
       },
       "tags": [
         "noji",
@@ -1025,7 +1054,9 @@
         "example": "Ich habe den Teamlead um ein kurzes Feedback zu meinem PR gebeten.",
         "exampleTranslation": "Я попросил тимлида дать короткий фидбэк по моему PR.",
         "hint": "о чём-то, не fragen",
-        "rektion": "um + Akk."
+        "rektion": "um + Akk.",
+        "chunk": "jdn. um etw. (Akk.) bitten",
+        "chunkTranslation": "просить кого-то о чём-то"
       },
       "tags": [
         "noji",
@@ -1115,7 +1146,9 @@
         "example": "Diese Regel wird nur auf neue Komponenten angewendet.",
         "exampleTranslation": "Это правило применяется только к новым компонентам.",
         "hint": "метод, правило",
-        "rektion": "auf + Akk."
+        "rektion": "auf + Akk.",
+        "chunk": "etw. auf etw. (Akk.) anwenden",
+        "chunkTranslation": "применять что-то к чему-то"
       },
       "tags": [
         "noji",
@@ -1299,7 +1332,9 @@
         "perfekt": "hat angerechnet",
         "example": "Die Überstunden werden auf mein Gleitzeitkonto angerechnet.",
         "exampleTranslation": "Сверхурочные засчитываются на мой счёт гибкого рабочего времени.",
-        "rektion": "auf + Akk."
+        "rektion": "auf + Akk.",
+        "chunk": "etw. auf etw. (Akk.) anrechnen",
+        "chunkTranslation": "засчитывать что-то в счёт чего-то"
       },
       "tags": [
         "noji",
@@ -1393,7 +1428,9 @@
         "example": "An ihrem letzten Arbeitstag hat sie sich von allen Kollegen persönlich verabschiedet.",
         "exampleTranslation": "В свой последний рабочий день она лично попрощалась со всеми коллегами.",
         "rektion": "von + Dat.",
-        "note": "ein Gesetz verabschieden — принимать закон"
+        "note": "ein Gesetz verabschieden — принимать закон",
+        "chunk": "sich von jdm. verabschieden",
+        "chunkTranslation": "прощаться с кем-то"
       },
       "tags": [
         "noji",
@@ -1483,7 +1520,9 @@
         "translation": "согласный",
         "example": "Bist du mit der neuen Ordnerstruktur einverstanden?",
         "exampleTranslation": "Ты согласен с новой структурой папок?",
-        "rektion": "mit + Dat."
+        "rektion": "mit + Dat.",
+        "chunk": "mit etw. (Dat.) einverstanden sein",
+        "chunkTranslation": "быть согласным с чем-то"
       },
       "tags": [
         "noji",
@@ -1515,7 +1554,9 @@
         "example": "Die Herausforderung besteht darin, die alte API ohne Downtime abzulösen.",
         "exampleTranslation": "Сложность заключается в том, чтобы заменить старый API без простоя.",
         "rektion": "in + Dat.",
-        "note": "≠ bestehen aus — состоять из"
+        "note": "≠ bestehen aus — состоять из",
+        "chunk": "darin bestehen, etw. zu tun",
+        "chunkTranslation": "заключаться в том, чтобы…"
       },
       "tags": [
         "noji",
@@ -1633,7 +1674,9 @@
         "perfekt": "hat sich gewöhnt",
         "example": "An das deutsche Mülltrennungssystem musste ich mich erst gewöhnen.",
         "exampleTranslation": "К немецкой сортировке мусора мне сначала пришлось привыкнуть.",
-        "rektion": "an + Akk."
+        "rektion": "an + Akk.",
+        "chunk": "sich an etw. (Akk.) gewöhnen",
+        "chunkTranslation": "привыкать к чему-то"
       },
       "tags": [
         "noji",
@@ -1664,7 +1707,9 @@
         "translation": "совместимость, сочетаемость",
         "example": "Für mich ist die Vereinbarkeit von Beruf und Familie wichtiger als ein höheres Gehalt.",
         "exampleTranslation": "Для меня возможность совмещать работу и семью важнее более высокой зарплаты.",
-        "note": "Vereinbarkeit von Beruf und Privatleben/Familie"
+        "note": "auch: Vereinbarkeit von Beruf und Privatleben",
+        "chunk": "Vereinbarkeit von Beruf und Familie",
+        "chunkTranslation": "совмещение работы и семьи"
       },
       "tags": [
         "noji",
@@ -1788,7 +1833,9 @@
         "exampleTranslation": "Бывшему админу предъявили обвинение в краже данных.",
         "hint": "в суде",
         "rektion": "wegen + Gen.",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "jdn. wegen etw. (Gen.) anklagen",
+        "chunkTranslation": "обвинить кого-то в чём-то (в суде)"
       },
       "tags": [
         "noji",
@@ -1938,7 +1985,9 @@
         "example": "Trotz aller Bemühungen um einen Kompromiss blieb der Kunde bei seiner Meinung.",
         "exampleTranslation": "Несмотря на все попытки найти компромисс, заказчик остался при своём мнении.",
         "rektion": "um + Akk.",
-        "note": "обычно во мн. ч.: Bemühungen"
+        "note": "обычно во мн. ч.: Bemühungen",
+        "chunk": "trotz aller Bemühungen",
+        "chunkTranslation": "несмотря на все старания"
       },
       "tags": [
         "noji",
@@ -1969,7 +2018,9 @@
         "perfekt": "hat sich eingesetzt",
         "example": "Im Team setze ich mich für mehr automatisierte Tests ein.",
         "exampleTranslation": "В команде я выступаю за больше автотестов.",
-        "rektion": "für + Akk."
+        "rektion": "für + Akk.",
+        "chunk": "sich für etw. (Akk.) einsetzen",
+        "chunkTranslation": "выступать за что-то"
       },
       "tags": [
         "noji",
@@ -1998,7 +2049,9 @@
         "translation": "полный решимости",
         "example": "Ich bin fest entschlossen, bis zum Frühjahr eine Stelle als Frontend-Entwickler zu finden.",
         "exampleTranslation": "Я твёрдо намерен до весны найти работу фронтенд-разработчиком.",
-        "rektion": "zu + Dat. / zu + Inf."
+        "rektion": "zu + Dat. / zu + Inf.",
+        "chunk": "fest entschlossen sein, etw. zu tun",
+        "chunkTranslation": "твёрдо решить что-то сделать"
       },
       "tags": [
         "noji",
@@ -2029,7 +2082,9 @@
         "perfekt": "hat ergänzt",
         "example": "Ich ergänze die README noch um einen Abschnitt zum Deployment.",
         "exampleTranslation": "Я ещё дополню README разделом про деплой.",
-        "rektion": "um + Akk."
+        "rektion": "um + Akk.",
+        "chunk": "etw. um etw. (Akk.) ergänzen",
+        "chunkTranslation": "дополнить что-то чем-то"
       },
       "tags": [
         "noji",
@@ -2121,7 +2176,9 @@
         "example": "Mit strengen Typen beugen wir vielen Laufzeitfehlern vor.",
         "exampleTranslation": "Строгой типизацией мы предотвращаем многие ошибки во время выполнения.",
         "rektion": "+ Dat.",
-        "hint": "заранее, профилактически"
+        "hint": "заранее, профилактически",
+        "chunk": "etw. (Dat.) vorbeugen",
+        "chunkTranslation": "предотвращать что-то"
       },
       "tags": [
         "noji",
@@ -2150,10 +2207,12 @@
         "translation": "превышать (лимит, время)",
         "praeteritum": "überzog",
         "perfekt": "hat überzogen",
-        "example": "Wir haben das Meeting schon wieder um zwanzig Minuten überzogen.",
+        "example": "Wir haben im Meeting die Zeit schon wieder um zwanzig Minuten überzogen.",
         "exampleTranslation": "Мы опять затянули встречу на двадцать минут.",
         "hint": "бюджет, время, счёт",
-        "note": "das Konto überziehen — уйти в минус по счёту"
+        "note": "das Konto überziehen — уйти в минус по счёту",
+        "chunk": "die Zeit überziehen",
+        "chunkTranslation": "затянуть по времени, выйти за регламент"
       },
       "tags": [
         "noji",
@@ -2232,9 +2291,11 @@
         "plural": "die Engagements",
         "pos": "noun",
         "translation": "вовлечённость, увлечённость делом",
-        "example": "Der Chef hat ihr Engagement im Projekt ausdrücklich gelobt.",
-        "exampleTranslation": "Шеф особо похвалил её вовлечённость в проект.",
-        "falseFriend": "≠ англ. engagement (помолвка)"
+        "example": "In der Probezeit hat sie viel Engagement gezeigt, was der Chef ausdrücklich gelobt hat.",
+        "exampleTranslation": "На испытательном сроке она проявила большую вовлечённость, и шеф это особо похвалил.",
+        "falseFriend": "≠ англ. engagement (помолвка)",
+        "chunk": "Engagement zeigen",
+        "chunkTranslation": "проявлять вовлечённость"
       },
       "tags": [
         "noji",
@@ -2386,7 +2447,9 @@
         "perfekt": "hat sich begeistert",
         "example": "Ich begeistere mich vor allem für Frontend-Performance.",
         "exampleTranslation": "Я больше всего увлекаюсь производительностью фронтенда.",
-        "rektion": "für + Akk."
+        "rektion": "für + Akk.",
+        "chunk": "sich für etw. (Akk.) begeistern",
+        "chunkTranslation": "увлекаться чем-то"
       },
       "tags": [
         "noji",
@@ -2417,7 +2480,9 @@
         "translation": "насилие, сила",
         "example": "Die Feuerwehr musste die Tür mit Gewalt öffnen.",
         "exampleTranslation": "Пожарным пришлось открыть дверь силой.",
-        "hint": "применение силы"
+        "hint": "применение силы",
+        "chunk": "etw. mit Gewalt öffnen",
+        "chunkTranslation": "открыть что-то силой"
       },
       "tags": [
         "noji",
@@ -2477,9 +2542,11 @@
         "plural": "die Verhältnisse",
         "pos": "noun",
         "translation": "соотношение",
-        "example": "Bei diesem Laptop stimmt das Verhältnis von Preis und Leistung.",
-        "exampleTranslation": "У этого ноутбука хорошее соотношение цены и качества.",
-        "hint": "пропорция"
+        "example": "Im Verhältnis zum Preis ist die Leistung dieses Laptops wirklich gut.",
+        "exampleTranslation": "Относительно цены производительность этого ноутбука действительно хорошая.",
+        "hint": "пропорция",
+        "chunk": "im Verhältnis zu etw. (Dat.)",
+        "chunkTranslation": "по сравнению с чем-то, относительно"
       },
       "tags": [
         "noji",
@@ -2511,7 +2578,9 @@
         "example": "Ich habe ein gutes Verhältnis zu meinem Teamlead.",
         "exampleTranslation": "У меня хорошие отношения с тимлидом.",
         "hint": "с кем-то",
-        "rektion": "zu + Dat."
+        "rektion": "zu + Dat.",
+        "chunk": "ein gutes Verhältnis zu jdm. haben",
+        "chunkTranslation": "быть в хороших отношениях с кем-то"
       },
       "tags": [
         "noji",
@@ -2530,7 +2599,9 @@
         "perfekt": "hat geändert",
         "example": "Kannst du noch etwas an der Navigation ändern? Der Kunde findet sie zu voll.",
         "exampleTranslation": "Можешь ещё что-нибудь поменять в навигации? Заказчику кажется, что она перегружена.",
-        "rektion": "an + Dat."
+        "rektion": "an + Dat.",
+        "chunk": "etw. an etw. (Dat.) ändern",
+        "chunkTranslation": "поменять что-то в чём-то"
       },
       "tags": [
         "noji",
@@ -2649,7 +2720,9 @@
         "perfekt": "hat sich verzögert",
         "example": "Das Release verzögert sich um zwei Tage, weil die E2E-Tests fehlschlagen.",
         "exampleTranslation": "Релиз задерживается на два дня, потому что падают e2e-тесты.",
-        "rektion": "um + Akk."
+        "rektion": "um + Akk.",
+        "chunk": "sich um etw. (Akk.) verzögern",
+        "chunkTranslation": "задерживаться на (какое-то время)"
       },
       "tags": [
         "noji",
@@ -2736,7 +2809,10 @@
         "pos": "adj",
         "translation": "гладкий, без сбоев",
         "example": "Die Migration auf die neue Datenbank lief völlig reibungslos.",
-        "exampleTranslation": "Миграция на новую базу прошла абсолютно гладко."
+        "exampleTranslation": "Миграция на новую базу прошла абсолютно гладко.",
+        "chunk": "reibungslos laufen",
+        "chunkTranslation": "пройти гладко, без сбоев",
+        "note": "laufen: lief, ist gelaufen"
       },
       "tags": [
         "noji",
@@ -2798,9 +2874,11 @@
         "praeteritum": "vertrat",
         "perfekt": "hat vertreten",
         "example": "Im Meeting mit dem Kunden vertrete ich die Position unseres Teams.",
-        "exampleTranslation": "На встрече с заказчиком я представляю позицию нашей команды.",
+        "exampleTranslation": "На встрече с заказчиком я отстаиваю позицию нашей команды.",
         "hint": "интересы, позицию",
-        "note": "du vertrittst"
+        "note": "du vertrittst; auch: jds. Interessen vertreten",
+        "chunk": "eine Position vertreten",
+        "chunkTranslation": "отстаивать позицию"
       },
       "tags": [
         "noji",
@@ -2925,7 +3003,9 @@
         "example": "Externe Abhängigkeiten haben großen Einfluss auf unseren Zeitplan.",
         "exampleTranslation": "Внешние зависимости сильно влияют на наш график.",
         "rektion": "auf + Akk.",
-        "note": "Einfluss haben/nehmen auf; ≠ Auswirkung (последствие, эффект)"
+        "note": "auch: Einfluss nehmen auf etw.; ≠ Auswirkung (последствие, эффект)",
+        "chunk": "Einfluss auf etw. (Akk.) haben",
+        "chunkTranslation": "влиять на что-то"
       },
       "tags": [
         "noji",
@@ -2987,7 +3067,9 @@
         "translation": "компенсация, возмещение",
         "example": "Bei drei Stunden Flugverspätung kannst du von der Airline eine Entschädigung fordern.",
         "exampleTranslation": "При задержке рейса на три часа можно потребовать у авиакомпании компенсацию.",
-        "note": "eine Entschädigung fordern/verlangen"
+        "note": "auch: eine Entschädigung verlangen",
+        "chunk": "eine Entschädigung fordern",
+        "chunkTranslation": "требовать компенсацию"
       },
       "tags": [
         "noji",
@@ -3047,7 +3129,9 @@
         "pos": "noun",
         "translation": "мужество, смелость",
         "example": "Es hat Mut gekostet, nach der Elternzeit wieder in die IT einzusteigen.",
-        "exampleTranslation": "Понадобилась смелость, чтобы после декрета вернуться в IT."
+        "exampleTranslation": "Понадобилась смелость, чтобы после декрета вернуться в IT.",
+        "chunk": "es kostet Mut, etw. zu tun",
+        "chunkTranslation": "нужна смелость, чтобы…"
       },
       "tags": [
         "noji",

@@ -15,7 +15,10 @@
         "pos": "noun",
         "translation": "каркас, базовая структура",
         "example": "Das Grundgerüst der App mit Routing und Login steht schon.",
-        "exampleTranslation": "Каркас приложения с роутингом и логином уже готов."
+        "exampleTranslation": "Каркас приложения с роутингом и логином уже готов.",
+        "chunk": "das Grundgerüst steht",
+        "chunkTranslation": "каркас готов",
+        "note": "stehen: stand, hat gestanden"
       },
       "tags": [
         "noji",
@@ -69,7 +72,10 @@
         "translation": "прибыль",
         "example": "Das Start-up macht noch keinen Gewinn, wächst aber stark.",
         "exampleTranslation": "Стартап пока не приносит прибыли, но быстро растёт.",
-        "hint": "компании (не Einnahmen)"
+        "hint": "компании (не Einnahmen)",
+        "chunk": "Gewinn machen",
+        "chunkTranslation": "получать прибыль",
+        "note": "auch: Gewinn erzielen (formeller)"
       },
       "tags": [
         "noji",
@@ -84,10 +90,11 @@
         "lemma": "gewohnt",
         "pos": "adj",
         "translation": "привыкший (к)",
-        "example": "Ich bin an Remote-Arbeit gewohnt, aber zwei Bürotage pro Woche sind auch okay.",
+        "example": "Ich bin Remote-Arbeit gewohnt, aber zwei Bürotage pro Woche sind auch okay.",
         "exampleTranslation": "Я привык к удалённой работе, но два дня в неделю в офисе — тоже нормально.",
-        "rektion": "an + Akk.",
-        "note": "an etw. gewohnt sein; процесс привыкания — sich gewöhnen an"
+        "note": "без предлога; auch: an etw. (Akk.) gewöhnt sein; привыкать — sich an etw. gewöhnen",
+        "chunk": "etw. (Akk.) gewohnt sein",
+        "chunkTranslation": "быть привыкшим к чему-то"
       },
       "tags": [
         "noji",
@@ -104,9 +111,11 @@
         "translation": "обеспечивать, гарантировать",
         "praeteritum": "gewährleistete",
         "perfekt": "hat gewährleistet",
-        "example": "Automatisierte Tests sollen gewährleisten, dass das Release stabil bleibt.",
-        "exampleTranslation": "Автотесты должны обеспечить стабильность релиза.",
-        "hint": "качество, безопасность (не garantieren)"
+        "example": "Regelmäßige Updates sollen die Sicherheit der App gewährleisten.",
+        "exampleTranslation": "Регулярные обновления должны обеспечивать безопасность приложения.",
+        "hint": "качество, безопасность (не garantieren)",
+        "chunk": "die Sicherheit gewährleisten",
+        "chunkTranslation": "обеспечивать безопасность"
       },
       "tags": [
         "noji",
@@ -179,7 +188,9 @@
         "example": "Geht das bis Freitag? – Nein, das geht leider nicht.",
         "exampleTranslation": "Это реально к пятнице? — Нет, к сожалению, не получится.",
         "register": "umgs",
-        "hint": "«это возможно?»"
+        "hint": "«это возможно?»",
+        "chunk": "das geht (nicht)",
+        "chunkTranslation": "это (не) получится"
       },
       "tags": [
         "noji",
@@ -214,7 +225,10 @@
         "example": "Das Deployment ist heute Nacht glatt gelaufen.",
         "exampleTranslation": "Деплой сегодня ночью прошёл гладко.",
         "register": "umgs",
-        "hint": "о процессе"
+        "hint": "о процессе",
+        "chunk": "glatt laufen",
+        "chunkTranslation": "пройти гладко",
+        "note": "laufen: lief, ist gelaufen; auch: glatt gehen"
       },
       "tags": [
         "noji",
@@ -285,7 +299,9 @@
         "translation": "равенство, уравнивание (в правах)",
         "example": "Das Unternehmen fördert die Gleichstellung von Frauen in Führungspositionen.",
         "exampleTranslation": "Компания продвигает равенство женщин на руководящих позициях.",
-        "hint": "фактическое, политика (не Gleichberechtigung)"
+        "hint": "фактическое, политика (не Gleichberechtigung)",
+        "chunk": "die Gleichstellung fördern",
+        "chunkTranslation": "продвигать равенство"
       },
       "tags": [
         "noji",
@@ -303,7 +319,10 @@
         "pos": "noun",
         "translation": "гибкий график",
         "example": "Wir haben Gleitzeit, nur zwischen 10 und 15 Uhr sollte man erreichbar sein.",
-        "exampleTranslation": "У нас гибкий график, только с 10 до 15 нужно быть на связи."
+        "exampleTranslation": "У нас гибкий график, только с 10 до 15 нужно быть на связи.",
+        "chunk": "Gleitzeit haben",
+        "chunkTranslation": "иметь гибкий график (на работе)",
+        "note": "auch: in Gleitzeit arbeiten"
       },
       "tags": [
         "noji",
@@ -320,7 +339,10 @@
         "translation": "рад, счастлив (чему-то)",
         "example": "Ich bin sehr glücklich über die Zusage von der Firma in Köln.",
         "exampleTranslation": "Я очень рад положительному ответу от фирмы в Кёльне.",
-        "rektion": "über + Akk."
+        "rektion": "über + Akk.",
+        "chunk": "über etw. (Akk.) glücklich sein",
+        "chunkTranslation": "быть счастливым (очень рад) чему-то",
+        "hint": "счастлив (не sich freuen)"
       },
       "tags": [
         "noji",
@@ -374,7 +396,9 @@
         "perfekt": "hat gratuliert",
         "example": "Das ganze Team hat mir zur bestandenen Probezeit gratuliert.",
         "exampleTranslation": "Вся команда поздравила меня с успешно пройденным испытательным сроком.",
-        "rektion": "jdm (Dat.) zu + Dat."
+        "rektion": "jdm (Dat.) zu + Dat.",
+        "chunk": "jdm. zu etw. (Dat.) gratulieren",
+        "chunkTranslation": "поздравить кого-то с чем-то"
       },
       "tags": [
         "noji",
@@ -405,9 +429,11 @@
         "lemma": "greifbar",
         "pos": "adj",
         "translation": "ощутимый, конкретный",
-        "example": "Nach drei Sprints gibt es endlich greifbare Ergebnisse für den Kunden.",
-        "exampleTranslation": "После трёх спринтов у заказчика наконец есть ощутимые результаты.",
-        "hint": "результат, который можно «пощупать»"
+        "example": "Nach drei Sprints können wir dem Kunden endlich greifbare Ergebnisse liefern.",
+        "exampleTranslation": "После трёх спринтов мы наконец можем показать заказчику ощутимые результаты.",
+        "hint": "результат, который можно «пощупать»",
+        "chunk": "greifbare Ergebnisse liefern",
+        "chunkTranslation": "давать ощутимые результаты"
       },
       "tags": [
         "noji",
@@ -427,7 +453,9 @@
         "example": "Wenn der Server weiter abstürzt, müssen wir zu drastischen Maßnahmen greifen.",
         "exampleTranslation": "Если сервер продолжит падать, придётся прибегнуть к радикальным мерам.",
         "rektion": "zu + Dat.",
-        "hint": "к мерам, средствам"
+        "hint": "к мерам, средствам",
+        "chunk": "zu Maßnahmen greifen",
+        "chunkTranslation": "прибегнуть к мерам"
       },
       "tags": [
         "noji",
@@ -480,10 +508,12 @@
         "plural": "die Gründe",
         "pos": "noun",
         "translation": "причина, основание",
-        "example": "Was ist eigentlich der Grund für den Wechsel zu Next.js?",
-        "exampleTranslation": "А какова, собственно, причина перехода на Next.js?",
+        "example": "SEO ist für den Kunden wichtig, aus diesem Grund wechseln wir zu Next.js.",
+        "exampleTranslation": "Для заказчика важно SEO, по этой причине мы переходим на Next.js.",
         "rektion": "für / gegen + Akk.",
-        "hint": "для решения (не Ursache)"
+        "hint": "для решения (не Ursache)",
+        "chunk": "aus diesem Grund",
+        "chunkTranslation": "по этой причине"
       },
       "tags": [
         "noji",
@@ -551,7 +581,9 @@
         "praeteritum": "fand sich zurecht",
         "perfekt": "hat sich zurechtgefunden",
         "example": "In der neuen Codebasis habe ich mich nach einer Woche gut zurechtgefunden.",
-        "exampleTranslation": "В новой кодовой базе я хорошо освоился уже через неделю."
+        "exampleTranslation": "В новой кодовой базе я хорошо освоился уже через неделю.",
+        "chunk": "sich in etw. (Dat.) zurechtfinden",
+        "chunkTranslation": "освоиться в чём-то"
       },
       "tags": [
         "noji",
@@ -584,8 +616,10 @@
         "lemma": "gängig",
         "pos": "adj",
         "translation": "распространённый, общепринятый",
-        "example": "Das ist ein gängiges Pattern in React-Projekten.",
-        "exampleTranslation": "Это распространённый паттерн в React-проектах."
+        "example": "Code-Reviews vor jedem Merge sind bei uns gängige Praxis.",
+        "exampleTranslation": "Код-ревью перед каждым мержем у нас — обычная практика.",
+        "chunk": "gängige Praxis sein",
+        "chunkTranslation": "быть обычной практикой"
       },
       "tags": [
         "noji",
@@ -602,9 +636,11 @@
         "translation": "позволить себе (побаловать себя)",
         "praeteritum": "gönnte sich",
         "perfekt": "hat sich gegönnt",
-        "example": "Nach dem Release gönne ich mir ein langes Wochenende.",
-        "exampleTranslation": "После релиза я позволю себе длинные выходные.",
-        "rektion": "sich (Dat.) etw. (Akk.)"
+        "example": "Nach dem Release gönne ich mir erst mal eine Pause.",
+        "exampleTranslation": "После релиза я сначала позволю себе перерыв.",
+        "rektion": "sich (Dat.) etw. (Akk.)",
+        "chunk": "sich (Dat.) eine Pause gönnen",
+        "chunkTranslation": "позволить себе перерыв"
       },
       "tags": [
         "noji",
@@ -624,7 +660,9 @@
         "example": "Ich gönne dir die Beförderung von Herzen – du hast sie verdient.",
         "exampleTranslation": "Я от души рад за тебя с этим повышением — ты его заслужил.",
         "rektion": "jdm (Dat.) etw. (Akk.)",
-        "hint": "чужой успех"
+        "hint": "чужой успех",
+        "chunk": "jdm. etw. von Herzen gönnen",
+        "chunkTranslation": "от души радоваться за кого-то"
       },
       "tags": [
         "noji",
@@ -645,7 +683,9 @@
         "exampleTranslation": "На многих табличках на стройках написано: «Родители несут ответственность за своих детей».",
         "rektion": "für + Akk.",
         "register": "formell",
-        "hint": "юридически"
+        "hint": "юридически",
+        "chunk": "für etw. (Akk.) haften",
+        "chunkTranslation": "отвечать за что-то (юридически)"
       },
       "tags": [
         "noji",
@@ -665,7 +705,10 @@
         "example": "Der Hoster übernimmt keine Haftung für Datenverlust.",
         "exampleTranslation": "Хостер не несёт ответственности за потерю данных.",
         "register": "formell",
-        "hint": "юридическая (не Verantwortung)"
+        "hint": "юридическая (не Verantwortung)",
+        "chunk": "die Haftung für etw. (Akk.) übernehmen",
+        "chunkTranslation": "брать на себя ответственность за что-то",
+        "note": "übernehmen: übernahm, hat übernommen"
       },
       "tags": [
         "noji",
@@ -701,11 +744,13 @@
         "translation": "считать (кем-то, чем-то)",
         "praeteritum": "hielt",
         "perfekt": "hat gehalten",
-        "example": "Ich halte diesen Ansatz für die beste Lösung.",
-        "exampleTranslation": "Я считаю этот подход лучшим решением.",
+        "example": "Ich halte diesen Ansatz für sinnvoll, aber wir sollten erst die Performance messen.",
+        "exampleTranslation": "Я считаю этот подход разумным, но сначала стоит замерить производительность.",
         "rektion": "für + Akk.",
         "note": "du hältst, er hält",
-        "hint": "оценка: X für Y"
+        "hint": "оценка: X für Y",
+        "chunk": "etw. für sinnvoll halten",
+        "chunkTranslation": "считать что-то разумным"
       },
       "tags": [
         "noji",
@@ -725,8 +770,10 @@
         "example": "Was hältst du von der Idee, Tailwind statt MUI zu nehmen?",
         "exampleTranslation": "Что думаешь об идее взять Tailwind вместо MUI?",
         "rektion": "von + Dat.",
-        "note": "du hältst, er hält",
-        "hint": "Was … davon?"
+        "note": "du hältst, er hält; auch: viel / nichts von etw. halten",
+        "hint": "Was … davon?",
+        "chunk": "Was hältst du von etw. (Dat.)?",
+        "chunkTranslation": "Что ты думаешь о чём-то?"
       },
       "tags": [
         "noji",
@@ -746,7 +793,9 @@
         "example": "Der Chef hat eine klare Haltung zum Thema Homeoffice.",
         "exampleTranslation": "У шефа чёткая позиция по поводу хоумофиса.",
         "hint": "к теме (не Einstellung)",
-        "note": "также: осанка"
+        "note": "также: осанка",
+        "chunk": "eine klare Haltung zu etw. (Dat.) haben",
+        "chunkTranslation": "иметь чёткую позицию по чему-то"
       },
       "tags": [
         "noji",
@@ -766,7 +815,9 @@
         "example": "Die Firma meines Nachbarn handelt mit gebrauchten Laptops.",
         "exampleTranslation": "Фирма моего соседа торгует подержанными ноутбуками.",
         "rektion": "mit + Dat.",
-        "hint": "товаром"
+        "hint": "товаром",
+        "chunk": "mit etw. (Dat.) handeln",
+        "chunkTranslation": "торговать чем-то"
       },
       "tags": [
         "noji",
@@ -821,9 +872,11 @@
         "pos": "noun",
         "translation": "намёк, оттенок",
         "example": "In seinem Feedback lag ein Hauch von Ironie.",
-        "exampleTranslation": "В его фидбэке был лёгкий оттенок иронии.",
+        "exampleTranslation": "В его фидбэке сквозила нотка иронии.",
         "hint": "«чуточка», «нотка»",
-        "note": "также: дуновение, дыхание"
+        "note": "также: дуновение, дыхание",
+        "chunk": "ein Hauch von etw. (Dat.)",
+        "chunkTranslation": "нотка чего-то"
       },
       "tags": [
         "noji",
@@ -856,7 +909,9 @@
         "translation": "вплотную, непосредственно",
         "example": "Als Werkstudent habe ich den Launch der App hautnah miterlebt.",
         "exampleTranslation": "Будучи веркштудентом, я пережил запуск приложения изнутри.",
-        "hint": "пережить «изнутри»"
+        "hint": "пережить «изнутри»",
+        "chunk": "etw. hautnah miterleben",
+        "chunkTranslation": "пережить что-то изнутри"
       },
       "tags": [
         "noji",
@@ -929,7 +984,9 @@
         "pos": "adj",
         "translation": "сильный, бурный, резкий",
         "example": "Im Daily hatten wir eine ziemlich heftige Diskussion über die Architektur.",
-        "exampleTranslation": "На дейли у нас был довольно бурный спор об архитектуре."
+        "exampleTranslation": "На дейли у нас был довольно бурный спор об архитектуре.",
+        "chunk": "eine heftige Diskussion",
+        "chunkTranslation": "бурный спор"
       },
       "tags": [
         "noji",
@@ -981,7 +1038,9 @@
         "example": "Kannst du mir bei der Installation von Docker helfen?",
         "exampleTranslation": "Можешь помочь мне с установкой Docker?",
         "rektion": "jdm (Dat.) bei + Dat.",
-        "note": "du hilfst, er hilft"
+        "note": "du hilfst, er hilft",
+        "chunk": "jdm. bei etw. (Dat.) helfen",
+        "chunkTranslation": "помочь кому-то с чем-то"
       },
       "tags": [
         "noji",
@@ -998,9 +1057,11 @@
         "translation": "тормозить, сдерживать",
         "praeteritum": "hemmte",
         "perfekt": "hat gehemmt",
-        "example": "Die veraltete Infrastruktur hemmt die Weiterentwicklung des Produkts.",
+        "example": "Die veraltete Infrastruktur hemmt die Entwicklung des Produkts.",
         "exampleTranslation": "Устаревшая инфраструктура тормозит развитие продукта.",
-        "hint": "развитие, рост (не bremsen)"
+        "hint": "развитие, рост (не bremsen)",
+        "chunk": "die Entwicklung hemmen",
+        "chunkTranslation": "тормозить развитие"
       },
       "tags": [
         "noji",
@@ -1039,7 +1100,9 @@
         "example": "Das Autohaus hat den Preis für den Vorführwagen deutlich herabgesetzt.",
         "exampleTranslation": "Автосалон заметно снизил цену на демонстрационную машину.",
         "register": "formell",
-        "hint": "цену, официально"
+        "hint": "цену, официально",
+        "chunk": "den Preis herabsetzen",
+        "chunkTranslation": "снизить цену"
       },
       "tags": [
         "noji",
@@ -1078,7 +1141,9 @@
         "perfekt": "hat herangereicht",
         "example": "Das neue Framework reicht nicht an die Performance von React heran.",
         "exampleTranslation": "Новый фреймворк не дотягивает до производительности React.",
-        "rektion": "an + Akk."
+        "rektion": "an + Akk.",
+        "chunk": "nicht an etw. (Akk.) heranreichen",
+        "chunkTranslation": "не дотягивать до чего-то"
       },
       "tags": [
         "noji",
@@ -1114,7 +1179,9 @@
         "praeteritum": "stellte sich heraus",
         "perfekt": "hat sich herausgestellt",
         "example": "Später stellte sich heraus, dass der Bug im Backend lag.",
-        "exampleTranslation": "Позже выяснилось, что баг был в бэкенде."
+        "exampleTranslation": "Позже выяснилось, что баг был в бэкенде.",
+        "chunk": "es stellt sich heraus, dass …",
+        "chunkTranslation": "выясняется, что …"
       },
       "tags": [
         "noji",
@@ -1205,7 +1272,9 @@
         "perfekt": "hat hergestellt",
         "example": "Die App kann keine Verbindung zum Server herstellen.",
         "exampleTranslation": "Приложение не может установить соединение с сервером.",
-        "hint": "соединение, контакт"
+        "hint": "соединение, контакт",
+        "chunk": "eine Verbindung herstellen",
+        "chunkTranslation": "установить соединение"
       },
       "tags": [
         "noji",
@@ -1225,7 +1294,9 @@
         "example": "Aus den Logs geht klar hervor, dass der Fehler im Auth-Service liegt.",
         "exampleTranslation": "Из логов ясно следует, что ошибка в сервисе авторизации.",
         "rektion": "aus + Dat.",
-        "hint": "из данных, документа"
+        "hint": "из данных, документа",
+        "chunk": "aus etw. (Dat.) hervorgehen",
+        "chunkTranslation": "следовать из чего-то"
       },
       "tags": [
         "noji",
@@ -1263,7 +1334,9 @@
         "example": "Der Stromzähler muss einmal im Jahr abgelesen werden.",
         "exampleTranslation": "Показания электросчётчика нужно снимать раз в год.",
         "note": "du liest ab, er liest ab",
-        "hint": "счётчик, данные"
+        "hint": "счётчик, данные",
+        "chunk": "den Zähler ablesen",
+        "chunkTranslation": "снимать показания счётчика"
       },
       "tags": [
         "noji",
@@ -1354,7 +1427,9 @@
         "perfekt": "hat hingearbeitet",
         "example": "Seit Monaten arbeite ich auf meinen ersten Job in Deutschland hin.",
         "exampleTranslation": "Уже несколько месяцев я целенаправленно иду к своей первой работе в Германии.",
-        "rektion": "auf + Akk."
+        "rektion": "auf + Akk.",
+        "chunk": "auf etw. (Akk.) hinarbeiten",
+        "chunkTranslation": "целенаправленно идти к чему-то"
       },
       "tags": [
         "noji",
@@ -1414,7 +1489,9 @@
         "example": "Der Baulärm vor dem Haus hindert mich nicht am Lernen.",
         "exampleTranslation": "Шум стройки перед домом не мешает мне учиться.",
         "rektion": "jdn an + Dat.",
-        "hint": "не дать сделать (не stören)"
+        "hint": "не дать сделать (не stören)",
+        "chunk": "jdn. an etw. (Dat.) hindern",
+        "chunkTranslation": "мешать кому-то что-то делать"
       },
       "tags": [
         "noji",
@@ -1433,7 +1510,9 @@
         "perfekt": "hat sich hineinversetzt",
         "example": "Versuch mal, dich in den Nutzer hineinzuversetzen, der die App zum ersten Mal öffnet.",
         "exampleTranslation": "Попробуй поставить себя на место пользователя, который впервые открывает приложение.",
-        "rektion": "in + Akk."
+        "rektion": "in + Akk.",
+        "chunk": "sich in jdn. hineinversetzen",
+        "chunkTranslation": "поставить себя на место кого-то"
       },
       "tags": [
         "noji",
@@ -1469,7 +1548,9 @@
         "perfekt": "hat hingeleitet",
         "example": "Ein gutes Onboarding leitet den Nutzer Schritt für Schritt zur ersten Aktion hin.",
         "exampleTranslation": "Хороший онбординг шаг за шагом подводит пользователя к первому действию.",
-        "rektion": "zu + Dat."
+        "rektion": "zu + Dat.",
+        "chunk": "jdn. zu etw. (Dat.) hinleiten",
+        "chunkTranslation": "подводить кого-то к чему-то"
       },
       "tags": [
         "noji",

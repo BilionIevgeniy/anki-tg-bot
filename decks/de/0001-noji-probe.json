@@ -13,8 +13,10 @@
         "lemma": "wesentlich",
         "pos": "adj",
         "translation": "существенный, значительный",
-        "example": "Das ist eine wesentliche Verbesserung der Performance unseres Frontends.",
-        "exampleTranslation": "Это существенное улучшение производительности нашего фронтенда."
+        "example": "Mit dem Caching hast du einen wesentlichen Beitrag zur besseren Performance geleistet.",
+        "exampleTranslation": "Кэшированием ты внёс существенный вклад в улучшение производительности.",
+        "chunk": "einen wesentlichen Beitrag zu etw. leisten",
+        "chunkTranslation": "внести существенный вклад во что-то"
       },
       "tags": [
         "noji",
@@ -74,7 +76,11 @@
         "praeteritum": "reichte ein",
         "perfekt": "hat eingereicht",
         "example": "Ich muss den Antrag beim Jobcenter bis Freitag einreichen.",
-        "exampleTranslation": "Мне нужно подать заявление в Jobcenter до пятницы."
+        "exampleTranslation": "Мне нужно подать заявление в Jobcenter до пятницы.",
+        "chunk": "einen Antrag einreichen",
+        "chunkTranslation": "подать заявление",
+        "note": "auch: einen Antrag stellen",
+        "hint": "отдать документы в ведомство"
       },
       "tags": [
         "noji",
@@ -232,9 +238,11 @@
         "translation": "портить",
         "praeteritum": "verdarb",
         "perfekt": "hat verdorben",
-        "example": "Der Bug kurz vor dem Release hat mir das ganze Wochenende verdorben.",
-        "exampleTranslation": "Баг прямо перед релизом испортил мне все выходные.",
-        "note": "du verdirbst; портиться (о еде) — ist verdorben"
+        "example": "Der Bug kurz vor dem Release hat mir echt die Laune verdorben.",
+        "exampleTranslation": "Баг прямо перед релизом мне здорово испортил настроение.",
+        "note": "du verdirbst; портиться (о еде) — ist verdorben",
+        "chunk": "jdm. die Laune verderben",
+        "chunkTranslation": "испортить кому-то настроение"
       },
       "tags": [
         "noji",
@@ -263,9 +271,12 @@
         "translation": "собирать (данные)",
         "praeteritum": "erhob",
         "perfekt": "hat erhoben",
-        "example": "Wir dürfen Nutzerdaten nur DSGVO-konform erheben.",
-        "exampleTranslation": "Мы можем собирать данные пользователей только в соответствии с DSGVO.",
-        "hint": "данные, статистику"
+        "example": "Wir dürfen personenbezogene Daten nur DSGVO-konform erheben.",
+        "exampleTranslation": "Мы можем собирать персональные данные только в соответствии с DSGVO.",
+        "hint": "данные — официально, по закону",
+        "chunk": "Daten erheben",
+        "chunkTranslation": "собирать данные",
+        "note": "разг.: Daten sammeln"
       },
       "tags": [
         "noji",
@@ -298,7 +309,9 @@
         "exampleTranslation": "Тимлид выдвинул возражения против новой архитектуры.",
         "hint": "возражения, требования",
         "register": "formell",
-        "note": "устно: Einwände haben / äußern"
+        "note": "устно: Einwände haben / äußern",
+        "chunk": "Einwände gegen etw. erheben",
+        "chunkTranslation": "выдвигать возражения против чего-то"
       },
       "tags": [
         "noji",
@@ -346,7 +359,10 @@
         "example": "Er kann sehr gut mit Kritik im Code-Review umgehen.",
         "exampleTranslation": "Он очень хорошо справляется с критикой на код-ревью.",
         "rektion": "mit + Dat.",
-        "note": "ударение на UM-; ≠ umgéhen (обходить)"
+        "note": "ударение на UM-; ≠ umgéhen (обходить)",
+        "chunk": "gut mit etw. (Dat.) umgehen können",
+        "chunkTranslation": "хорошо справляться с чем-то",
+        "hint": "с критикой, стрессом, людьми"
       },
       "tags": [
         "noji",
@@ -375,9 +391,11 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "провал, неудача",
-        "example": "Aus dem Scheitern der ersten Strategie haben wir viel gelernt.",
-        "exampleTranslation": "Провал первой стратегии многому нас научил.",
-        "hint": "сущ. от глагола «провалиться»"
+        "example": "Ohne klare Anforderungen ist das Projekt von Anfang an zum Scheitern verurteilt.",
+        "exampleTranslation": "Без чётких требований проект с самого начала обречён на провал.",
+        "hint": "сущ. от глагола «провалиться»",
+        "chunk": "zum Scheitern verurteilt sein",
+        "chunkTranslation": "быть обречённым на провал"
       },
       "tags": [
         "noji",
@@ -408,7 +426,9 @@
         "perfekt": "ist gescheitert",
         "example": "Das Projekt ist an schlechter Planung gescheitert.",
         "exampleTranslation": "Проект провалился из-за плохого планирования.",
-        "rektion": "an + Dat."
+        "rektion": "an + Dat.",
+        "chunk": "an etw. (Dat.) scheitern",
+        "chunkTranslation": "провалиться из-за чего-то"
       },
       "tags": [
         "noji",
@@ -467,9 +487,12 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "порядок действий, образ действий",
-        "example": "Lass uns das Vorgehen beim Refactoring im Daily abstimmen.",
-        "exampleTranslation": "Давай согласуем порядок действий при рефакторинге на дейли.",
-        "hint": "как именно действуем"
+        "example": "Lass uns im Daily das weitere Vorgehen beim Refactoring abstimmen.",
+        "exampleTranslation": "Давай на дейли согласуем дальнейшие действия по рефакторингу.",
+        "hint": "как именно действуем",
+        "chunk": "das weitere Vorgehen abstimmen",
+        "chunkTranslation": "согласовать дальнейшие действия",
+        "note": "auch: das weitere Vorgehen besprechen"
       },
       "tags": [
         "noji",
@@ -716,8 +739,11 @@
         "plural": "die Ursachen",
         "pos": "noun",
         "translation": "причина",
-        "example": "Wir müssen die Ursache beheben, nicht nur die Symptome.",
-        "exampleTranslation": "Нам нужно устранить причину, а не только симптомы."
+        "example": "Hast du die Ursache für den Absturz in Safari schon gefunden?",
+        "exampleTranslation": "Ты уже нашёл причину падения в Safari?",
+        "chunk": "die Ursache für etw. (Akk.) finden",
+        "chunkTranslation": "найти причину чего-то",
+        "note": "finden: fand, hat gefunden"
       },
       "tags": [
         "noji",
@@ -766,8 +792,10 @@
         "praeteritum": "stellte dar",
         "perfekt": "hat dargestellt",
         "example": "Die fehlenden Tests stellen ein großes Risiko dar.",
-        "exampleTranslation": "Отсутствие тестов представляет собой большой риск.",
-        "hint": "риск, проблему"
+        "exampleTranslation": "Отсутствие тестов представляет большой риск.",
+        "hint": "риск, проблему",
+        "chunk": "ein Risiko darstellen",
+        "chunkTranslation": "представлять риск"
       },
       "tags": [
         "noji",
@@ -800,7 +828,9 @@
         "translation": "впритык",
         "example": "Bis Freitag wird es knapp, realistisch ist Montagmittag.",
         "exampleTranslation": "К пятнице будет впритык, реально — к обеду понедельника.",
-        "hint": "по времени"
+        "hint": "по времени",
+        "chunk": "es wird knapp",
+        "chunkTranslation": "будет впритык"
       },
       "tags": [
         "noji",
@@ -817,10 +847,12 @@
         "translation": "восприниматься (кем-то)",
         "praeteritum": "kam an",
         "perfekt": "ist angekommen",
-        "example": "Wie kommen meine Review-Kommentare bei dir an?",
-        "exampleTranslation": "Как ты воспринимаешь мои комментарии на ревью?",
+        "example": "Dein Vorschlag mit dem Dark Mode ist beim Kunden gut angekommen.",
+        "exampleTranslation": "Заказчику понравилось твоё предложение с тёмной темой.",
         "rektion": "bei + Dat.",
-        "hint": "о словах, идее"
+        "hint": "о словах, идее",
+        "chunk": "gut bei jdm. ankommen",
+        "chunkTranslation": "найти отклик у кого-то, понравиться"
       },
       "tags": [
         "noji",
@@ -837,9 +869,11 @@
         "plural": "die Aufwände",
         "pos": "noun",
         "translation": "трудозатраты, усилия",
-        "example": "Der Aufwand für das Refactoring war höher als geplant.",
-        "exampleTranslation": "Трудозатраты на рефакторинг оказались выше запланированных.",
-        "note": "Pl. в основном в деловой речи"
+        "example": "Bevor wir zusagen, sollten wir den Aufwand für die Migration schätzen.",
+        "exampleTranslation": "Прежде чем соглашаться, нам стоит оценить трудозатраты на миграцию.",
+        "note": "Pl. в основном в деловой речи; auch: den Aufwand abschätzen; der Aufwand lohnt sich — оно того стоит",
+        "chunk": "den Aufwand schätzen",
+        "chunkTranslation": "оценить трудозатраты"
       },
       "tags": [
         "noji",
@@ -922,9 +956,11 @@
         "lemma": "grob",
         "pos": "adj",
         "translation": "приблизительный, грубый",
-        "example": "Kannst du mir eine grobe Schätzung für den Aufwand geben?",
-        "exampleTranslation": "Можешь дать мне приблизительную оценку трудозатрат?",
-        "hint": "об оценке"
+        "example": "Kannst du eine grobe Schätzung für den Aufwand abgeben?",
+        "exampleTranslation": "Можешь дать приблизительную оценку трудозатрат?",
+        "hint": "об оценке",
+        "chunk": "eine grobe Schätzung abgeben",
+        "chunkTranslation": "дать приблизительную оценку"
       },
       "tags": [
         "noji",
@@ -970,7 +1006,9 @@
         "praeteritum": "lockerte auf",
         "perfekt": "hat aufgelockert",
         "example": "Ein kleiner Witz im Daily lockert die Stimmung auf.",
-        "exampleTranslation": "Небольшая шутка на дейли разряжает обстановку."
+        "exampleTranslation": "Небольшая шутка на дейли разряжает обстановку.",
+        "chunk": "die Stimmung auflockern",
+        "chunkTranslation": "разрядить обстановку"
       },
       "tags": [
         "noji",
@@ -1031,7 +1069,10 @@
         "perfekt": "ist eingesprungen",
         "example": "Kannst du morgen im Meeting für mich einspringen?",
         "exampleTranslation": "Можешь завтра подменить меня на встрече?",
-        "rektion": "für + Akk."
+        "rektion": "für + Akk.",
+        "chunk": "für jdn. einspringen",
+        "chunkTranslation": "подменить кого-то",
+        "note": "sprang ein, ist eingesprungen"
       },
       "tags": [
         "noji",
@@ -1089,10 +1130,12 @@
         "translation": "подлежать, подчиняться (правилам)",
         "praeteritum": "unterlag",
         "perfekt": "hat unterlegen",
-        "example": "Gesundheitsdaten unterliegen strengen Datenschutzregeln.",
-        "exampleTranslation": "На медицинские данные распространяются строгие правила защиты персональных данных.",
+        "example": "Gesundheitsdaten unterliegen in Deutschland besonders strengen Regeln.",
+        "exampleTranslation": "Медицинские данные в Германии подпадают под особенно строгие правила.",
         "rektion": "+ Dat.",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "strengen Regeln unterliegen",
+        "chunkTranslation": "подпадать под строгие правила"
       },
       "tags": [
         "noji",
@@ -1153,7 +1196,9 @@
         "perfekt": "hat gestaltet",
         "example": "Wir müssen die Benutzeroberfläche übersichtlicher gestalten.",
         "exampleTranslation": "Нам нужно сделать интерфейс более понятным.",
-        "hint": "интерфейс, процесс — сделать каким-то"
+        "hint": "интерфейс, процесс — сделать каким-то",
+        "chunk": "etw. übersichtlich gestalten",
+        "chunkTranslation": "сделать что-то наглядным, понятным"
       },
       "tags": [
         "noji",
@@ -1184,7 +1229,9 @@
         "translation": "выход на работу",
         "example": "Die Arbeitsaufnahme muss dem Jobcenter sofort gemeldet werden.",
         "exampleTranslation": "О выходе на работу нужно сразу сообщить в Jobcenter.",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "die Arbeitsaufnahme melden",
+        "chunkTranslation": "сообщить о выходе на работу"
       },
       "tags": [
         "noji",
@@ -1245,7 +1292,9 @@
         "pos": "noun",
         "translation": "единообразие",
         "example": "Ein Design-System sorgt für Einheitlichkeit in der Benutzeroberfläche.",
-        "exampleTranslation": "Дизайн-система обеспечивает единообразие интерфейса."
+        "exampleTranslation": "Дизайн-система обеспечивает единообразие интерфейса.",
+        "chunk": "für Einheitlichkeit sorgen",
+        "chunkTranslation": "обеспечивать единообразие"
       },
       "tags": [
         "noji",

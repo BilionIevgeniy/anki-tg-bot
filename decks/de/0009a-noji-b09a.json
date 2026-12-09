@@ -53,9 +53,12 @@
         "pos": "noun",
         "translation": "положение, предписание",
         "hint": "закона, договора",
-        "example": "Laut den Bestimmungen der DSGVO dürfen wir diese Daten nicht ohne Einwilligung speichern.",
-        "exampleTranslation": "Согласно положениям DSGVO мы не имеем права хранить эти данные без согласия.",
-        "register": "formell"
+        "example": "Wer Nutzerdaten ohne Einwilligung speichert, verstößt gegen die Bestimmungen der DSGVO.",
+        "exampleTranslation": "Кто хранит данные пользователей без согласия, нарушает положения DSGVO.",
+        "register": "formell",
+        "chunk": "gegen die Bestimmungen verstoßen",
+        "chunkTranslation": "нарушать положения (закона, договора)",
+        "note": "verstoßen: verstieß, hat verstoßen"
       },
       "tags": [
         "noji",
@@ -145,7 +148,8 @@
         "hint": "быть частью работы",
         "rektion": "an + Dat.",
         "example": "An der Migration auf React 19 waren drei Teams beteiligt.",
-        "exampleTranslation": "В миграции на React 19 участвовали три команды."
+        "exampleTranslation": "В миграции на React 19 участвовали три команды.",
+        "note": "an etw. (Dat.) beteiligt sein"
       },
       "tags": [
         "noji",
@@ -165,7 +169,9 @@
         "perfekt": "hat betrachtet",
         "example": "Lass uns das Problem mal aus Sicht des Nutzers betrachten.",
         "exampleTranslation": "Давай рассмотрим проблему с точки зрения пользователя.",
-        "note": "etw. als … betrachten — считать чем-л."
+        "note": "etw. als … betrachten — считать чем-л.",
+        "chunk": "etw. aus jds. Sicht betrachten",
+        "chunkTranslation": "рассматривать что-то с чьей-то точки зрения"
       },
       "tags": [
         "noji",
@@ -222,7 +228,9 @@
         "praeteritum": "betreute",
         "perfekt": "hat betreut",
         "example": "Seit einem Jahr betreue ich diesen Microservice eigenverantwortlich.",
-        "exampleTranslation": "Уже год я самостоятельно сопровождаю этот микросервис."
+        "exampleTranslation": "Уже год я самостоятельно сопровождаю этот микросервис.",
+        "chunk": "etw. eigenverantwortlich betreuen",
+        "chunkTranslation": "самостоятельно вести (проект, сервис)"
       },
       "tags": [
         "noji",
@@ -277,10 +285,12 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "работа, эксплуатация",
-        "hint": "in Betrieb — о технике",
-        "example": "Der neue Server ist seit Montag in Betrieb.",
-        "exampleTranslation": "Новый сервер работает с понедельника.",
-        "note": "in Betrieb nehmen — вводить в эксплуатацию; außer Betrieb — не работает"
+        "hint": "о технике, системе",
+        "example": "Der neue Server wurde am Montag in Betrieb genommen.",
+        "exampleTranslation": "Новый сервер ввели в эксплуатацию в понедельник.",
+        "note": "nehmen: nahm, hat genommen; in Betrieb sein — работать; außer Betrieb — не работает",
+        "chunk": "etw. in Betrieb nehmen",
+        "chunkTranslation": "ввести что-то в эксплуатацию"
       },
       "tags": [
         "noji",
@@ -297,7 +307,9 @@
         "translation": "затронутый, пострадавший",
         "rektion": "von + Dat.",
         "example": "Von dem Ausfall waren alle Nutzer in Europa betroffen.",
-        "exampleTranslation": "Сбой затронул всех пользователей в Европе."
+        "exampleTranslation": "Сбой затронул всех пользователей в Европе.",
+        "chunk": "von etw. (Dat.) betroffen sein",
+        "chunkTranslation": "быть затронутым чем-то, пострадать от чего-то"
       },
       "tags": [
         "noji",
@@ -353,9 +365,11 @@
         "rektion": "auf / um + Akk.",
         "praeteritum": "bewarb sich",
         "perfekt": "hat sich beworben",
-        "note": "du bewirbst dich; um — чуть формальнее",
+        "note": "du bewirbst dich; auch: sich um eine Stelle bewerben (чуть формальнее)",
         "example": "Ich habe mich auf die Stelle als Frontend-Entwickler in Köln beworben.",
-        "exampleTranslation": "Я подался на вакансию фронтенд-разработчика в Кёльне."
+        "exampleTranslation": "Я подался на вакансию фронтенд-разработчика в Кёльне.",
+        "chunk": "sich auf eine Stelle bewerben",
+        "chunkTranslation": "подаваться на вакансию"
       },
       "tags": [
         "noji",
@@ -376,7 +390,9 @@
         "perfekt": "hat sich beworben",
         "note": "du bewirbst dich",
         "example": "Ich bewerbe mich gerade bei mehreren IT-Firmen in Bonn.",
-        "exampleTranslation": "Я сейчас подаюсь в несколько IT-фирм в Бонне."
+        "exampleTranslation": "Я сейчас подаюсь в несколько IT-фирм в Бонне.",
+        "chunk": "sich bei einer Firma bewerben",
+        "chunkTranslation": "подаваться в фирму"
       },
       "tags": [
         "noji",
@@ -435,7 +451,10 @@
         "perfekt": "hat bewilligt",
         "register": "formell",
         "example": "Das Jobcenter hat meinen Antrag auf Weiterbildung bewilligt.",
-        "exampleTranslation": "Jobcenter одобрил моё заявление на повышение квалификации."
+        "exampleTranslation": "Jobcenter одобрил моё заявление на повышение квалификации.",
+        "chunk": "einen Antrag bewilligen",
+        "chunkTranslation": "одобрить заявление",
+        "note": "auch: einen Antrag genehmigen"
       },
       "tags": [
         "noji",
@@ -470,7 +489,8 @@
         "translation": "осознавать, отдавать себе отчёт",
         "rektion": "+ Gen.",
         "example": "Wir sind uns der Risiken eines Deployments am Freitag bewusst.",
-        "exampleTranslation": "Мы осознаём риски деплоя в пятницу."
+        "exampleTranslation": "Мы осознаём риски деплоя в пятницу.",
+        "note": "etw. (Gen.) bewusst sein: sich der Risiken bewusst sein"
       },
       "tags": [
         "noji",
@@ -508,7 +528,8 @@
         "perfekt": "hat bezeichnet",
         "example": "Ich würde mich als sehr lernbereit bezeichnen.",
         "exampleTranslation": "Я бы назвал себя очень открытым к обучению.",
-        "note": "etw. als … bezeichnen — называть чем-л."
+        "chunk": "jdn. als … bezeichnen",
+        "chunkTranslation": "называть кого-то кем-то"
       },
       "tags": [
         "noji",
@@ -547,7 +568,9 @@
         "perfekt": "hat bezogen",
         "example": "Wer Bürgergeld bezieht, muss jede Änderung sofort dem Jobcenter melden.",
         "exampleTranslation": "Кто получает Bürgergeld, должен сразу сообщать в Jobcenter о любых изменениях.",
-        "note": "eine Wohnung beziehen — въезжать в квартиру"
+        "note": "auch: Arbeitslosengeld / Leistungen beziehen; eine Wohnung beziehen — въезжать в квартиру",
+        "chunk": "Bürgergeld beziehen",
+        "chunkTranslation": "получать Bürgergeld (пособие)"
       },
       "tags": [
         "noji",
@@ -586,7 +609,9 @@
         "praeteritum": "bezog sich",
         "perfekt": "hat sich bezogen",
         "example": "Meine Frage bezieht sich auf das Ticket von gestern.",
-        "exampleTranslation": "Мой вопрос относится к вчерашнему тикету."
+        "exampleTranslation": "Мой вопрос относится к вчерашнему тикету.",
+        "chunk": "sich auf etw. (Akk.) beziehen",
+        "chunkTranslation": "относиться к чему-то, ссылаться на что-то"
       },
       "tags": [
         "noji",
@@ -622,7 +647,7 @@
         "rektion": "auf + Akk.",
         "praeteritum": "nahm Bezug",
         "perfekt": "hat Bezug genommen",
-        "note": "du nimmst Bezug",
+        "note": "du nimmst Bezug; auf etw. (Akk.) Bezug nehmen",
         "register": "formell",
         "example": "In seiner Antwort nahm das Finanzamt Bezug auf meinen Einspruch vom März.",
         "exampleTranslation": "В своём ответе налоговая сослалась на моё возражение от марта."
@@ -643,9 +668,11 @@
         "pos": "noun",
         "translation": "связь, отношение (к чему-л.)",
         "rektion": "zu + Dat.",
-        "example": "Mir fehlt bei dieser Schulung der Bezug zur Praxis.",
-        "exampleTranslation": "Мне в этом обучении не хватает связи с практикой.",
-        "note": "Pl. die Bezüge также значит «доходы, выплаты» (formell)"
+        "example": "Die Schulung hat leider kaum Bezug zur Praxis.",
+        "exampleTranslation": "К сожалению, обучение почти никак не связано с практикой.",
+        "note": "Pl. die Bezüge также значит «доходы, выплаты» (formell)",
+        "chunk": "Bezug zu etw. (Dat.) haben",
+        "chunkTranslation": "иметь отношение к чему-то, быть связанным"
       },
       "tags": [
         "noji",

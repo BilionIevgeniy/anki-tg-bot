@@ -36,7 +36,9 @@
         "perfekt": "hat gemindert",
         "example": "Wegen des Schimmels im Bad durften wir die Miete um zehn Prozent mindern.",
         "exampleTranslation": "Из-за плесени в ванной нам разрешили снизить арендную плату на десять процентов.",
-        "note": "die Mietminderung — снижение аренды из-за дефектов квартиры"
+        "note": "die Mietminderung — снижение аренды из-за дефектов квартиры",
+        "chunk": "die Miete mindern",
+        "chunkTranslation": "снизить арендную плату (из-за дефектов)"
       },
       "tags": [
         "noji",
@@ -74,9 +76,11 @@
         "hint": "из плана, списка",
         "praeteritum": "strich",
         "perfekt": "hat gestrichen",
-        "example": "Wegen der Deadline mussten wir zwei Features aus dem Sprint streichen.",
-        "exampleTranslation": "Из-за дедлайна нам пришлось вычеркнуть из спринта две фичи.",
-        "note": "auch: die Wand streichen — красить стену"
+        "example": "Wegen der Deadline mussten wir zwei Features ersatzlos aus dem Sprint streichen.",
+        "exampleTranslation": "Из-за дедлайна нам пришлось убрать из спринта две фичи без всякой замены.",
+        "note": "auch: die Wand streichen — красить стену",
+        "chunk": "etw. ersatzlos streichen",
+        "chunkTranslation": "убрать без замены"
       },
       "tags": [
         "noji",
@@ -95,9 +99,11 @@
         "perfekt": "hat sich vorbehalten",
         "rektion": "sich (Dat.) + Akk.",
         "register": "formell",
-        "example": "Der Vermieter behält sich vor, die Nebenkostenvorauszahlung jährlich anzupassen.",
+        "example": "Der Vermieter behält sich das Recht vor, die Nebenkostenvorauszahlung jährlich anzupassen.",
         "exampleTranslation": "Арендодатель оставляет за собой право ежегодно корректировать предоплату коммунальных расходов.",
-        "note": "du behältst dir vor; Änderungen vorbehalten — возможны изменения"
+        "note": "du behältst dir vor; Änderungen vorbehalten — возможны изменения",
+        "chunk": "sich (Dat.) das Recht vorbehalten",
+        "chunkTranslation": "оставлять за собой право"
       },
       "tags": [
         "noji",
@@ -116,9 +122,11 @@
         "praeteritum": "nahm sich vor",
         "perfekt": "hat sich vorgenommen",
         "rektion": "sich (Dat.) + Akk.",
-        "example": "Für diesen Sprint habe ich mir vorgenommen, alle alten Tests zu reparieren.",
-        "exampleTranslation": "На этот спринт я наметил себе починить все старые тесты.",
-        "note": "du nimmst dir vor"
+        "example": "Für diesen Sprint habe ich mir zu viel vorgenommen, die alten Tests schaffe ich nicht mehr.",
+        "exampleTranslation": "На этот спринт я взял на себя слишком много: старые тесты уже не успею.",
+        "note": "du nimmst dir vor",
+        "chunk": "sich (Dat.) zu viel vornehmen",
+        "chunkTranslation": "взять на себя слишком много"
       },
       "tags": [
         "noji",
@@ -283,7 +291,9 @@
         "perfekt": "hat gefasst",
         "example": "Ich kann es nicht fassen, dass der Kunde das Feature schon wieder ändern will.",
         "exampleTranslation": "Не могу поверить, что заказчик снова хочет поменять эту фичу.",
-        "note": "auch: greifen, packen — хватать; einen Entschluss fassen — принять решение"
+        "note": "auch: greifen, packen — хватать; einen Entschluss fassen — принять решение",
+        "chunk": "etw. nicht fassen können",
+        "chunkTranslation": "не мочь поверить (в голове не укладывается)"
       },
       "tags": [
         "noji",
@@ -301,9 +311,11 @@
         "pos": "noun",
         "translation": "вывод, итог",
         "hint": "итоговая оценка в конце",
-        "example": "Mein Fazit nach dem Sprint: Wir haben uns zu viel vorgenommen.",
-        "exampleTranslation": "Мой вывод по итогам спринта: мы взяли на себя слишком много.",
-        "note": "ein Fazit ziehen — подвести итог"
+        "example": "Nach dem Sprint haben wir ein ehrliches Fazit gezogen: Wir hatten uns zu viel vorgenommen.",
+        "exampleTranslation": "После спринта мы честно подвели итог: мы взяли на себя слишком много.",
+        "note": "ziehen: zog, hat gezogen",
+        "chunk": "ein Fazit ziehen",
+        "chunkTranslation": "подвести итог"
       },
       "tags": [
         "noji",
@@ -321,8 +333,11 @@
         "pos": "noun",
         "translation": "адаптация, доработка",
         "rektion": "an + Akk.",
-        "example": "Die Anpassung an die neue API hat länger gedauert als geplant.",
-        "exampleTranslation": "Адаптация к новому API заняла больше времени, чем планировалось."
+        "example": "Für die neue API müssen wir noch einige Anpassungen im Frontend vornehmen.",
+        "exampleTranslation": "Под новый API нам ещё нужно внести несколько доработок во фронтенд.",
+        "chunk": "Anpassungen vornehmen",
+        "chunkTranslation": "вносить доработки, изменения",
+        "note": "vornehmen: nahm vor, hat vorgenommen; die Anpassung an etw. (Akk.) — адаптация к чему-то"
       },
       "tags": [
         "noji",
@@ -373,8 +388,10 @@
         "praeteritum": "feilte",
         "perfekt": "hat gefeilt",
         "rektion": "an + Dat.",
-        "example": "Wir feilen noch an den Animationen, bevor das Feature live geht.",
-        "exampleTranslation": "Мы ещё шлифуем анимации, прежде чем фича выйдет в прод."
+        "example": "Wir feilen noch an den Details der Animationen, bevor das Feature live geht.",
+        "exampleTranslation": "Мы ещё шлифуем детали анимаций, прежде чем фича выйдет в прод.",
+        "chunk": "an den Details feilen",
+        "chunkTranslation": "шлифовать детали"
       },
       "tags": [
         "noji",
@@ -465,8 +482,11 @@
         "plural": "die Fertigstellungen",
         "pos": "noun",
         "translation": "завершение (работы)",
-        "example": "Die Fertigstellung des MVPs verzögert sich um zwei Wochen.",
-        "exampleTranslation": "Завершение MVP откладывается на две недели."
+        "example": "Das MVP steht kurz vor der Fertigstellung, es fehlen nur noch die Tests.",
+        "exampleTranslation": "MVP почти готов, не хватает только тестов.",
+        "chunk": "kurz vor der Fertigstellung stehen",
+        "chunkTranslation": "быть на финишной прямой, почти готовым",
+        "note": "stehen: stand, hat gestanden"
       },
       "tags": [
         "noji",
@@ -538,8 +558,10 @@
         "praeteritum": "hielt fest",
         "perfekt": "hat festgehalten",
         "note": "du hältst fest; sich an etw. festhalten — держаться за что-то",
-        "example": "Können wir kurz festhalten, wer das Ticket übernimmt?",
-        "exampleTranslation": "Можем коротко зафиксировать, кто берёт этот тикет?"
+        "example": "Können wir kurz schriftlich festhalten, wer das Ticket übernimmt?",
+        "exampleTranslation": "Можем коротко письменно зафиксировать, кто берёт этот тикет?",
+        "chunk": "etw. schriftlich festhalten",
+        "chunkTranslation": "зафиксировать письменно"
       },
       "tags": [
         "noji",
@@ -557,8 +579,10 @@
         "hint": "сроки, правила — договориться о них",
         "praeteritum": "legte fest",
         "perfekt": "hat festgelegt",
-        "example": "Lass uns gleich festlegen, wann genau das Release stattfindet.",
-        "exampleTranslation": "Давай сразу определим, когда именно будет релиз."
+        "example": "Lass uns gleich einen Termin für das Release festlegen.",
+        "exampleTranslation": "Давай сразу назначим дату релиза.",
+        "chunk": "einen Termin festlegen",
+        "chunkTranslation": "назначить дату, срок"
       },
       "tags": [
         "noji",
@@ -723,7 +747,9 @@
         "perfekt": "hat eingebürgert",
         "example": "Nach fünf Jahren in Deutschland möchte ich mich einbürgern lassen.",
         "exampleTranslation": "Через пять лет жизни в Германии я хочу получить гражданство.",
-        "note": "sich einbürgern lassen — получить гражданство; die Einbürgerung"
+        "note": "die Einbürgerung — натурализация",
+        "chunk": "sich einbürgern lassen",
+        "chunkTranslation": "получить гражданство (натурализоваться)"
       },
       "tags": [
         "noji",
@@ -778,8 +804,11 @@
         "pos": "noun",
         "translation": "бегство, побег",
         "rektion": "vor + Dat.",
-        "example": "Die Flucht vor dem Problem bringt nichts, wir müssen den Bug jetzt fixen.",
-        "exampleTranslation": "Бегство от проблемы ничего не даст, нам нужно исправить баг сейчас."
+        "example": "Als die Diskussion über Überstunden losging, haben die Werkstudenten schnell die Flucht ergriffen.",
+        "exampleTranslation": "Когда началось обсуждение переработок, студенты-совместители быстро сбежали.",
+        "chunk": "die Flucht ergreifen",
+        "chunkTranslation": "обратиться в бегство, сбежать",
+        "note": "ergreifen: ergriff, hat ergriffen; die Flucht vor etw. (Dat.) — бегство от чего-то"
       },
       "tags": [
         "noji",
@@ -838,7 +867,9 @@
         "register": "formell",
         "note": "du fährst fort",
         "example": "Nach der Mittagspause fahren wir mit dem Workshop fort.",
-        "exampleTranslation": "После обеденного перерыва мы продолжим воркшоп."
+        "exampleTranslation": "После обеденного перерыва мы продолжим воркшоп.",
+        "chunk": "mit etw. (Dat.) fortfahren",
+        "chunkTranslation": "продолжить что-то"
       },
       "tags": [
         "noji",
@@ -873,8 +904,10 @@
         "translation": "вопрос (о чём-то)",
         "hint": "о том, что хотят узнать",
         "rektion": "nach + Dat.",
-        "example": "Im Interview kam auch die Frage nach meinen Gehaltsvorstellungen.",
-        "exampleTranslation": "На собеседовании прозвучал и вопрос о моих зарплатных ожиданиях."
+        "example": "Im Interview wurde mir auch die Frage nach meinen Gehaltsvorstellungen gestellt.",
+        "exampleTranslation": "На собеседовании мне задали и вопрос о моих зарплатных ожиданиях.",
+        "chunk": "eine Frage stellen",
+        "chunkTranslation": "задать вопрос"
       },
       "tags": [
         "noji",
@@ -892,8 +925,11 @@
         "pos": "noun",
         "translation": "одобрение, разрешение",
         "hint": "зелёный свет на релиз",
-        "example": "Ohne die fachliche Freigabe vom Product Owner dürfen wir nicht deployen.",
-        "exampleTranslation": "Без согласования по содержанию от продакт-оунера нам нельзя деплоить."
+        "example": "Erst wenn der Product Owner die fachliche Freigabe erteilt, dürfen wir deployen.",
+        "exampleTranslation": "Только когда продакт-оунер даст добро по содержанию, нам можно деплоить.",
+        "chunk": "die Freigabe erteilen",
+        "chunkTranslation": "дать добро, одобрить",
+        "note": "auch: die Freigabe geben"
       },
       "tags": [
         "noji",
@@ -949,8 +985,10 @@
         "pos": "adj",
         "translation": "в срок, с соблюдением срока",
         "register": "formell",
-        "example": "Ich habe die Unterlagen fristgemäß beim Jobcenter eingereicht.",
-        "exampleTranslation": "Я подал документы в Jobcenter в установленный срок."
+        "example": "Ich habe meinen Handyvertrag fristgemäß zum Jahresende gekündigt.",
+        "exampleTranslation": "Я расторг договор мобильной связи к концу года, соблюдя срок уведомления.",
+        "chunk": "fristgemäß kündigen",
+        "chunkTranslation": "расторгнуть с соблюдением срока"
       },
       "tags": [
         "noji",
@@ -1078,8 +1116,10 @@
         "pos": "noun",
         "translation": "поддержка, финансирование",
         "hint": "деньги от государства, фонда",
-        "example": "Für meine Weiterbildung habe ich eine Förderung über einen Bildungsgutschein bekommen.",
-        "exampleTranslation": "На моё обучение я получил финансирование по образовательному ваучеру."
+        "example": "Für meine Weiterbildung habe ich beim Jobcenter eine Förderung über einen Bildungsgutschein beantragt.",
+        "exampleTranslation": "На моё обучение я подал в Jobcenter заявку на финансирование по образовательному ваучеру.",
+        "chunk": "eine Förderung beantragen",
+        "chunkTranslation": "подать заявку на финансирование"
       },
       "tags": [
         "noji",
@@ -1099,7 +1139,9 @@
         "rektion": "+ Dat.",
         "example": "Am Ende musste sich das Team der Entscheidung des Managements fügen.",
         "exampleTranslation": "В итоге команде пришлось подчиниться решению руководства.",
-        "note": "fügen — соединять, вставлять; добавлять — hinzufügen"
+        "note": "fügen — соединять, вставлять; добавлять — hinzufügen",
+        "chunk": "sich einer Entscheidung fügen",
+        "chunkTranslation": "подчиниться решению"
       },
       "tags": [
         "noji",
@@ -1133,8 +1175,10 @@
         "lemma": "ganzheitlich",
         "pos": "adj",
         "translation": "целостный, комплексный",
-        "example": "Unsere Firma fördert die Gesundheit der Mitarbeitenden ganzheitlich – mit Yoga und Rückenkursen.",
-        "exampleTranslation": "Наша фирма комплексно заботится о здоровье сотрудников: йога, курсы для спины."
+        "example": "Bei der Barrierefreiheit verfolgen wir einen ganzheitlichen Ansatz, vom Design bis zum Code.",
+        "exampleTranslation": "В вопросе доступности мы придерживаемся комплексного подхода: от дизайна до кода.",
+        "chunk": "einen ganzheitlichen Ansatz verfolgen",
+        "chunkTranslation": "придерживаться комплексного подхода"
       },
       "tags": [
         "noji",
@@ -1152,9 +1196,11 @@
         "pos": "noun",
         "translation": "мысль",
         "hint": "то, о чём думаешь",
-        "example": "Der Gedanke, alles auf Microservices umzustellen, macht mir Sorgen.",
-        "exampleTranslation": "Мысль перевести всё на микросервисы меня беспокоит.",
-        "note": "n-Deklination: des Gedankens, dem/den Gedanken"
+        "example": "Ich mache mir Gedanken über die Umstellung auf Microservices.",
+        "exampleTranslation": "Я переживаю из-за перехода на микросервисы.",
+        "note": "n-Deklination: des Gedankens, dem/den Gedanken",
+        "chunk": "sich (Dat.) Gedanken über etw. (Akk.) machen",
+        "chunkTranslation": "задумываться, беспокоиться о чём-то"
       },
       "tags": [
         "noji",
@@ -1175,7 +1221,9 @@
         "register": "formell",
         "example": "Am Volkstrauertag gedenkt man in Deutschland der Opfer von Krieg und Gewalt.",
         "exampleTranslation": "В День народной скорби в Германии чтят память жертв войны и насилия.",
-        "note": "auch: gedenken, etw. zu tun — намереваться (formell)"
+        "note": "auch: gedenken, etw. zu tun — намереваться (formell)",
+        "chunk": "der Opfer (Gen.) gedenken",
+        "chunkTranslation": "чтить память жертв"
       },
       "tags": [
         "noji",
@@ -1315,7 +1363,9 @@
         "pos": "adj",
         "translation": "данный, сложившийся",
         "example": "Unter den gegebenen Umständen schaffen wir das Release diese Woche nicht.",
-        "exampleTranslation": "При сложившихся обстоятельствах мы не успеем выпустить релиз на этой неделе."
+        "exampleTranslation": "При сложившихся обстоятельствах мы не успеем выпустить релиз на этой неделе.",
+        "chunk": "unter den gegebenen Umständen",
+        "chunkTranslation": "при сложившихся обстоятельствах"
       },
       "tags": [
         "noji",
@@ -1406,7 +1456,9 @@
         "pos": "noun",
         "translation": "встречный вопрос",
         "example": "Ein guter Prompt bringt die KI dazu, erst eine Gegenfrage zu stellen.",
-        "exampleTranslation": "Хороший промпт заставляет ИИ сначала задать встречный вопрос."
+        "exampleTranslation": "Хороший промпт заставляет ИИ сначала задать встречный вопрос.",
+        "chunk": "eine Gegenfrage stellen",
+        "chunkTranslation": "задать встречный вопрос"
       },
       "tags": [
         "noji",
@@ -1497,7 +1549,9 @@
         "translation": "спокойный, невозмутимый",
         "example": "Auch als die Produktion ausfiel, blieb unser Teamlead völlig gelassen.",
         "exampleTranslation": "Даже когда упал прод, наш тимлид оставался совершенно невозмутимым.",
-        "note": "Komparativ: gelassener"
+        "note": "Komparativ: gelassener; bleiben: blieb, ist geblieben",
+        "chunk": "gelassen bleiben",
+        "chunkTranslation": "оставаться невозмутимым"
       },
       "tags": [
         "noji",
@@ -1585,8 +1639,10 @@
         "hint": "официально, начальство или ведомство",
         "praeteritum": "genehmigte",
         "perfekt": "hat genehmigt",
-        "example": "Mein Chef hat meinen Urlaub im August schon genehmigt.",
-        "exampleTranslation": "Мой начальник уже одобрил мой отпуск в августе."
+        "example": "Das Jobcenter hat meinen Antrag auf Weiterbildung endlich genehmigt.",
+        "exampleTranslation": "Jobcenter наконец одобрил моё заявление на переобучение.",
+        "chunk": "einen Antrag genehmigen",
+        "chunkTranslation": "одобрить заявление"
       },
       "tags": [
         "noji",

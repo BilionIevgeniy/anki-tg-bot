@@ -33,9 +33,11 @@
         "translation": "выжидать, дождаться",
         "praeteritum": "wartete ab",
         "perfekt": "hat abgewartet",
-        "example": "Lass uns abwarten, bis die Testergebnisse vorliegen, bevor wir deployen.",
+        "example": "Lass uns die Testergebnisse abwarten, bevor wir deployen.",
         "exampleTranslation": "Давай дождёмся результатов тестов, прежде чем деплоить.",
-        "hint": "подождать, ничего не предпринимая"
+        "hint": "подождать, ничего не предпринимая",
+        "chunk": "etw. (Akk.) abwarten",
+        "chunkTranslation": "дождаться чего-то"
       },
       "tags": [
         "noji",
@@ -71,7 +73,9 @@
         "pos": "adj",
         "translation": "оборонительный; в штыки (реагировать)",
         "example": "Auf Kritik im Code-Review sollte man nicht gleich abwehrend reagieren.",
-        "exampleTranslation": "На критику в код-ревью не стоит сразу реагировать в штыки."
+        "exampleTranslation": "На критику в код-ревью не стоит сразу реагировать в штыки.",
+        "chunk": "abwehrend reagieren",
+        "chunkTranslation": "реагировать в штыки"
       },
       "tags": [
         "noji",
@@ -90,7 +94,9 @@
         "perfekt": "ist abgewichen",
         "example": "Die Ergebnisse der Lasttests weichen deutlich von unseren Erwartungen ab.",
         "exampleTranslation": "Результаты нагрузочных тестов заметно отличаются от наших ожиданий.",
-        "rektion": "von + Dat."
+        "rektion": "von + Dat.",
+        "chunk": "von etw. (Dat.) abweichen",
+        "chunkTranslation": "отличаться от чего-то, отклоняться от чего-то"
       },
       "tags": [
         "noji",
@@ -191,7 +197,9 @@
         "perfekt": "hat abgewogen",
         "example": "Bevor wir auf Next.js umsteigen, sollten wir Vor- und Nachteile gründlich abwägen.",
         "exampleTranslation": "Прежде чем переходить на Next.js, стоит тщательно взвесить плюсы и минусы.",
-        "note": "реже слабые формы: wägte ab, hat abgewägt"
+        "note": "реже слабые формы: wägte ab, hat abgewägt",
+        "chunk": "Vor- und Nachteile abwägen",
+        "chunkTranslation": "взвесить плюсы и минусы"
       },
       "tags": [
         "noji",
@@ -210,7 +218,9 @@
         "perfekt": "hat abgezielt",
         "example": "Das neue Onboarding zielt darauf ab, neue Entwickler schneller produktiv zu machen.",
         "exampleTranslation": "Новый онбординг нацелен на то, чтобы новые разработчики быстрее становились продуктивными.",
-        "rektion": "auf + Akk."
+        "rektion": "auf + Akk.",
+        "chunk": "auf etw. (Akk.) abzielen",
+        "chunkTranslation": "быть нацеленным на что-то"
       },
       "tags": [
         "noji",
@@ -262,8 +272,10 @@
         "plural": "die Agenden",
         "pos": "noun",
         "translation": "повестка (встречи)",
-        "example": "Die Agenda für den heutigen Call habe ich schon in die Kalendereinladung geschrieben.",
-        "exampleTranslation": "Повестку сегодняшнего созвона я уже вписал в приглашение в календаре."
+        "example": "Das Thema Code-Freeze steht heute ganz oben auf der Agenda.",
+        "exampleTranslation": "Тема код-фриза сегодня стоит первым пунктом повестки.",
+        "chunk": "auf der Agenda stehen",
+        "chunkTranslation": "стоять на повестке"
       },
       "tags": [
         "noji",
@@ -318,7 +330,9 @@
         "perfekt": "hat geahndet",
         "example": "Falschparken wird in Bonn konsequent mit einem Bußgeld geahndet.",
         "exampleTranslation": "Неправильная парковка в Бонне строго карается штрафом.",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "etw. mit einem Bußgeld ahnden",
+        "chunkTranslation": "наказывать что-то штрафом"
       },
       "tags": [
         "noji",
@@ -564,11 +578,13 @@
         "translation": "предлагать (дать, сделать)",
         "praeteritum": "bot an",
         "perfekt": "hat angeboten",
-        "example": "Der Teamleiter hat mir angeboten, das neue Projekt zu übernehmen.",
-        "exampleTranslation": "Тимлид предложил мне взять на себя новый проект.",
+        "example": "Am ersten Arbeitstag hat mir der Teamleiter gleich das Du angeboten.",
+        "exampleTranslation": "В первый же рабочий день тимлид предложил мне перейти на «ты».",
         "rektion": "jdm. (Dat.) etw. (Akk.)",
         "hint": "дать, сделать (не vorschlagen)",
-        "note": "не «anbieten an»: jemandem etwas anbieten"
+        "note": "не «anbieten an»: jemandem etwas anbieten",
+        "chunk": "jdm. das Du anbieten",
+        "chunkTranslation": "предложить кому-то перейти на «ты»"
       },
       "tags": [
         "noji",
@@ -585,10 +601,12 @@
         "translation": "подключать, интегрировать",
         "praeteritum": "band an",
         "perfekt": "hat angebunden",
-        "example": "Wir binden das Frontend über eine REST-API an das Backend an.",
-        "exampleTranslation": "Мы подключаем фронтенд к бэкенду через REST API.",
+        "example": "Morgen binden wir den Shop an die neue Payment-API an.",
+        "exampleTranslation": "Завтра подключаем магазин к новому платёжному API.",
         "rektion": "an + Akk.",
-        "hint": "систему к системе"
+        "hint": "систему к системе",
+        "chunk": "etw. an etw. (Akk.) anbinden",
+        "chunkTranslation": "подключить что-то к чему-то"
       },
       "tags": [
         "noji",
@@ -661,7 +679,9 @@
         "translation": "намёк",
         "example": "Im Meeting machte er nur eine vage Andeutung über mögliche Umstrukturierungen.",
         "exampleTranslation": "На встрече он лишь туманно намекнул на возможную реструктуризацию.",
-        "rektion": "über + Akk."
+        "rektion": "über + Akk.",
+        "chunk": "eine Andeutung machen",
+        "chunkTranslation": "намекнуть, сделать намёк"
       },
       "tags": [
         "noji",
@@ -681,7 +701,9 @@
         "example": "Mit seinen direkten Kommentaren im Code-Review eckt er oft bei Kollegen an.",
         "exampleTranslation": "Своими прямолинейными комментариями в код-ревью он часто задевает коллег.",
         "rektion": "bei + Dat.",
-        "register": "umgs"
+        "register": "umgs",
+        "chunk": "bei jdm. anecken",
+        "chunkTranslation": "задевать кого-то, вызывать недовольство"
       },
       "tags": [
         "noji",
@@ -753,8 +775,11 @@
         "pos": "noun",
         "translation": "признание, одобрение (заслуг)",
         "example": "Für den schnellen Hotfix am Wochenende bekam er viel Anerkennung vom Team.",
-        "exampleTranslation": "За быстрый хотфикс на выходных команда его очень хвалила.",
-        "hint": "похвала за работу"
+        "exampleTranslation": "За быстрый хотфикс на выходных он получил от команды много признания.",
+        "hint": "похвала за работу",
+        "chunk": "Anerkennung für etw. (Akk.) bekommen",
+        "chunkTranslation": "получить признание за что-то",
+        "note": "bekommen: bekam, hat bekommen"
       },
       "tags": [
         "noji",
@@ -771,11 +796,13 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "признание (диплома, квалификации)",
-        "example": "Die Anerkennung meines ukrainischen Diploms hat fast ein halbes Jahr gedauert.",
-        "exampleTranslation": "Признание моего украинского диплома заняло почти полгода.",
+        "example": "Die Anerkennung meines ukrainischen Diploms habe ich schon im März beantragt.",
+        "exampleTranslation": "Заявление на признание своего украинского диплома я подал ещё в марте.",
         "hint": "официальное",
         "rektion": "von + Dat.",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "die Anerkennung beantragen",
+        "chunkTranslation": "подать заявление на признание"
       },
       "tags": [
         "noji",
@@ -874,7 +901,9 @@
         "exampleTranslation": "Он постоянно хвастается своим новым игровым компьютером.",
         "note": "du gibst an",
         "rektion": "mit + Dat.",
-        "register": "umgs"
+        "register": "umgs",
+        "chunk": "mit etw. (Dat.) angeben",
+        "chunkTranslation": "хвастаться чем-то"
       },
       "tags": [
         "noji",
@@ -893,7 +922,9 @@
         "perfekt": "hat angegangen",
         "example": "Lass uns dieses Problem systematisch angehen.",
         "exampleTranslation": "Давай подойдём к этой проблеме системно.",
-        "note": "южн.-нем. тж. ist angegangen; «загораться (о свете)» — только ist angegangen; du gehst an"
+        "note": "южн.-нем. тж. ist angegangen; «загораться (о свете)» — только ist angegangen; du gehst an",
+        "chunk": "ein Problem angehen",
+        "chunkTranslation": "взяться за проблему, подойти к проблеме"
       },
       "tags": [
         "noji",
@@ -958,9 +989,12 @@
         "plural": "die Angelegenheiten",
         "pos": "noun",
         "translation": "дело, вопрос",
-        "example": "Das ist eine private Angelegenheit, die bespreche ich nicht im Team.",
-        "exampleTranslation": "Это личное дело, его я не обсуждаю в команде.",
-        "hint": "чьё-то дело (не Sache)"
+        "example": "Die Angelegenheit mit der Nebenkostenabrechnung kläre ich morgen mit dem Vermieter.",
+        "exampleTranslation": "Вопрос со счётом за коммунальные расходы я завтра улажу с арендодателем.",
+        "hint": "чьё-то дело (не Sache)",
+        "chunk": "eine Angelegenheit klären",
+        "chunkTranslation": "уладить дело, решить вопрос",
+        "note": "auch: eine Angelegenheit regeln"
       },
       "tags": [
         "noji",
@@ -1041,7 +1075,8 @@
         "example": "Ohne Auto ist man auf dem Land auf den Bus angewiesen.",
         "exampleTranslation": "Без машины в сельской местности ты зависишь от автобуса.",
         "rektion": "auf + Akk.",
-        "note": "angewiesen sein auf"
+        "chunk": "auf etw. (Akk.) angewiesen sein",
+        "chunkTranslation": "зависеть от чего-то, нуждаться в чём-то"
       },
       "tags": [
         "noji",
@@ -1060,7 +1095,9 @@
         "translation": "страх",
         "example": "Viele haben Angst vor dem ersten Vorstellungsgespräch auf Deutsch.",
         "exampleTranslation": "Многие боятся первого собеседования на немецком.",
-        "rektion": "vor + Dat."
+        "rektion": "vor + Dat.",
+        "chunk": "Angst vor etw. (Dat.) haben",
+        "chunkTranslation": "бояться чего-то"
       },
       "tags": [
         "noji",
@@ -1116,7 +1153,9 @@
         "perfekt": "hat sich angehört",
         "example": "Dein Vorschlag hört sich gut an, lass ihn uns im Daily besprechen.",
         "exampleTranslation": "Твоё предложение звучит хорошо, давай обсудим его на дейли.",
-        "note": "etw. (Akk.) anhören — выслушать что-то"
+        "note": "auch: gut klingen; etw. (Akk.) anhören — выслушать что-то",
+        "chunk": "sich gut anhören",
+        "chunkTranslation": "звучать хорошо (о предложении, идее)"
       },
       "tags": [
         "noji",
@@ -1133,8 +1172,11 @@
         "plural": "die Anknüpfungspunkte",
         "pos": "noun",
         "translation": "зацепка (для разговора), точка соприкосновения",
-        "example": "Seine Reise nach Japan war ein guter Anknüpfungspunkt für Smalltalk.",
-        "exampleTranslation": "Его поездка в Японию стала хорошей зацепкой для смолтока."
+        "example": "Seine Reise nach Japan bot einen guten Anknüpfungspunkt für Smalltalk.",
+        "exampleTranslation": "Его поездка в Японию дала хорошую зацепку для смолтока.",
+        "chunk": "einen Anknüpfungspunkt bieten",
+        "chunkTranslation": "дать зацепку (для разговора)",
+        "note": "bieten: bot, hat geboten"
       },
       "tags": [
         "noji",
@@ -1154,8 +1196,10 @@
         "example": "Es kommt darauf an, wie viel Zeit wir bis zum Release haben.",
         "exampleTranslation": "Это зависит от того, сколько времени у нас до релиза.",
         "rektion": "auf + Akk.",
-        "note": "только безлично: es kommt auf etw. an",
-        "hint": "es kommt … an"
+        "note": "только безлично",
+        "hint": "безлично: «всё зависит от…»",
+        "chunk": "es kommt auf etw. (Akk.) an",
+        "chunkTranslation": "это зависит от чего-то"
       },
       "tags": [
         "noji",
@@ -1190,9 +1234,12 @@
         "plural": "die Anlässe",
         "pos": "noun",
         "translation": "повод",
-        "example": "Ein erfolgreicher Release ist ein guter Anlass zum Feiern.",
-        "exampleTranslation": "Успешный релиз — хороший повод отпраздновать.",
-        "rektion": "zu + Dat. / für + Akk."
+        "example": "Die vielen Bugs nach dem Release geben Anlass zur Sorge.",
+        "exampleTranslation": "Множество багов после релиза даёт повод для беспокойства.",
+        "rektion": "zu + Dat. / für + Akk.",
+        "chunk": "Anlass zu etw. (Dat.) geben",
+        "chunkTranslation": "давать повод для чего-то",
+        "note": "geben: gab, hat gegeben"
       },
       "tags": [
         "noji",
@@ -1229,7 +1276,9 @@
         "translation": "просьба, вопрос (с которым обращаются)",
         "example": "Ich habe ein kurzes Anliegen: Könnten wir das Refactoring auf nächste Woche verschieben?",
         "exampleTranslation": "У меня небольшая просьба: можем перенести рефакторинг на следующую неделю?",
-        "hint": "с чем обращаешься (не Bitte)"
+        "hint": "с чем обращаешься (не Bitte)",
+        "chunk": "ein Anliegen haben",
+        "chunkTranslation": "иметь просьбу (к кому-то)"
       },
       "tags": [
         "noji",
@@ -1265,9 +1314,12 @@
         "plural": "die Annahmen",
         "pos": "noun",
         "translation": "предположение, допущение",
-        "example": "Unsere Annahme über die Performance des neuen Backends wurde durch Tests bestätigt.",
-        "exampleTranslation": "Наше предположение о производительности нового бэкенда подтвердилось тестами.",
-        "hint": "гипотеза"
+        "example": "Wir sind von der Annahme ausgegangen, dass die API immer ein Array zurückgibt.",
+        "exampleTranslation": "Мы исходили из предположения, что API всегда возвращает массив.",
+        "hint": "гипотеза",
+        "chunk": "von der Annahme ausgehen",
+        "chunkTranslation": "исходить из предположения",
+        "note": "ausgehen: ging aus, ist ausgegangen"
       },
       "tags": [
         "noji",
@@ -1343,7 +1395,9 @@
         "example": "Wir müssen das Layout an kleinere Bildschirme anpassen.",
         "exampleTranslation": "Нам нужно адаптировать вёрстку под маленькие экраны.",
         "rektion": "an + Akk.",
-        "note": "sich anpassen an — приспосабливаться к"
+        "note": "sich anpassen an — приспосабливаться к",
+        "chunk": "etw. an etw. (Akk.) anpassen",
+        "chunkTranslation": "подстраивать что-то под что-то"
       },
       "tags": [
         "noji",
@@ -1362,7 +1416,9 @@
         "perfekt": "hat angeregt",
         "example": "Die Retro hat eine gute Diskussion über unseren Workflow angeregt.",
         "exampleTranslation": "Ретро вызвало хорошую дискуссию о нашем рабочем процессе.",
-        "hint": "вызвать, подтолкнуть к"
+        "hint": "вызвать, подтолкнуть к",
+        "chunk": "eine Diskussion anregen",
+        "chunkTranslation": "дать толчок обсуждению"
       },
       "tags": [
         "noji",
@@ -1379,9 +1435,12 @@
         "plural": "die Anregungen",
         "pos": "noun",
         "translation": "идея, предложение, импульс",
-        "example": "Danke für die Anregung, ich schaue mir die Library mal an.",
-        "exampleTranslation": "Спасибо за идею, гляну на эту библиотеку.",
-        "hint": "пища для размышлений (не Vorschlag)"
+        "example": "Wir haben deine Anregung aus der Retro aufgegriffen und das Daily verkürzt.",
+        "exampleTranslation": "Мы подхватили твою идею с ретро и сократили дейли.",
+        "hint": "пища для размышлений (не Vorschlag)",
+        "chunk": "eine Anregung aufgreifen",
+        "chunkTranslation": "подхватить идею",
+        "note": "aufgreifen: griff auf, hat aufgegriffen"
       },
       "tags": [
         "noji",
@@ -1398,9 +1457,12 @@
         "plural": "die Anreize",
         "pos": "noun",
         "translation": "стимул",
-        "example": "Ein Deutschlandticket als Jobticket ist für viele Bewerber ein zusätzlicher Anreiz.",
-        "exampleTranslation": "Deutschlandticket в качестве проездного от работодателя — для многих кандидатов дополнительный стимул.",
-        "hint": "мотивация (не Impuls)"
+        "example": "Mit dem Deutschlandticket als Jobticket will die Firma einen zusätzlichen Anreiz für Bewerber schaffen.",
+        "exampleTranslation": "Предлагая Deutschlandticket как проездной от работодателя, компания хочет создать дополнительный стимул для кандидатов.",
+        "hint": "мотивация (не Impuls)",
+        "chunk": "einen Anreiz schaffen",
+        "chunkTranslation": "создать стимул",
+        "note": "schaffen: schuf, hat geschaffen"
       },
       "tags": [
         "noji",
@@ -1419,7 +1481,9 @@
         "perfekt": "hat angerichtet",
         "example": "Ein falscher Merge kann in der Codebase großen Schaden anrichten.",
         "exampleTranslation": "Неправильный мердж может причинить кодовой базе большой вред.",
-        "note": "также: подавать, сервировать (еду)"
+        "note": "также: подавать, сервировать (еду)",
+        "chunk": "Schaden anrichten",
+        "chunkTranslation": "причинить вред, натворить бед"
       },
       "tags": [
         "noji",
@@ -1436,9 +1500,12 @@
         "translation": "звонить (по телефону)",
         "praeteritum": "rief an",
         "perfekt": "hat angerufen",
-        "example": "Ich rufe morgen früh beim Hausarzt an, um einen Termin zu bekommen.",
-        "exampleTranslation": "Завтра утром позвоню терапевту, чтобы записаться на приём.",
-        "rektion": "jdn. (Akk.) / bei + Dat."
+        "example": "Ruf mich bitte an, sobald das Deployment durch ist.",
+        "exampleTranslation": "Позвони мне, пожалуйста, как только деплой пройдёт.",
+        "rektion": "jdn. (Akk.) / bei + Dat.",
+        "chunk": "jdn. (Akk.) anrufen",
+        "chunkTranslation": "позвонить кому-то",
+        "note": "auch: bei jdm. anrufen (в фирму, практику)"
       },
       "tags": [
         "noji",
@@ -1455,10 +1522,12 @@
         "plural": "die Ansätze",
         "pos": "noun",
         "translation": "подход (к решению)",
-        "example": "Dein Ansatz für die Frontend-Architektur ist interessant, aber schwer zu testen.",
-        "exampleTranslation": "Твой подход к архитектуре фронтенда интересный, но его сложно тестировать.",
+        "example": "Bei der Frontend-Architektur verfolgen wir einen komponentenbasierten Ansatz.",
+        "exampleTranslation": "В архитектуре фронтенда мы придерживаемся компонентного подхода.",
         "rektion": "für + Akk. / zu + Dat.",
-        "hint": "к решению (не Herangehensweise)"
+        "hint": "к решению (не Herangehensweise)",
+        "chunk": "einen Ansatz verfolgen",
+        "chunkTranslation": "придерживаться подхода"
       },
       "tags": [
         "noji",
@@ -1523,10 +1592,12 @@
         "plural": "die Anschläge",
         "pos": "noun",
         "translation": "теракт, покушение",
-        "example": "Nach dem Anschlag wurden die Sicherheitskontrollen am Flughafen verschärft.",
-        "exampleTranslation": "После теракта проверки безопасности в аэропорту ужесточили.",
+        "example": "Die Polizei vermutet, dass die Gruppe einen Anschlag verüben wollte.",
+        "exampleTranslation": "Полиция предполагает, что группа собиралась совершить теракт.",
         "rektion": "auf + Akk.",
-        "hint": "насилие"
+        "hint": "насилие",
+        "chunk": "einen Anschlag verüben",
+        "chunkTranslation": "совершить теракт"
       },
       "tags": [
         "noji",
@@ -1578,9 +1649,12 @@
         "plural": "die Ansichten",
         "pos": "noun",
         "translation": "мнение, точка зрения",
-        "example": "Meiner Ansicht nach ist dieser Ansatz für das State-Management optimal.",
-        "exampleTranslation": "По моему мнению, этот подход к стейт-менеджменту оптимален.",
-        "hint": "meiner … nach"
+        "example": "Ich bin der Ansicht, dass dieser Ansatz für das State-Management optimal ist.",
+        "exampleTranslation": "Я считаю, что этот подход к стейт-менеджменту оптимален.",
+        "hint": "мнение (не Meinung)",
+        "chunk": "der Ansicht sein, dass …",
+        "chunkTranslation": "считать, что …; придерживаться мнения",
+        "note": "auch: meiner Ansicht nach"
       },
       "tags": [
         "noji",
@@ -1656,7 +1730,9 @@
         "example": "Ich möchte das Thema Überstunden im nächsten Meeting ansprechen.",
         "exampleTranslation": "Хочу поднять тему переработок на следующей встрече.",
         "note": "du sprichst an",
-        "hint": "тему"
+        "hint": "тему",
+        "chunk": "ein Thema ansprechen",
+        "chunkTranslation": "поднять тему"
       },
       "tags": [
         "noji",
@@ -1693,9 +1769,11 @@
         "plural": "die Ansprechpartner",
         "pos": "noun",
         "translation": "контактное лицо",
-        "example": "Wer ist bei euch der Ansprechpartner für das Deployment?",
+        "example": "Wer ist bei euch Ansprechpartner für das Deployment?",
         "exampleTranslation": "Кто у вас контактное лицо по деплою?",
-        "note": "жен.: die Ansprechpartnerin"
+        "note": "жен.: die Ansprechpartnerin",
+        "chunk": "Ansprechpartner für etw. (Akk.) sein",
+        "chunkTranslation": "быть контактным лицом по чему-то"
       },
       "tags": [
         "noji",
@@ -1712,10 +1790,13 @@
         "plural": "die Ansprüche",
         "pos": "noun",
         "translation": "требование, запросы",
-        "example": "Unsere Kunden haben sehr hohe Ansprüche an die Usability.",
-        "exampleTranslation": "У наших клиентов очень высокие требования к юзабилити.",
+        "example": "Unsere Kunden stellen sehr hohe Ansprüche an die Usability.",
+        "exampleTranslation": "Наши клиенты предъявляют очень высокие требования к юзабилити.",
         "rektion": "an + Akk.",
-        "hint": "высокие … к качеству"
+        "hint": "высокие … к качеству",
+        "chunk": "hohe Ansprüche an etw. (Akk.) stellen",
+        "chunkTranslation": "предъявлять высокие требования к чему-то",
+        "note": "auch: hohe Ansprüche an etw. haben"
       },
       "tags": [
         "noji",
@@ -1735,7 +1816,9 @@
         "example": "Bei einer Fünftagewoche hat man in Deutschland Anspruch auf mindestens 20 Urlaubstage.",
         "exampleTranslation": "При пятидневке в Германии полагается минимум 20 дней отпуска.",
         "rektion": "auf + Akk.",
-        "hint": "законное"
+        "hint": "законное",
+        "chunk": "Anspruch auf etw. (Akk.) haben",
+        "chunkTranslation": "иметь право на что-то"
       },
       "tags": [
         "noji",
@@ -1789,7 +1872,9 @@
         "perfekt": "hat angestrebt",
         "example": "Wir streben eine Ladezeit von unter zwei Sekunden an.",
         "exampleTranslation": "Мы стремимся к времени загрузки меньше двух секунд.",
-        "hint": "цель (с Akk., без предлога)"
+        "hint": "цель (с Akk., без предлога)",
+        "chunk": "etw. (Akk.) anstreben",
+        "chunkTranslation": "стремиться к чему-то"
       },
       "tags": [
         "noji",
@@ -1822,8 +1907,11 @@
         "plural": "die Anstrengungen",
         "pos": "noun",
         "translation": "усилие",
-        "example": "Ein neues Framework zu lernen erfordert große Anstrengung.",
-        "exampleTranslation": "Изучение нового фреймворка требует больших усилий."
+        "example": "Wir unternehmen große Anstrengungen, um die Ladezeit zu halbieren.",
+        "exampleTranslation": "Мы прилагаем большие усилия, чтобы вдвое сократить время загрузки.",
+        "chunk": "Anstrengungen unternehmen",
+        "chunkTranslation": "прилагать усилия",
+        "note": "unternehmen: unternahm, hat unternommen"
       },
       "tags": [
         "noji",
@@ -1859,8 +1947,8 @@
         "plural": "die Anteile",
         "pos": "noun",
         "translation": "доля",
-        "example": "Unser Anteil am Markt ist im letzten Quartal gestiegen.",
-        "exampleTranslation": "Наша доля рынка в прошлом квартале выросла.",
+        "example": "Der Anteil der mobilen Nutzer ist im letzten Quartal auf 70 Prozent gestiegen.",
+        "exampleTranslation": "Доля мобильных пользователей в прошлом квартале выросла до 70 процентов.",
         "rektion": "an + Dat."
       },
       "tags": [
@@ -1880,7 +1968,9 @@
         "perfekt": "hat angewiesen",
         "example": "Der Teamleiter hat mich angewiesen, den Task bis Mittag fertigzustellen.",
         "exampleTranslation": "Тимлид поручил мне закончить таск до обеда.",
-        "note": "Geld anweisen — перевести деньги"
+        "note": "Geld anweisen — перевести деньги",
+        "chunk": "jdn. (Akk.) anweisen, etw. zu tun",
+        "chunkTranslation": "поручить кому-то что-то сделать"
       },
       "tags": [
         "noji",
@@ -2042,7 +2132,9 @@
         "example": "Die Dokumentation ist leider arm an Beispielen.",
         "exampleTranslation": "Документация, к сожалению, бедна примерами.",
         "rektion": "an + Dat.",
-        "hint": "чем-то, не о деньгах"
+        "hint": "чем-то, не о деньгах",
+        "chunk": "arm an etw. (Dat.) sein",
+        "chunkTranslation": "бедный чем-то"
       },
       "tags": [
         "noji",

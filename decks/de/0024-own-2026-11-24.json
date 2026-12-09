@@ -121,8 +121,11 @@
         "pos": "noun",
         "translation": "намерение, решение (что-то делать)",
         "hint": "обещание себе, напр. на Новый год",
-        "example": "Einer meiner Vorsätze für 2027: endlich für jede neue Komponente Tests schreiben.",
-        "exampleTranslation": "Одно из моих решений на 2027 год: наконец писать тесты для каждого нового компонента."
+        "example": "Für 2027 habe ich den Vorsatz gefasst, für jede neue Komponente Tests zu schreiben.",
+        "exampleTranslation": "На 2027 год я дал себе обещание писать тесты для каждого нового компонента.",
+        "chunk": "einen Vorsatz fassen",
+        "chunkTranslation": "дать себе обещание (зарок)",
+        "note": "gute Vorsätze fürs neue Jahr — новогодние обещания"
       },
       "tags": [
         "alltag",
@@ -160,7 +163,9 @@
         "praeteritum": "schaute zu",
         "perfekt": "hat zugeschaut",
         "example": "Darf ich dir beim Debuggen kurz zuschauen? Ich will verstehen, wie du vorgehst.",
-        "exampleTranslation": "Можно я немного посмотрю, как ты дебажишь? Хочу понять, как ты действуешь."
+        "exampleTranslation": "Можно я немного посмотрю, как ты дебажишь? Хочу понять, как ты действуешь.",
+        "chunk": "jdm. bei etw. zuschauen",
+        "chunkTranslation": "смотреть, как кто-то что-то делает"
       },
       "tags": [
         "it",
@@ -362,7 +367,9 @@
         "perfekt": "hat abgefangen",
         "note": "du fängst ab",
         "example": "Warum hat unser Prozess diesen Fehler nicht abgefangen?",
-        "exampleTranslation": "Почему наш процесс не отловил эту ошибку?"
+        "exampleTranslation": "Почему наш процесс не отловил эту ошибку?",
+        "chunk": "einen Fehler abfangen",
+        "chunkTranslation": "перехватить (отловить) ошибку"
       },
       "tags": [
         "it",
@@ -380,7 +387,9 @@
         "praeteritum": "stellte nach",
         "perfekt": "hat nachgestellt",
         "example": "Damit ich das Problem nachstellen kann, bräuchte ich noch ein paar Infos.",
-        "exampleTranslation": "Чтобы я мог воспроизвести проблему, мне нужно ещё немного информации."
+        "exampleTranslation": "Чтобы я мог воспроизвести проблему, мне нужно ещё немного информации.",
+        "chunk": "ein Problem nachstellen",
+        "chunkTranslation": "воспроизвести проблему"
       },
       "tags": [
         "it",
@@ -452,8 +461,11 @@
         "hint": "достигать места, результата",
         "praeteritum": "gelangte",
         "perfekt": "ist gelangt",
-        "example": "Mit fünfmal „Warum?“ gelangt man meist zur eigentlichen Ursache.",
-        "exampleTranslation": "Спросив пять раз «почему?», обычно доходишь до настоящей причины."
+        "example": "Nach langer Diskussion sind wir zu dem Schluss gelangt, dass wir kein Redux brauchen.",
+        "exampleTranslation": "После долгого обсуждения мы пришли к выводу, что Redux нам не нужен.",
+        "chunk": "zu dem Schluss gelangen",
+        "chunkTranslation": "прийти к выводу (книжно)",
+        "note": "auch: zu dem Schluss kommen (частотнее); zu einem Ergebnis gelangen"
       },
       "tags": [
         "it",
@@ -487,8 +499,11 @@
         "pos": "noun",
         "translation": "директива, руководящее правило",
         "hint": "гайдлайн (≠ Regel)",
-        "example": "Im Code herrscht Chaos, weil nie klare Richtlinien festgelegt wurden.",
-        "exampleTranslation": "В коде хаос, потому что так и не были установлены чёткие правила."
+        "example": "Bitte halte dich an unsere Richtlinien für Commit-Messages.",
+        "exampleTranslation": "Пожалуйста, придерживайся наших гайдлайнов для коммит-сообщений.",
+        "chunk": "sich an die Richtlinien halten",
+        "chunkTranslation": "придерживаться гайдлайнов",
+        "note": "halten: hielt, hat gehalten; du hältst"
       },
       "tags": [
         "it",
@@ -505,9 +520,11 @@
         "pos": "noun",
         "translation": "связанность, сопряжение",
         "hint": "IT: модулей, сервисов",
-        "example": "Zwischen den Modulen besteht eine zu enge Kopplung, deshalb bricht ständig etwas.",
-        "exampleTranslation": "Модули слишком сильно связаны, поэтому постоянно что-то ломается.",
-        "note": "enge / lose Kopplung; не путать: die Kupplung — сцепление в машине"
+        "example": "Dank loser Kopplung können wir die Module unabhängig voneinander austauschen.",
+        "exampleTranslation": "Благодаря слабой связанности мы можем заменять модули независимо друг от друга.",
+        "note": "Gegenteil: enge Kopplung; не путать: die Kupplung — сцепление в машине",
+        "chunk": "lose Kopplung",
+        "chunkTranslation": "слабая связанность"
       },
       "tags": [
         "it",
@@ -560,7 +577,9 @@
         "praeteritum": "deutete hin",
         "perfekt": "hat hingedeutet",
         "example": "Viele blaue Karten deuten darauf hin, dass die Story zu groß ist.",
-        "exampleTranslation": "Много синих карт говорит о том, что стори слишком большая."
+        "exampleTranslation": "Много синих карт говорит о том, что стори слишком большая.",
+        "chunk": "darauf hindeuten, dass …",
+        "chunkTranslation": "указывать на то, что …"
       },
       "tags": [
         "it",
@@ -576,9 +595,11 @@
         "plural": "die Vorwürfe",
         "pos": "noun",
         "translation": "упрёк, обвинение",
-        "example": "In der Retro sprechen wir Probleme offen an, aber ohne Vorwürfe.",
-        "exampleTranslation": "На ретро мы открыто говорим о проблемах, но без упрёков.",
-        "note": "jdm. Vorwürfe machen — упрекать кого-то"
+        "example": "In der Retro sprechen wir Probleme offen an, ohne jemandem Vorwürfe zu machen.",
+        "exampleTranslation": "На ретро мы открыто говорим о проблемах, никого не упрекая.",
+        "note": "auch: jdm. etw. vorwerfen",
+        "chunk": "jdm. Vorwürfe machen",
+        "chunkTranslation": "упрекать кого-то"
       },
       "tags": [
         "office",
@@ -645,8 +666,10 @@
         "hint": "≈ passieren",
         "praeteritum": "kam vor",
         "perfekt": "ist vorgekommen",
-        "example": "Solche Timeouts kommen bei uns nur unter hoher Last vor.",
-        "exampleTranslation": "Такие тайм-ауты случаются у нас только при высокой нагрузке."
+        "example": "Ein Timeout unter hoher Last? So etwas kommt bei uns ab und zu vor.",
+        "exampleTranslation": "Тайм-аут при высокой нагрузке? Такое у нас иногда бывает.",
+        "chunk": "so etwas kommt vor",
+        "chunkTranslation": "такое бывает"
       },
       "tags": [
         "it",

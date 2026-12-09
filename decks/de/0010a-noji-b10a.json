@@ -131,7 +131,8 @@
         "exampleTranslation": "Тест всё ещё падает — можешь быстро глянуть?",
         "register": "umgs",
         "hint": "быстро проверить",
-        "note": "обычно: da mal (kurz) draufschauen"
+        "chunk": "da mal kurz draufschauen",
+        "chunkTranslation": "быстро глянуть (проверить)"
       },
       "tags": [
         "noji",

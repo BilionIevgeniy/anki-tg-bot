@@ -14,10 +14,11 @@
         "translation": "испытывать, ощущать",
         "praeteritum": "empfand",
         "perfekt": "hat empfunden",
-        "example": "Ich empfinde große Wertschätzung für die Arbeit des Teams.",
-        "exampleTranslation": "Я испытываю большое уважение к работе команды.",
+        "example": "Viele im Team empfinden die täglichen Status-Meetings als störend.",
+        "exampleTranslation": "Многие в команде воспринимают ежедневные статус-встречи как помеху.",
         "hint": "чувство, книжн. (не fühlen)",
-        "note": "etw. als … empfinden — воспринимать как …"
+        "chunk": "etw. als störend empfinden",
+        "chunkTranslation": "воспринимать что-то как помеху"
       },
       "tags": [
         "noji",
@@ -111,7 +112,9 @@
         "exampleTranslation": "При планировании спринта мы учитываем интересы коллег, работающих неполный день.",
         "rektion": "auf + Akk.",
         "hint": "считаться с кем-то",
-        "note": "Rücksicht nehmen auf + Akk. — считаться с, учитывать"
+        "note": "nehmen: nahm, hat genommen",
+        "chunk": "auf jdn. Rücksicht nehmen",
+        "chunkTranslation": "считаться с кем-то, учитывать интересы"
       },
       "tags": [
         "noji",
@@ -199,10 +202,12 @@
         "lemma": "knapp",
         "pos": "adj",
         "translation": "скудный, ограниченный",
-        "example": "Das Budget für das Projekt ist dieses Jahr ziemlich knapp.",
-        "exampleTranslation": "Бюджет на проект в этом году довольно ограниченный.",
+        "example": "Bis zum Release wird die Zeit langsam knapp.",
+        "exampleTranslation": "До релиза время начинает поджимать.",
         "hint": "о ресурсах, деньгах",
-        "note": "zu knapp — слишком мало, в обрез"
+        "note": "zu knapp — слишком мало, в обрез",
+        "chunk": "knapp werden",
+        "chunkTranslation": "поджимать, становиться в обрез (о времени, деньгах)"
       },
       "tags": [
         "noji",
@@ -293,7 +298,9 @@
         "example": "Bleib an dem Bug dran, bis wir die Ursache gefunden haben.",
         "exampleTranslation": "Не бросай этот баг, пока мы не найдём причину.",
         "rektion": "an + Dat.",
-        "register": "umgs"
+        "register": "umgs",
+        "chunk": "an etw. (Dat.) dranbleiben",
+        "chunkTranslation": "не бросать что-то, не отступаться"
       },
       "tags": [
         "noji",
@@ -353,9 +360,11 @@
         "translation": "справляться, преодолевать",
         "praeteritum": "bewältigte",
         "perfekt": "hat bewältigt",
-        "example": "Mit zwei zusätzlichen Entwicklern konnten wir die Release-Phase gut bewältigen.",
-        "exampleTranslation": "С двумя дополнительными разработчиками мы хорошо справились с фазой релиза.",
-        "hint": "с нагрузкой, задачей (не überwinden)"
+        "example": "Ohne Unterstützung kann ich diese Aufgabe bis Freitag kaum bewältigen.",
+        "exampleTranslation": "Без поддержки я вряд ли справлюсь с этой задачей до пятницы.",
+        "hint": "с нагрузкой, задачей (не überwinden)",
+        "chunk": "eine Aufgabe bewältigen",
+        "chunkTranslation": "справиться с задачей"
       },
       "tags": [
         "noji",
@@ -447,7 +456,9 @@
         "example": "Auf die Tests in der Pipeline kann man sich leider nicht immer verlassen.",
         "exampleTranslation": "На тесты в пайплайне, к сожалению, не всегда можно положиться.",
         "rektion": "auf + Akk.",
-        "note": "du verlässt dich"
+        "note": "du verlässt dich",
+        "chunk": "sich auf jdn./etw. verlassen",
+        "chunkTranslation": "полагаться на кого-то/что-то"
       },
       "tags": [
         "noji",
@@ -509,7 +520,9 @@
         "example": "Der Kunde stellt plötzlich Forderungen, die nicht im Vertrag stehen.",
         "exampleTranslation": "Заказчик вдруг выдвигает требования, которых нет в договоре.",
         "hint": "выдвигаемое кем-то (не Anforderung)",
-        "note": "≠ die Anforderung — требование к должности/системе: Die Anforderungen an die Stelle sind hoch."
+        "note": "≠ die Anforderung — требование к должности/системе: Die Anforderungen an die Stelle sind hoch.; auch: Forderungen erheben (formell)",
+        "chunk": "Forderungen stellen",
+        "chunkTranslation": "выдвигать требования"
       },
       "tags": [
         "noji",
@@ -718,7 +731,9 @@
         "example": "Ich würde mich gern stärker an Architekturentscheidungen beteiligen.",
         "exampleTranslation": "Я бы хотел активнее участвовать в архитектурных решениях.",
         "rektion": "an + Dat.",
-        "hint": "вносить свою долю (не teilnehmen)"
+        "hint": "вносить свою долю (не teilnehmen)",
+        "chunk": "sich an etw. (Dat.) beteiligen",
+        "chunkTranslation": "участвовать в чём-то"
       },
       "tags": [
         "noji",
@@ -777,7 +792,9 @@
         "pos": "adj",
         "translation": "неприятный, неловкий",
         "example": "Es war mir unangenehm, im Daily zuzugeben, dass ich den Bug verursacht hatte.",
-        "exampleTranslation": "Мне было неловко признаться на дейли, что баг вызвал я."
+        "exampleTranslation": "Мне было неловко признаться на дейли, что баг вызвал я.",
+        "chunk": "jdm. unangenehm sein",
+        "chunkTranslation": "кому-то неловко, неприятно"
       },
       "tags": [
         "noji",
@@ -808,7 +825,9 @@
         "perfekt": "hat verhandelt",
         "example": "Wir haben zwei Stunden über das Gehalt und die Homeoffice-Tage verhandelt.",
         "exampleTranslation": "Мы два часа вели переговоры о зарплате и днях удалёнки.",
-        "rektion": "über + Akk."
+        "rektion": "über + Akk.",
+        "chunk": "über etw. (Akk.) verhandeln",
+        "chunkTranslation": "вести переговоры о чём-то"
       },
       "tags": [
         "noji",
@@ -838,7 +857,9 @@
         "pos": "noun",
         "translation": "нарушение (работы), помеха",
         "example": "Während der Wartung kann es zu Beeinträchtigungen beim Login kommen.",
-        "exampleTranslation": "Во время техработ возможны перебои со входом в систему."
+        "exampleTranslation": "Во время техработ возможны перебои со входом в систему.",
+        "chunk": "es kommt zu Beeinträchtigungen",
+        "chunkTranslation": "возникают перебои, сбои"
       },
       "tags": [
         "noji",
@@ -929,7 +950,9 @@
         "translation": "компенсация, баланс",
         "example": "Als Ausgleich zum Sitzen am Schreibtisch gehe ich abends joggen.",
         "exampleTranslation": "Чтобы компенсировать сидячую работу, я по вечерам бегаю.",
-        "hint": "для баланса (не Entschädigung)"
+        "hint": "для баланса (не Entschädigung)",
+        "chunk": "als Ausgleich zu etw. (Dat.)",
+        "chunkTranslation": "чтобы уравновесить что-то, в противовес"
       },
       "tags": [
         "noji",
@@ -1106,7 +1129,9 @@
         "pos": "adj",
         "translation": "неудачный, неблагоприятный",
         "example": "Freitagnachmittag ist ein ungünstiger Zeitpunkt für ein Deployment.",
-        "exampleTranslation": "Пятница после обеда — неудачное время для деплоя."
+        "exampleTranslation": "Пятница после обеда — неудачное время для деплоя.",
+        "chunk": "ein ungünstiger Zeitpunkt",
+        "chunkTranslation": "неудачный момент, неудачное время"
       },
       "tags": [
         "noji",
@@ -1168,7 +1193,9 @@
         "exampleTranslation": "Стоимость ремонта машины составляет около 1200 евро.",
         "rektion": "auf + Akk.",
         "register": "formell",
-        "note": "обычно в 3-м лице: es beläuft sich"
+        "note": "обычно в 3-м лице: es beläuft sich",
+        "chunk": "sich auf etw. (Akk.) belaufen",
+        "chunkTranslation": "составлять (сумму)"
       },
       "tags": [
         "noji",
@@ -1279,7 +1306,10 @@
         "perfekt": "hat hingewiesen",
         "example": "Der Linter weist auf eine ungenutzte Variable hin.",
         "exampleTranslation": "Линтер указывает на неиспользуемую переменную.",
-        "rektion": "auf + Akk."
+        "rektion": "auf + Akk.",
+        "chunk": "auf etw. (Akk.) hinweisen",
+        "chunkTranslation": "указывать на что-то",
+        "hint": "обращать внимание (не zeigen)"
       },
       "tags": [
         "noji",
@@ -1308,11 +1338,13 @@
         "translation": "разбираться (в чём-то), проверять",
         "praeteritum": "ging nach",
         "perfekt": "ist nachgegangen",
-        "example": "Ich gehe dem Fehler im Checkout nach und melde mich nach dem Mittag.",
-        "exampleTranslation": "Я разберусь с ошибкой в чекауте и отпишусь после обеда.",
+        "example": "Ich gehe dem Problem im Checkout nach und melde mich nach dem Mittag.",
+        "exampleTranslation": "Я разберусь с проблемой в чекауте и отпишусь после обеда.",
         "rektion": "+ Dat.",
         "hint": "вопросу, проблеме (не sich beschäftigen)",
-        "note": "Die Uhr geht nach — часы отстают"
+        "note": "Die Uhr geht nach — часы отстают",
+        "chunk": "einem Problem nachgehen",
+        "chunkTranslation": "разбираться с проблемой"
       },
       "tags": [
         "noji",
@@ -1343,7 +1375,9 @@
         "perfekt": "hat sich verabredet",
         "example": "Ich habe mich mit einem Ex-Kollegen auf einen Kaffee verabredet.",
         "exampleTranslation": "Я договорился с бывшим коллегой встретиться на кофе.",
-        "rektion": "mit + Dat."
+        "rektion": "mit + Dat.",
+        "chunk": "sich mit jdm. verabreden",
+        "chunkTranslation": "договориться с кем-то о встрече"
       },
       "tags": [
         "noji",
@@ -1376,7 +1410,9 @@
         "exampleTranslation": "После увольнений многие коллеги боятся за свою работу.",
         "rektion": "um + Akk.",
         "hint": "за кого-то (не vor)",
-        "note": "Angst vor + Dat. — страх перед"
+        "note": "Angst vor + Dat. — страх перед",
+        "chunk": "Angst um etw. (Akk.) haben",
+        "chunkTranslation": "бояться за что-то"
       },
       "tags": [
         "noji",
@@ -1406,7 +1442,9 @@
         "pos": "noun",
         "translation": "корень",
         "example": "Wir müssen das Problem an der Wurzel packen, statt nur Symptome zu fixen.",
-        "exampleTranslation": "Нужно решать проблему в корне, а не только чинить симптомы."
+        "exampleTranslation": "Нужно решать проблему в корне, а не только чинить симптомы.",
+        "chunk": "etw. an der Wurzel packen",
+        "chunkTranslation": "решать что-то в корне"
       },
       "tags": [
         "noji",
@@ -1526,9 +1564,11 @@
         "plural": "die Voraussetzungen",
         "pos": "noun",
         "translation": "предпосылка, обязательное условие",
-        "example": "Fließendes Deutsch ist für diese Stelle keine Voraussetzung.",
-        "exampleTranslation": "Свободный немецкий для этой должности не обязателен.",
-        "hint": "не Bedingung"
+        "example": "Für den Bildungsgutschein muss man bestimmte Voraussetzungen erfüllen.",
+        "exampleTranslation": "Чтобы получить Bildungsgutschein, нужно выполнять определённые условия.",
+        "hint": "не Bedingung",
+        "chunk": "die Voraussetzungen erfüllen",
+        "chunkTranslation": "отвечать требованиям, выполнять условия"
       },
       "tags": [
         "noji",
@@ -1635,10 +1675,12 @@
         "plural": "die Zeugnisse",
         "pos": "noun",
         "translation": "характеристика, аттестат",
-        "example": "Für die Bewerbung brauche ich noch das Zeugnis meines letzten Arbeitgebers.",
-        "exampleTranslation": "Для отклика мне ещё нужна характеристика от последнего работодателя.",
+        "example": "Mein letzter Arbeitgeber hat mir ein sehr gutes Zeugnis ausgestellt.",
+        "exampleTranslation": "Последний работодатель выдал мне очень хорошую характеристику.",
         "note": "das Arbeitszeugnis — письменный отзыв работодателя, в Германии прикладывают к заявке",
-        "hint": "документ от работодателя, школы"
+        "hint": "документ от работодателя, школы",
+        "chunk": "jdm. ein Zeugnis ausstellen",
+        "chunkTranslation": "выдать кому-то характеристику"
       },
       "tags": [
         "noji",
@@ -1694,9 +1736,11 @@
         "lemma": "anfällig",
         "pos": "adj",
         "translation": "подверженный, уязвимый",
-        "example": "Alte Systeme sind besonders anfällig für Angriffe.",
-        "exampleTranslation": "Старые системы особенно уязвимы для атак.",
-        "rektion": "für + Akk."
+        "example": "Alte jQuery-Plugins sind besonders anfällig für XSS-Angriffe.",
+        "exampleTranslation": "Старые jQuery-плагины особенно уязвимы для XSS-атак.",
+        "rektion": "für + Akk.",
+        "chunk": "anfällig für etw. (Akk.) sein",
+        "chunkTranslation": "быть подверженным чему-то"
       },
       "tags": [
         "noji",
@@ -1773,7 +1817,9 @@
         "example": "Mir ist aufgefallen, dass die Fehlerrate seit dem Update gestiegen ist.",
         "exampleTranslation": "Я заметил, что после обновления доля ошибок выросла.",
         "rektion": "+ Dat.",
-        "note": "du fällst auf; mir fällt etw. auf — я замечаю"
+        "note": "du fällst auf; mir fällt etw. auf — я замечаю",
+        "chunk": "jdm. auffallen",
+        "chunkTranslation": "бросаться кому-то в глаза, замечать"
       },
       "tags": [
         "noji",
@@ -1837,7 +1883,9 @@
         "example": "Viele Kollegen klagen über zu viele Meetings.",
         "exampleTranslation": "Многие коллеги жалуются на слишком большое количество встреч.",
         "rektion": "über + Akk.",
-        "hint": "сетовать (не sich beschweren)"
+        "hint": "сетовать (не sich beschweren)",
+        "chunk": "über etw. (Akk.) klagen",
+        "chunkTranslation": "жаловаться на что-то"
       },
       "tags": [
         "noji",
@@ -1869,7 +1917,9 @@
         "example": "Er hat gegen seine Kündigung vor dem Arbeitsgericht geklagt.",
         "exampleTranslation": "Он оспорил своё увольнение в суде по трудовым спорам.",
         "rektion": "gegen + Akk.",
-        "hint": "юридически"
+        "hint": "юридически",
+        "chunk": "gegen etw. (Akk.) klagen",
+        "chunkTranslation": "оспаривать что-то в суде"
       },
       "tags": [
         "noji",
@@ -1886,8 +1936,11 @@
         "translation": "вести (обсуждение), модерировать",
         "praeteritum": "moderierte",
         "perfekt": "hat moderiert",
-        "example": "Heute moderiere ich die Retro, weil unsere Scrum-Masterin krank ist.",
-        "exampleTranslation": "Сегодня ретро веду я, потому что наш скрам-мастер болеет."
+        "example": "Heute moderiere ich das Meeting, weil unsere Scrum-Masterin krank ist.",
+        "exampleTranslation": "Сегодня встречу веду я, потому что наш скрам-мастер болеет.",
+        "chunk": "ein Meeting moderieren",
+        "chunkTranslation": "вести встречу",
+        "note": "auch: ein Meeting leiten"
       },
       "tags": [
         "noji",
@@ -2063,10 +2116,12 @@
         "translation": "вычитать, удерживать (сумму)",
         "praeteritum": "zog ab",
         "perfekt": "hat abgezogen",
-        "example": "Den Rabatt ziehen wir direkt vom Rechnungsbetrag ab.",
-        "exampleTranslation": "Скидку мы вычтем прямо из суммы счёта.",
+        "example": "Die Lohnsteuer wird automatisch vom Gehalt abgezogen.",
+        "exampleTranslation": "Подоходный налог автоматически удерживается из зарплаты.",
         "rektion": "von + Dat.",
-        "note": "тж. «снимать (наволочку)», «отводить (войска)»"
+        "note": "тж. «снимать (наволочку)», «отводить (войска)»",
+        "chunk": "etw. vom Gehalt abziehen",
+        "chunkTranslation": "удерживать что-то из зарплаты"
       },
       "tags": [
         "noji",
@@ -2098,7 +2153,9 @@
         "example": "Ich hänge dir den Screenshot an die Mail an.",
         "exampleTranslation": "Прикреплю тебе скриншот к письму.",
         "hint": "вложение",
-        "note": "переходное — слабое (hängte an); hing an — от непереходного «висеть»"
+        "note": "переходное — слабое (hängte an); hing an — от непереходного «висеть»",
+        "chunk": "etw. an eine Mail anhängen",
+        "chunkTranslation": "прикрепить что-то к письму"
       },
       "tags": [
         "noji",
@@ -2127,10 +2184,12 @@
         "translation": "создавать, заводить",
         "praeteritum": "legte an",
         "perfekt": "hat angelegt",
-        "example": "Für das neue Feature lege ich gleich einen eigenen Branch an.",
-        "exampleTranslation": "Для новой фичи я сразу создам отдельную ветку.",
+        "example": "Für das Kundenportal musst du zuerst ein Konto anlegen.",
+        "exampleTranslation": "Для клиентского портала сначала нужно завести аккаунт.",
         "hint": "аккаунт, папку, ветку",
-        "note": "тж. «вкладывать (деньги)»"
+        "note": "auch: einen Branch, einen Ordner anlegen; тж. «вкладывать (деньги)»",
+        "chunk": "ein Konto anlegen",
+        "chunkTranslation": "завести аккаунт, создать учётную запись"
       },
       "tags": [
         "noji",
@@ -2218,9 +2277,12 @@
         "plural": "die Rückschläge",
         "pos": "noun",
         "translation": "неудача, откат назад",
-        "example": "Die Absage war ein Rückschlag, aber kein Grund aufzugeben.",
-        "exampleTranslation": "Отказ был неудачей, но не поводом сдаваться.",
-        "hint": "временная (не Misserfolg)"
+        "example": "Durch den Ausfall des Lead-Entwicklers hat das Projekt einen Rückschlag erlitten.",
+        "exampleTranslation": "Из-за выбывания ведущего разработчика проект потерпел неудачу.",
+        "hint": "временная (не Misserfolg)",
+        "chunk": "einen Rückschlag erleiden",
+        "chunkTranslation": "потерпеть неудачу",
+        "note": "erleiden: erlitt, hat erlitten"
       },
       "tags": [
         "noji",
@@ -2283,7 +2345,9 @@
         "example": "Mein Kollege leidet an Migräne und arbeitet deshalb oft im Homeoffice.",
         "exampleTranslation": "Мой коллега страдает мигренью и поэтому часто работает из дома.",
         "rektion": "an + Dat.",
-        "note": "leiden unter + Dat. — страдать от (стресса, шума)"
+        "note": "leiden unter + Dat. — страдать от (стресса, шума)",
+        "chunk": "an etw. (Dat.) leiden",
+        "chunkTranslation": "страдать чем-то (болезнью)"
       },
       "tags": [
         "noji",
@@ -2344,7 +2408,9 @@
         "translation": "мнение, точка зрения",
         "example": "Ich bin der Auffassung, dass wir zuerst die Tests schreiben sollten.",
         "exampleTranslation": "Я считаю, что сначала нам надо написать тесты.",
-        "hint": "книжн. (не Meinung)"
+        "hint": "книжн. (не Meinung)",
+        "chunk": "der Auffassung sein, dass …",
+        "chunkTranslation": "придерживаться мнения, что …"
       },
       "tags": [
         "noji",
@@ -2376,7 +2442,9 @@
         "example": "Kannst du am Wochenende auf meinen Kater aufpassen?",
         "exampleTranslation": "Можешь присмотреть за моим котом на выходных?",
         "rektion": "auf + Akk.",
-        "note": "без предлога: aufpassen — быть внимательным"
+        "note": "без предлога: aufpassen — быть внимательным",
+        "chunk": "auf jdn./etw. aufpassen",
+        "chunkTranslation": "присматривать за кем-то/чем-то"
       },
       "tags": [
         "noji",
@@ -2468,7 +2536,9 @@
         "perfekt": "hat geneigt",
         "example": "Ich neige dazu, den Aufwand für neue Features zu unterschätzen.",
         "exampleTranslation": "Я склонен недооценивать трудозатраты на новые фичи.",
-        "rektion": "zu + Dat."
+        "rektion": "zu + Dat.",
+        "chunk": "dazu neigen, etw. zu tun",
+        "chunkTranslation": "быть склонным что-то делать"
       },
       "tags": [
         "noji",
@@ -2497,8 +2567,11 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "польза, выгода",
-        "example": "Der Nutzen von TypeScript zeigt sich vor allem in großen Projekten.",
-        "exampleTranslation": "Польза TypeScript проявляется прежде всего в больших проектах."
+        "example": "Als Junior ziehe ich aus Code-Reviews den größten Nutzen.",
+        "exampleTranslation": "Как джун я извлекаю больше всего пользы из код-ревью.",
+        "chunk": "aus etw. Nutzen ziehen",
+        "chunkTranslation": "извлекать пользу из чего-то",
+        "note": "ziehen: zog, hat gezogen"
       },
       "tags": [
         "noji",
@@ -2834,7 +2907,9 @@
         "example": "Sicherheitsupdates haben bei uns immer Vorrang vor neuen Features.",
         "exampleTranslation": "У нас обновления безопасности всегда важнее новых фич.",
         "rektion": "vor + Dat.",
-        "hint": "не Priorität"
+        "hint": "не Priorität",
+        "chunk": "Vorrang vor etw. (Dat.) haben",
+        "chunkTranslation": "иметь приоритет перед чем-то"
       },
       "tags": [
         "noji",
@@ -2865,7 +2940,9 @@
         "perfekt": "hat sich verstrickt",
         "example": "Im Interview habe ich mich bei der Frage nach Lücken im Lebenslauf in Widersprüche verstrickt.",
         "exampleTranslation": "На собеседовании, отвечая про пробелы в резюме, я запутался в противоречиях.",
-        "rektion": "in + Akk."
+        "rektion": "in + Akk.",
+        "chunk": "sich in Widersprüche verstricken",
+        "chunkTranslation": "запутаться в противоречиях"
       },
       "tags": [
         "noji",
@@ -3049,7 +3126,9 @@
         "example": "Jeder im Team soll zur Code-Qualität beitragen.",
         "exampleTranslation": "Каждый в команде должен вносить вклад в качество кода.",
         "rektion": "zu + Dat.",
-        "note": "du trägst bei"
+        "note": "du trägst bei",
+        "chunk": "zu etw. (Dat.) beitragen",
+        "chunkTranslation": "вносить вклад во что-то"
       },
       "tags": [
         "noji",

@@ -17,7 +17,8 @@
         "example": "Am Anfang war Redux mühsam, aber jetzt habe ich den Dreh raus.",
         "exampleTranslation": "Поначалу Redux давался тяжело, но теперь я наловчился.",
         "register": "umgs",
-        "note": "den Dreh raushaben — наловчиться, понять, как это делается"
+        "chunk": "den Dreh raushaben",
+        "chunkTranslation": "наловчиться, приноровиться"
       },
       "tags": [
         "noji",
@@ -200,9 +201,11 @@
         "translation": "принимать жёсткие меры, действовать решительно",
         "praeteritum": "griff durch",
         "perfekt": "hat durchgegriffen",
-        "example": "Nachdem schon wieder jemand direkt auf main gepusht hatte, griff der Teamlead endlich durch.",
+        "example": "Nachdem schon wieder jemand direkt auf main gepusht hatte, griff der Teamlead endlich hart durch.",
         "exampleTranslation": "После того как кто-то снова запушил прямо в main, тимлид наконец принял жёсткие меры.",
-        "rektion": "gegen + Akk."
+        "rektion": "gegen + Akk.",
+        "chunk": "hart durchgreifen",
+        "chunkTranslation": "принять жёсткие меры, навести порядок"
       },
       "tags": [
         "noji",
@@ -219,9 +222,12 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "упорство, выносливость",
-        "example": "Für den Quereinstieg in die IT braucht man vor allem Durchhaltevermögen.",
-        "exampleTranslation": "Для перехода в IT из другой профессии нужно прежде всего упорство.",
-        "hint": "способность не сдаваться"
+        "example": "Beim Quereinstieg in die IT muss man vor allem Durchhaltevermögen beweisen.",
+        "exampleTranslation": "При переходе в IT из другой профессии прежде всего нужно проявить упорство.",
+        "hint": "способность не сдаваться",
+        "chunk": "Durchhaltevermögen beweisen",
+        "chunkTranslation": "проявить упорство",
+        "note": "auch: Durchhaltevermögen zeigen"
       },
       "tags": [
         "noji",
@@ -297,7 +303,9 @@
         "example": "Bei diesem Legacy-Code mit zehn verschachtelten Callbacks steige ich echt nicht durch.",
         "exampleTranslation": "В этом легаси-коде с десятью вложенными колбэками я реально не могу разобраться.",
         "register": "umgs",
-        "rektion": "bei + Dat."
+        "rektion": "bei + Dat.",
+        "chunk": "bei etw. (Dat.) nicht durchsteigen",
+        "chunkTranslation": "не врубаться во что-то"
       },
       "tags": [
         "noji",
@@ -317,7 +325,9 @@
         "example": "Ich muss die Erwartungen des Kunden etwas dämpfen: Das Feature schaffen wir bis Freitag nicht.",
         "exampleTranslation": "Мне придётся немного умерить ожидания клиента: эту фичу мы к пятнице не успеем.",
         "hint": "ожидания, звук, удар",
-        "note": "в кулинарии: готовить на пару"
+        "note": "в кулинарии: готовить на пару",
+        "chunk": "die Erwartungen dämpfen",
+        "chunkTranslation": "умерить ожидания"
       },
       "tags": [
         "noji",
@@ -371,8 +381,11 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "боевая эксплуатация, продакшн",
-        "example": "Im Echtbetrieb verhält sich der Cache ganz anders als auf Staging.",
-        "exampleTranslation": "В боевой эксплуатации кэш ведёт себя совсем иначе, чем на стейджинге."
+        "example": "Seit das Feature in den Echtbetrieb gegangen ist, verhält sich der Cache ganz anders als auf Staging.",
+        "exampleTranslation": "С тех пор как фича вышла в продакшн, кэш ведёт себя совсем иначе, чем на стейджинге.",
+        "chunk": "in den Echtbetrieb gehen",
+        "chunkTranslation": "выйти в боевую эксплуатацию",
+        "note": "gehen: ging, ist gegangen"
       },
       "tags": [
         "noji",
@@ -461,7 +474,10 @@
         "translation": "эффективность",
         "example": "Durch Memoization haben wir die Effizienz beim Rendern langer Listen deutlich gesteigert.",
         "exampleTranslation": "Благодаря мемоизации мы заметно повысили эффективность рендеринга длинных списков.",
-        "hint": "затраты/результат (не Effektivität)"
+        "hint": "затраты/результат (не Effektivität)",
+        "chunk": "die Effizienz steigern",
+        "chunkTranslation": "повысить эффективность",
+        "note": "auch: die Effizienz erhöhen"
       },
       "tags": [
         "noji",
@@ -516,7 +532,8 @@
         "example": "Sorry, ich hab's eilig – die Kita schließt in zwanzig Minuten.",
         "exampleTranslation": "Извини, я тороплюсь — садик закрывается через двадцать минут.",
         "hint": "спешка (не dringend)",
-        "note": "es eilig haben — торопиться"
+        "chunk": "es eilig haben",
+        "chunkTranslation": "торопиться, спешить"
       },
       "tags": [
         "noji",
@@ -765,7 +782,10 @@
         "example": "Im Praktikum habe ich einen guten Einblick in die Arbeit agiler Teams bekommen.",
         "exampleTranslation": "На стажировке я получил хорошее представление о работе agile-команд.",
         "rektion": "in + Akk.",
-        "note": "Einblick bekommen/gewinnen/geben"
+        "note": "bekommen: bekam, hat bekommen; auch: einen Einblick gewinnen",
+        "chunk": "einen Einblick in etw. (Akk.) bekommen",
+        "chunkTranslation": "получить представление о чём-то",
+        "hint": "изнутри (не Vorstellung)"
       },
       "tags": [
         "noji",
@@ -1003,11 +1023,13 @@
         "plural": "die Nachweise",
         "pos": "noun",
         "translation": "подтверждение, справка",
-        "example": "Das Jobcenter verlangt einen Nachweis über meine Bewerbungen der letzten drei Monate.",
-        "exampleTranslation": "Jobcenter требует подтверждение моих откликов на вакансии за последние три месяца.",
+        "example": "Beim Jobcenter muss ich einen Nachweis über meine Bewerbungen der letzten drei Monate vorlegen.",
+        "exampleTranslation": "В Jobcenter я должен предоставить подтверждение своих откликов на вакансии за последние три месяца.",
         "rektion": "über + Akk.",
         "hint": "документ (не Beweis)",
-        "note": "einen Nachweis erbringen/vorlegen/verlangen"
+        "note": "auch: einen Nachweis erbringen (erbrachte, hat erbracht)",
+        "chunk": "einen Nachweis über etw. (Akk.) vorlegen",
+        "chunkTranslation": "предоставить подтверждение чего-то"
       },
       "tags": [
         "noji",
@@ -1043,7 +1065,9 @@
         "perfekt": "hat geschlichtet",
         "example": "Der Teamlead musste den Streit zwischen Backend und Frontend über das API-Format schlichten.",
         "exampleTranslation": "Тимлиду пришлось улаживать спор между бэкендом и фронтендом о формате API.",
-        "hint": "как посредник"
+        "hint": "как посредник",
+        "chunk": "einen Streit schlichten",
+        "chunkTranslation": "уладить спор"
       },
       "tags": [
         "noji",
@@ -1136,7 +1160,9 @@
         "translation": "вначале, в начале (текста, выступления)",
         "example": "Wie eingangs erwähnt, migrieren wir die App schrittweise auf TypeScript.",
         "exampleTranslation": "Как упоминалось вначале, мы переводим приложение на TypeScript поэтапно.",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "wie eingangs erwähnt",
+        "chunkTranslation": "как упоминалось вначале"
       },
       "tags": [
         "noji",
@@ -1156,7 +1182,9 @@
         "example": "Sobald das Gehalt auf dem Konto eingegangen ist, überweise ich die Miete.",
         "exampleTranslation": "Как только зарплата поступит на счёт, я переведу арендную плату.",
         "hint": "платёж, заявка",
-        "note": "также: завянуть (о растении)"
+        "note": "также: завянуть (о растении)",
+        "chunk": "auf dem Konto eingehen",
+        "chunkTranslation": "поступить на счёт"
       },
       "tags": [
         "noji",
@@ -1251,8 +1279,10 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "соблюдение (правил, сроков)",
-        "example": "Die Einhaltung unserer Coding-Guidelines prüft der Linter automatisch.",
-        "exampleTranslation": "Соблюдение наших правил оформления кода линтер проверяет автоматически."
+        "example": "Der Linter achtet automatisch auf die Einhaltung unserer Coding-Guidelines.",
+        "exampleTranslation": "Линтер автоматически следит за соблюдением наших правил оформления кода.",
+        "chunk": "auf die Einhaltung (+ Gen.) achten",
+        "chunkTranslation": "следить за соблюдением чего-то"
       },
       "tags": [
         "noji",
@@ -1285,10 +1315,13 @@
         "translation": "запрашивать, получать (согласие, сведения)",
         "praeteritum": "holte ein",
         "perfekt": "hat eingeholt",
-        "example": "Bevor wir die Library einsetzen, müssen wir die Freigabe der Rechtsabteilung einholen.",
-        "exampleTranslation": "Прежде чем использовать библиотеку, нужно получить одобрение юридического отдела.",
+        "example": "Bevor wir die Library einsetzen, müssen wir die Genehmigung der Rechtsabteilung einholen.",
+        "exampleTranslation": "Прежде чем использовать библиотеку, нужно получить разрешение юридического отдела.",
         "hint": "согласие, предложение, инфо",
-        "register": "formell"
+        "register": "formell",
+        "chunk": "eine Genehmigung einholen",
+        "chunkTranslation": "получить разрешение",
+        "note": "auch: Angebote einholen — собрать коммерческие предложения"
       },
       "tags": [
         "noji",
@@ -1305,9 +1338,12 @@
         "translation": "догнать, наверстать",
         "praeteritum": "holte ein",
         "perfekt": "hat eingeholt",
-        "example": "Den Rückstand aus dem letzten Sprint holen wir bis Freitag wieder ein.",
-        "exampleTranslation": "Отставание с прошлого спринта мы наверстаем к пятнице.",
-        "hint": "отставание"
+        "example": "Die verlorene Zeit aus dem letzten Sprint holen wir bis Freitag wieder ein.",
+        "exampleTranslation": "Время, упущенное в прошлом спринте, мы наверстаем к пятнице.",
+        "hint": "отставание",
+        "chunk": "verlorene Zeit einholen",
+        "chunkTranslation": "наверстать упущенное время",
+        "note": "auch: einen Rückstand aufholen"
       },
       "tags": [
         "noji",
@@ -1324,7 +1360,8 @@
         "translation": "единодушный, согласный",
         "example": "Im Team sind wir uns einig, dass wir auf Redux verzichten.",
         "exampleTranslation": "В команде мы единодушны в том, что откажемся от Redux.",
-        "note": "sich (Dat.) einig sein — быть согласными"
+        "chunk": "sich (Dat.) einig sein",
+        "chunkTranslation": "сходиться во мнении"
       },
       "tags": [
         "noji",
@@ -1361,9 +1398,11 @@
         "plural": "die Einigungen",
         "pos": "noun",
         "translation": "соглашение, компромисс",
-        "example": "Bei den Tarifverhandlungen gibt es bisher keine Einigung.",
-        "exampleTranslation": "На переговорах по коллективному договору пока нет соглашения.",
-        "hint": "итог переговоров (не Vereinbarung)"
+        "example": "Bei den Tarifverhandlungen konnten Gewerkschaft und Arbeitgeber bisher keine Einigung erzielen.",
+        "exampleTranslation": "На тарифных переговорах профсоюз и работодатели пока не смогли достичь соглашения.",
+        "hint": "итог переговоров (не Vereinbarung)",
+        "chunk": "eine Einigung erzielen",
+        "chunkTranslation": "достичь соглашения"
       },
       "tags": [
         "noji",
@@ -1419,8 +1458,10 @@
         "translation": "закладывать (время, бюджет), предусматривать",
         "praeteritum": "plante ein",
         "perfekt": "hat eingeplant",
-        "example": "Für das Refactoring sollten wir mindestens zwei Tage einplanen.",
-        "exampleTranslation": "На рефакторинг нам стоит заложить минимум два дня."
+        "example": "Für das Refactoring sollten wir genug Zeit einplanen – mindestens zwei Tage.",
+        "exampleTranslation": "На рефакторинг нам стоит заложить достаточно времени — минимум два дня.",
+        "chunk": "Zeit für etw. (Akk.) einplanen",
+        "chunkTranslation": "заложить время на что-то"
       },
       "tags": [
         "noji",
@@ -1439,7 +1480,9 @@
         "perfekt": "hat eingerichtet",
         "example": "Kannst du mir bitte einen Zugang zu GitLab einrichten?",
         "exampleTranslation": "Можешь, пожалуйста, настроить мне доступ к GitLab?",
-        "hint": "аккаунт, доступ, систему"
+        "hint": "аккаунт, доступ, систему",
+        "chunk": "einen Zugang einrichten",
+        "chunkTranslation": "настроить доступ"
       },
       "tags": [
         "noji",
@@ -1513,10 +1556,13 @@
         "translation": "выделять, предоставлять (время, право)",
         "praeteritum": "räumte ein",
         "perfekt": "hat eingeräumt",
-        "example": "Ich räume mir jeden Morgen eine Stunde für die Interview-Vorbereitung ein.",
-        "exampleTranslation": "Каждое утро я выделяю себе час на подготовку к собеседованиям.",
+        "example": "Das Jobcenter hat mir eine Frist von zwei Wochen eingeräumt, um die Unterlagen nachzureichen.",
+        "exampleTranslation": "Jobcenter предоставил мне двухнедельный срок, чтобы дослать документы.",
         "hint": "время, право",
-        "rektion": "jmdm. (Dat.)"
+        "rektion": "jmdm. (Dat.)",
+        "chunk": "jdm. eine Frist einräumen",
+        "chunkTranslation": "предоставить кому-то срок",
+        "note": "auch: jdm. ein Recht einräumen"
       },
       "tags": [
         "noji",
@@ -1533,9 +1579,11 @@
         "translation": "признавать (неохотно)",
         "praeteritum": "räumte ein",
         "perfekt": "hat eingeräumt",
-        "example": "Der Teamlead räumte ein, dass die Deadline zu knapp geplant war.",
-        "exampleTranslation": "Тимлид признал, что дедлайн был спланирован слишком сжато.",
-        "hint": "ошибку, свою неправоту"
+        "example": "Der Teamlead räumte den Fehler ein: Die Deadline war zu knapp geplant.",
+        "exampleTranslation": "Тимлид признал ошибку: дедлайн был спланирован слишком сжато.",
+        "hint": "ошибку, свою неправоту",
+        "chunk": "einen Fehler einräumen",
+        "chunkTranslation": "признать ошибку"
       },
       "tags": [
         "noji",
@@ -1570,10 +1618,12 @@
         "plural": "die Einsätze",
         "pos": "noun",
         "translation": "применение, использование",
-        "example": "Der Einsatz von KI-Tools im Code-Review wird bei uns gerade getestet.",
-        "exampleTranslation": "Применение ИИ-инструментов в код-ревью у нас сейчас тестируется.",
+        "example": "Im Code-Review kommen bei uns gerade testweise KI-Tools zum Einsatz.",
+        "exampleTranslation": "В код-ревью у нас сейчас в тестовом режиме применяются ИИ-инструменты.",
         "hint": "технологий, инструментов",
-        "note": "также: усердие (mit vollem Einsatz), выезд (пожарных, полиции)"
+        "note": "kommen: kam, ist gekommen; также: усердие (mit vollem Einsatz), выезд (пожарных, полиции)",
+        "chunk": "zum Einsatz kommen",
+        "chunkTranslation": "применяться, использоваться"
       },
       "tags": [
         "noji",
@@ -1610,7 +1660,9 @@
         "example": "Ich bin voraussichtlich bis einschließlich Mittwoch krankgeschrieben.",
         "exampleTranslation": "Я, скорее всего, на больничном до среды включительно.",
         "rektion": "+ Gen.",
-        "note": "einschließlich der Mehrwertsteuer — включая НДС"
+        "note": "einschließlich der Mehrwertsteuer — включая НДС",
+        "chunk": "bis einschließlich Mittwoch",
+        "chunkTranslation": "по среду включительно"
       },
       "tags": [
         "noji",
@@ -1648,7 +1700,10 @@
         "pos": "noun",
         "translation": "ограничение",
         "example": "Wegen Bauarbeiten kommt es auf der Linie 16 zu Einschränkungen im Bahnverkehr.",
-        "exampleTranslation": "Из-за строительных работ на линии 16 движение поездов ограничено."
+        "exampleTranslation": "Из-за строительных работ на линии 16 движение поездов ограничено.",
+        "chunk": "es kommt zu Einschränkungen",
+        "chunkTranslation": "возникают ограничения, перебои",
+        "note": "kommen: kam, ist gekommen"
       },
       "tags": [
         "noji",
@@ -1665,9 +1720,11 @@
         "translation": "оценивать, прикидывать",
         "praeteritum": "schätzte ein",
         "perfekt": "hat eingeschätzt",
-        "example": "Kannst du einschätzen, wie lange die Migration auf React 19 dauert?",
-        "exampleTranslation": "Можешь прикинуть, сколько займёт миграция на React 19?",
-        "hint": "приблизительно (не bewerten)"
+        "example": "Kannst du den Aufwand für die Migration auf React 19 einschätzen?",
+        "exampleTranslation": "Можешь оценить трудозатраты на миграцию на React 19?",
+        "hint": "приблизительно (не bewerten)",
+        "chunk": "den Aufwand einschätzen",
+        "chunkTranslation": "оценить трудозатраты"
       },
       "tags": [
         "noji",
