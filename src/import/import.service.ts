@@ -151,7 +151,14 @@ export class ImportService {
 
     const existing = new Map<
       string,
-      { id: number; contentHash: string; editedAt: Date | null; deletedAt: Date | null }
+      {
+        id: number;
+        contentHash: string;
+        editedAt: Date | null;
+        deletedAt: Date | null;
+        type: string;
+        fields: Record<string, unknown>;
+      }
     >();
     if (deck) {
       const ids = file.notes.map((n) => n.externalId);
@@ -163,6 +170,8 @@ export class ImportService {
             contentHash: notes.contentHash,
             editedAt: notes.editedAt,
             deletedAt: notes.deletedAt,
+            type: notes.type,
+            fields: notes.fields,
           })
           .from(notes)
           .where(
@@ -174,12 +183,23 @@ export class ImportService {
 
     const toCreate: ImportNote[] = [];
     const toUpdate: { id: number; note: ImportNote; hash: string }[] = [];
+    // edited in the Mini App: the user's text wins, but the parked flag from the file still applies
+    const toPark: { id: number; type: string; fields: Record<string, unknown> }[] = [];
     for (const n of file.notes) {
       const hash = contentHash(n);
       const ex = existing.get(n.externalId);
       if (!ex) toCreate.push(n);
-      // edited or deleted by the user in the Mini App → the user's version wins over the file
-      else if (ex.editedAt || ex.deletedAt) report.unchanged++;
+      else if (ex.deletedAt) report.unchanged++;
+      else if (ex.editedAt) {
+        report.unchanged++;
+        const isParked = ex.fields.parked === true;
+        if (!!n.parked !== isParked) {
+          const fields: Record<string, unknown> = { ...ex.fields };
+          if (n.parked) fields.parked = true;
+          else delete fields.parked;
+          toPark.push({ id: ex.id, type: ex.type, fields });
+        }
+      }
       else if (ex.contentHash !== hash) toUpdate.push({ id: ex.id, note: n, hash });
       else report.unchanged++;
     }
@@ -236,6 +256,11 @@ export class ImportService {
         type: u.note.type,
         fields: noteFields(u.note),
       });
+    }
+
+    for (const p of toPark) {
+      await tx.update(notes).set({ fields: p.fields }).where(eq(notes.id, p.id));
+      await syncNoteCards(tx, { userId, deckId, noteId: p.id, type: p.type, fields: p.fields });
     }
 
     // Creates, in bulk, keeping file order for the "new cards" queue

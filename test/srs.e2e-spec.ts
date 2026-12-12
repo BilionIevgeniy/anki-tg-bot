@@ -367,6 +367,9 @@ d('SRS flow (Postgres)', () => {
     if (first.kind !== 'card') throw new Error('expected a card');
     const res = await review.answer(user.id, first.card.id, Rating.Good, first.card.version, t);
     if (!res.ok) throw new Error('answer failed');
+    // edited in the Mini App: the text stays the user's, the parked flag still applies
+    const edited = { ...schnell.fields, translation: 'быстро (моё)' };
+    expect((await notesSvc.edit(user.id, first.card.id, edited)).ok).toBe(true);
     const before = await review.getCard(user.id, first.card.id);
 
     await importer.apply(user.id, parseImport(sample([{ ...schnell, parked: true }])).data!);
@@ -377,6 +380,9 @@ d('SRS flow (Postgres)', () => {
     const back = await review.getCard(user.id, first.card.id);
     expect(back!.card.suspended).toBe(false);
     expect(back!.card.reps).toBe(before!.card.reps);
+    const [row] = await db.select().from(schema.notes).where(eq(schema.notes.id, back!.card.noteId));
+    expect(row!.fields).toMatchObject({ translation: 'быстро (моё)' });
+    expect(row!.fields.parked).toBeUndefined();
     expect((await queue.next(user, deck!.id, later)).kind).toBe('card');
   });
 

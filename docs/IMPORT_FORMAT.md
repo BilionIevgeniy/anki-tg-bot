@@ -22,7 +22,7 @@ The bot imports a single JSON file per deck. The validator lives in [`src/import
 | Re-import changes **content only** | Memory state (intervals, lapses) of existing cards is never touched. |
 | Missing notes are **not deleted** | Removing a word from the file does not remove it from the bot. |
 | `srs` is applied **only when a card is created** | Use it to migrate progress (Noji/Anki); it is ignored for existing cards. |
-| `"parked": true` on a note **parks** it | All its cards are suspended (out of the queue and counters), progress is kept. Remove the flag to bring them back where they were. Works for both note types. Notes edited/deleted in the Mini App are not touched by imports. |
+| `"parked": true` on a note **parks** it | All its cards are suspended (out of the queue and counters), progress is kept. Remove the flag to bring them back where they were. Works for both note types. Applies to notes edited in the Mini App too (their text stays the user's); deleted notes are not touched. |
 | Every import starts with a dry run | The bot shows "new / updated / unchanged" and asks for ✅. |
 
 ## Note type `vocab_de` (German word)
