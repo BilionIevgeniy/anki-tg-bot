@@ -1,0 +1,755 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:stoff-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Stoff",
+        "article": "der",
+        "plural": "die Stoffe",
+        "pos": "noun",
+        "translation": "вещество",
+        "hint": "химическое",
+        "example": "Laut Etikett enthält dieser Reiniger keine schädlichen Stoffe.",
+        "exampleTranslation": "Судя по этикетке, это чистящее средство не содержит вредных веществ."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:stoff-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Stoff",
+        "article": "der",
+        "plural": "die Stoffe",
+        "pos": "noun",
+        "translation": "ткань",
+        "hint": "материал одежды",
+        "example": "Der Stoff der Regenjacke ist leicht, aber sehr widerstandsfähig.",
+        "exampleTranslation": "Ткань дождевика лёгкая, но очень прочная."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:stolpern",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stolpern",
+        "pos": "verb",
+        "translation": "спотыкаться",
+        "praeteritum": "stolperte",
+        "perfekt": "ist gestolpert",
+        "rektion": "über + Akk.",
+        "chunk": "über etw. (Akk.) stolpern",
+        "chunkTranslation": "споткнуться обо что-то",
+        "example": "Beim Code-Review bin ich über eine seltsame Typdefinition gestolpert.",
+        "exampleTranslation": "На код-ревью я споткнулся о странное определение типа."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:stolz",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stolz",
+        "pos": "adj",
+        "translation": "гордый",
+        "rektion": "auf + Akk.",
+        "chunk": "auf etw. (Akk.) stolz sein",
+        "chunkTranslation": "гордиться чем-то",
+        "example": "Wir sind stolz auf unser neues Produkt – der Launch lief ohne Bugs.",
+        "exampleTranslation": "Мы гордимся нашим новым продуктом: запуск прошёл без багов."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:stoßen-auf",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stoßen",
+        "pos": "verb",
+        "translation": "натолкнуться, наткнуться",
+        "praeteritum": "stieß",
+        "perfekt": "ist gestoßen",
+        "rektion": "auf + Akk.",
+        "hint": "случайно найти / столкнуться",
+        "note": "du stößt; stoßen (hat gestoßen) = толкать",
+        "chunk": "auf ein Problem stoßen",
+        "chunkTranslation": "столкнуться с проблемой",
+        "example": "Bei der Migration auf React 19 sind wir auf ein unerwartetes Problem gestoßen.",
+        "exampleTranslation": "При переходе на React 19 мы столкнулись с неожиданной проблемой."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:stoßzeit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Stoßzeit",
+        "article": "die",
+        "plural": "die Stoßzeiten",
+        "pos": "noun",
+        "translation": "час пик",
+        "example": "Zur Stoßzeit ist die Bahn von Bad Godesberg in die Bonner Innenstadt total voll.",
+        "exampleTranslation": "В час пик поезд из Бад-Годесберга в центр Бонна забит битком."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:straucheln",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "straucheln",
+        "pos": "verb",
+        "translation": "спотыкаться, оступаться",
+        "praeteritum": "strauchelte",
+        "perfekt": "ist gestrauchelt",
+        "hint": "перен., дела идут плохо",
+        "chunk": "ins Straucheln geraten",
+        "chunkTranslation": "забуксовать, начать сбоить",
+        "note": "geraten: geriet, ist geraten",
+        "example": "Das Projekt ist gleich am Anfang ins Straucheln geraten.",
+        "exampleTranslation": "Проект забуксовал в самом начале."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:strecke",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Strecke",
+        "article": "die",
+        "plural": "die Strecken",
+        "pos": "noun",
+        "translation": "расстояние, участок пути",
+        "chunk": "eine Strecke zurücklegen",
+        "chunkTranslation": "преодолеть расстояние",
+        "note": "zurücklegen: legte zurück, hat zurückgelegt",
+        "example": "Mit dem Auto lege ich die Strecke nach Köln in einer halben Stunde zurück.",
+        "exampleTranslation": "На машине я проезжаю путь до Кёльна за полчаса."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:strecken",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "strecken",
+        "pos": "verb",
+        "translation": "растягивать, вытягивать",
+        "praeteritum": "streckte",
+        "perfekt": "hat gestreckt",
+        "example": "Ohne object-fit wird das Bild auf dem Handy unschön gestreckt.",
+        "exampleTranslation": "Без object-fit картинка на телефоне некрасиво растягивается."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:streiten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "streiten",
+        "pos": "verb",
+        "translation": "спорить, ссориться",
+        "praeteritum": "stritt",
+        "perfekt": "hat gestritten",
+        "chunk": "sich mit jdm. über etw. (Akk.) streiten",
+        "chunkTranslation": "спорить с кем-то о чём-то",
+        "hint": "конфликтно; спокойно обсуждать — diskutieren",
+        "example": "Es bringt nichts, sich mit dem Kollegen über den Coding-Style zu streiten – dafür gibt es Prettier.",
+        "exampleTranslation": "Нет смысла спорить с коллегой о стиле кода — для этого есть Prettier."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:streuen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "streuen",
+        "pos": "verb",
+        "translation": "посыпать, рассыпать",
+        "praeteritum": "streute",
+        "perfekt": "hat gestreut",
+        "chunk": "den Gehweg streuen",
+        "chunkTranslation": "посыпать тротуар (солью, песком)",
+        "note": "перен.: Gerüchte streuen — распускать слухи",
+        "example": "Laut Mietvertrag müssen wir bei Glätte den Gehweg vor dem Haus streuen.",
+        "exampleTranslation": "По договору аренды мы обязаны посыпать тротуар перед домом в гололёд."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:stupide",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stupide",
+        "pos": "adj",
+        "translation": "монотонный, отупляющий",
+        "hint": "о работе",
+        "example": "Daten manuell aus Excel zu kopieren ist eine ziemlich stupide Arbeit.",
+        "exampleTranslation": "Вручную копировать данные из Excel — довольно отупляющая работа.",
+        "note": "о человеке «тупой» — обычно dumm, blöd"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:ständig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "ständig",
+        "pos": "adv",
+        "translation": "постоянно",
+        "example": "Die Pipeline bricht ständig ab, weil ein Test flaky ist.",
+        "exampleTranslation": "Пайплайн постоянно падает, потому что один тест нестабильный."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:stürmisch",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stürmisch",
+        "pos": "adj",
+        "translation": "бурный, неспокойный",
+        "chunk": "stürmische Zeiten",
+        "chunkTranslation": "бурные, неспокойные времена",
+        "example": "Die Firma hat stürmische Zeiten hinter sich: neue Führung, Umstrukturierung, Entlassungen.",
+        "exampleTranslation": "У компании позади бурные времена: новое руководство, реструктуризация, увольнения.",
+        "note": "о погоде: stürmisch — штормовой, ветреный"
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:stürzen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "stürzen",
+        "pos": "verb",
+        "translation": "падать (резко), упасть",
+        "praeteritum": "stürzte",
+        "perfekt": "ist gestürzt",
+        "hint": "человек, с травмой",
+        "note": "система «падает» — abstürzen",
+        "example": "Meine Tochter ist auf dem Spielplatz gestürzt und hat sich das Knie aufgeschlagen.",
+        "exampleTranslation": "Дочка упала на детской площадке и разбила коленку."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:suche-nach",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Suche",
+        "article": "die",
+        "plural": "die Suchen",
+        "pos": "noun",
+        "translation": "поиск",
+        "rektion": "nach + Dat.",
+        "chunk": "auf der Suche nach etw. (Dat.) sein",
+        "chunkTranslation": "быть в поиске чего-то",
+        "example": "Ich bin gerade auf der Suche nach einer Stelle als Frontend-Entwickler.",
+        "exampleTranslation": "Я сейчас в поиске работы фронтенд-разработчиком."
+      },
+      "tags": [
+        "noji",
+        "bewerbung",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:sämtlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sämtlich",
+        "pos": "adj",
+        "translation": "все (без исключения)",
+        "note": "обычно во мн. ч.: sämtliche",
+        "example": "Sämtliche Unterlagen habe ich dem Jobcenter schon geschickt.",
+        "exampleTranslation": "Все документы без исключения я уже отправил в Jobcenter."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:säule",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Säule",
+        "article": "die",
+        "plural": "die Säulen",
+        "pos": "noun",
+        "translation": "опора, столп",
+        "chunk": "eine tragende Säule sein",
+        "chunkTranslation": "быть главной опорой",
+        "example": "Automatisierte Tests sind eine tragende Säule unserer Qualitätssicherung.",
+        "exampleTranslation": "Автотесты — главная опора нашего контроля качества.",
+        "hint": "перен.",
+        "note": "буквально: колонна"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:tagesgeschäft",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Tagesgeschäft",
+        "article": "das",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "текучка, повседневные дела",
+        "example": "Neben dem Tagesgeschäft bleibt kaum Zeit für Refactoring.",
+        "exampleTranslation": "Помимо текучки почти не остаётся времени на рефакторинг."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:tamtam",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Tamtam",
+        "article": "das",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "шумиха, суета",
+        "register": "umgs",
+        "chunk": "viel Tamtam um etw. (Akk.) machen",
+        "chunkTranslation": "поднимать шумиху из-за чего-то",
+        "example": "Lass uns nicht so viel Tamtam um einen kleinen Bug machen.",
+        "exampleTranslation": "Давай не будем поднимать столько шума из-за маленького бага."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:tatsächlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "tatsächlich",
+        "pos": "adv",
+        "translation": "действительно, на самом деле",
+        "example": "Der Fehler lag tatsächlich am Cache und nicht am Backend.",
+        "exampleTranslation": "Ошибка действительно была в кэше, а не в бэкенде."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:taubheitsgefühl",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Taubheitsgefühl",
+        "article": "das",
+        "plural": "die Taubheitsgefühle",
+        "pos": "noun",
+        "translation": "онемение",
+        "example": "Seit ein paar Tagen habe ich ein Taubheitsgefühl in den Fingern.",
+        "exampleTranslation": "Уже несколько дней у меня немеют пальцы."
+      },
+      "tags": [
+        "noji",
+        "arzt",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:eintauchen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "eintauchen",
+        "pos": "verb",
+        "translation": "погружаться (в тему)",
+        "praeteritum": "tauchte ein",
+        "perfekt": "ist eingetaucht",
+        "chunk": "in ein Thema eintauchen",
+        "chunkTranslation": "погрузиться в тему",
+        "note": "tauchen — нырять (под воду)",
+        "example": "Bevor ich die Aufgabe schätze, muss ich erst tiefer in das Thema eintauchen.",
+        "exampleTranslation": "Прежде чем оценить задачу, мне нужно сначала глубже погрузиться в тему."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:teig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Teig",
+        "article": "der",
+        "plural": "die Teige",
+        "pos": "noun",
+        "translation": "тесто",
+        "example": "Der Teig für die Pizza muss eine Stunde ruhen.",
+        "exampleTranslation": "Тесто для пиццы должно постоять час."
+      },
+      "tags": [
+        "noji",
+        "essen",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:teilnahme-an",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Teilnahme",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "участие",
+        "rektion": "an + Dat.",
+        "chunk": "die Teilnahme bestätigen",
+        "chunkTranslation": "подтвердить участие",
+        "example": "Bitte bestätigen Sie Ihre Teilnahme an der Schulung bis Freitag.",
+        "exampleTranslation": "Пожалуйста, подтвердите участие в обучении до пятницы."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:teilweise",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "teilweise",
+        "pos": "adv",
+        "translation": "частично",
+        "example": "Das Feature ist erst teilweise umgesetzt, der Rest kommt im nächsten Sprint.",
+        "exampleTranslation": "Фича реализована только частично, остальное — в следующем спринте."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ]
+    },
+    {
+      "externalId": "de:saniert",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "saniert",
+        "pos": "adj",
+        "translation": "отремонтированный",
+        "hint": "о здании/квартире, капремонт",
+        "example": "Die Wohnung ist teilweise saniert: neues Bad, aber alte Fenster.",
+        "exampleTranslation": "Квартира частично отремонтирована: новая ванная, но старые окна."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ]
+    },
+    {
+      "externalId": "de:telefonieren-mit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "telefonieren",
+        "pos": "verb",
+        "translation": "говорить по телефону",
+        "praeteritum": "telefonierte",
+        "perfekt": "hat telefoniert",
+        "rektion": "mit + Dat.",
+        "chunk": "mit jdm. telefonieren",
+        "chunkTranslation": "созвониться с кем-то",
+        "example": "Ich habe gestern mit dem Kunden telefoniert und die Anforderungen geklärt.",
+        "exampleTranslation": "Вчера я созвонился с заказчиком и уточнил требования.",
+        "hint": "позвонить кому-то — jdn. anrufen"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:terminieren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "terminieren",
+        "pos": "verb",
+        "translation": "назначать дату",
+        "praeteritum": "terminierte",
+        "perfekt": "hat terminiert",
+        "register": "formell",
+        "note": "обычно: einen Termin festlegen",
+        "example": "Das Kick-off-Meeting ist für den 15. Januar terminiert.",
+        "exampleTranslation": "Кик-офф назначен на 15 января."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:teufelskreis",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Teufelskreis",
+        "article": "der",
+        "plural": "die Teufelskreise",
+        "pos": "noun",
+        "translation": "порочный круг",
+        "chunk": "aus einem Teufelskreis ausbrechen",
+        "chunkTranslation": "вырваться из порочного круга",
+        "note": "ausbrechen: brach aus, ist ausgebrochen",
+        "example": "Ohne Tests fixen wir Bugs und erzeugen neue – aus diesem Teufelskreis müssen wir ausbrechen.",
+        "exampleTranslation": "Без тестов мы чиним баги и плодим новые — из этого порочного круга надо вырваться."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:theke",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Theke",
+        "article": "die",
+        "plural": "die Theken",
+        "pos": "noun",
+        "translation": "прилавок, стойка",
+        "example": "In der Bäckerei bestellt man direkt an der Theke.",
+        "exampleTranslation": "В пекарне заказывают прямо у прилавка."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:tilgen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "tilgen",
+        "pos": "verb",
+        "translation": "гасить (долг)",
+        "praeteritum": "tilgte",
+        "perfekt": "hat getilgt",
+        "chunk": "einen Kredit tilgen",
+        "chunkTranslation": "погашать кредит",
+        "example": "Den Autokredit tilgen wir mit 250 Euro im Monat.",
+        "exampleTranslation": "Автокредит мы гасим по 250 евро в месяц.",
+        "note": "разг. синоним: abbezahlen"
+      },
+      "tags": [
+        "noji",
+        "geld",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:tinnef",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Tinnef",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "хлам, барахло",
+        "register": "umgs",
+        "example": "Auf dem Flohmarkt gab es leider nur Tinnef.",
+        "exampleTranslation": "На блошином рынке, к сожалению, был один хлам."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "parked": true
+    },
+    {
+      "externalId": "de:tippen-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "tippen",
+        "pos": "verb",
+        "translation": "печатать (на клавиатуре)",
+        "praeteritum": "tippte",
+        "perfekt": "hat getippt",
+        "hint": "набирать текст",
+        "example": "Mit der neuen Tastatur tippe ich deutlich schneller.",
+        "exampleTranslation": "На новой клавиатуре я печатаю заметно быстрее."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:tippen-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "tippen",
+        "pos": "verb",
+        "translation": "предполагать, ставить на",
+        "praeteritum": "tippte",
+        "perfekt": "hat getippt",
+        "hint": "угадывать",
+        "rektion": "auf + Akk.",
+        "register": "umgs",
+        "chunk": "auf etw. (Akk.) tippen",
+        "chunkTranslation": "ставить на что-то (как догадка)",
+        "example": "Ich tippe auf ein Cache-Problem – lokal läuft alles.",
+        "exampleTranslation": "Ставлю на проблему с кэшем — локально всё работает."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ]
+    },
+    {
+      "externalId": "de:topf",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Topf",
+        "article": "der",
+        "plural": "die Töpfe",
+        "pos": "noun",
+        "translation": "кастрюля",
+        "example": "Die Suppe steht noch im Topf auf dem Herd.",
+        "exampleTranslation": "Суп ещё в кастрюле на плите."
+      },
+      "tags": [
+        "noji",
+        "essen",
+        "noun"
+      ]
+    },
+    {
+      "externalId": "de:trachten-nach",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "trachten",
+        "pos": "verb",
+        "translation": "стремиться, жаждать",
+        "praeteritum": "trachtete",
+        "perfekt": "hat getrachtet",
+        "rektion": "nach + Dat.",
+        "note": "высокий стиль, книжное",
+        "chunk": "nach Macht trachten",
+        "chunkTranslation": "жаждать власти",
+        "example": "Manche Manager trachten nur nach Macht und Einfluss.",
+        "exampleTranslation": "Некоторые менеджеры жаждут только власти и влияния."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "parked": true
+    },
+    {
+      "externalId": "de:transparenz",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Transparenz",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "прозрачность",
+        "chunk": "für Transparenz sorgen",
+        "chunkTranslation": "обеспечивать прозрачность",
+        "example": "Ein öffentliches Jira-Board sorgt für Transparenz gegenüber dem Kunden.",
+        "exampleTranslation": "Открытая доска в Jira обеспечивает прозрачность для заказчика."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ]
+    }
+  ]
+}

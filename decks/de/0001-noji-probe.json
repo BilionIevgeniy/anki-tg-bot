@@ -1269,6 +1269,7 @@
         "it",
         "noun"
       ],
+      "parked": true,
       "srs": {
         "ru_de": {
           "state": "review",

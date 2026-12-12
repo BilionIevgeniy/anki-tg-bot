@@ -358,6 +358,28 @@ d('SRS flow (Postgres)', () => {
     expect(after.kind === 'card' ? after.card.template : 'none').not.toBe('article');
   });
 
+  it('parked words leave the queue with progress kept and come back when unparked', async () => {
+    const user = await users.upsert({ id: 580 });
+    await importer.apply(user.id, parseImport(sample([schnell])).data!);
+    const [deck] = await decksSvc.list(user.id);
+    const t = new Date('2026-11-12T09:00:00Z');
+    const first = await queue.next(user, deck!.id, t);
+    if (first.kind !== 'card') throw new Error('expected a card');
+    const res = await review.answer(user.id, first.card.id, Rating.Good, first.card.version, t);
+    if (!res.ok) throw new Error('answer failed');
+    const before = await review.getCard(user.id, first.card.id);
+
+    await importer.apply(user.id, parseImport(sample([{ ...schnell, parked: true }])).data!);
+    const later = new Date('2026-12-30T09:00:00Z');
+    expect((await queue.next(user, deck!.id, later)).kind).not.toBe('card');
+
+    await importer.apply(user.id, parseImport(sample([schnell])).data!);
+    const back = await review.getCard(user.id, first.card.id);
+    expect(back!.card.suspended).toBe(false);
+    expect(back!.card.reps).toBe(before!.card.reps);
+    expect((await queue.next(user, deck!.id, later)).kind).toBe('card');
+  });
+
   it('claims a reminder atomically (two overlapping ticks send it once)', async () => {
     const user = await users.upsert({ id: 558 });
     await importer.apply(user.id, parseImport(sample([schnell])).data!);

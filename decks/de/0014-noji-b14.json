@@ -1642,7 +1642,8 @@
         "noji",
         "alltag",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:knacker",
@@ -1662,7 +1663,8 @@
         "noji",
         "alltag",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:kohäsion",

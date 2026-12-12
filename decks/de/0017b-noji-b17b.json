@@ -21,8 +21,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "schrumpfen"
+      ]
     },
     {
       "externalId": "de:schutz-vor",
@@ -34,15 +33,16 @@
         "pos": "noun",
         "translation": "защита (от)",
         "rektion": "vor + Dat.",
-        "example": "Der Schutz vor Cyberangriffen hat bei uns Priorität.",
-        "exampleTranslation": "Защита от кибератак у нас в приоритете."
+        "example": "Eine Firewall allein bietet keinen ausreichenden Schutz vor Cyberangriffen.",
+        "exampleTranslation": "Один лишь файрвол не даёт достаточной защиты от кибератак.",
+        "chunk": "Schutz vor etw. (Dat.) bieten",
+        "chunkTranslation": "защищать от чего-то"
       },
       "tags": [
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "schutz vor"
+      ]
     },
     {
       "externalId": "de:schwanken",
@@ -53,16 +53,16 @@
         "translation": "колебаться",
         "praeteritum": "schwankte",
         "perfekt": "hat geschwankt",
-        "note": "zwischen A und B schwanken — колебаться в выборе",
+        "note": "auch: zwischen A und B schwanken — колебаться в выборе",
         "example": "Die Serverauslastung schwankt im Laufe des Tages stark.",
-        "exampleTranslation": "Загрузка сервера в течение дня сильно колеблется."
+        "exampleTranslation": "Загрузка сервера в течение дня сильно колеблется.",
+        "hint": "о величинах, ценах"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "schwanken"
+      ]
     },
     {
       "externalId": "de:schweben",
@@ -73,15 +73,14 @@
         "translation": "парить, висеть (в воздухе)",
         "praeteritum": "schwebte",
         "perfekt": "hat geschwebt",
-        "example": "Sobald die Maus über dem Element schwebt, wird der Tooltip angezeigt.",
-        "exampleTranslation": "Как только мышь зависает над элементом, появляется подсказка."
+        "example": "Die Drohne schwebte minutenlang über dem Bürogebäude.",
+        "exampleTranslation": "Дрон несколько минут висел над офисным зданием."
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "schweben"
+      ]
     },
     {
       "externalId": "de:schweigen",
@@ -100,8 +99,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "schweigen"
+      ]
     },
     {
       "externalId": "de:schwindel-1",
@@ -120,8 +118,7 @@
         "noji",
         "arzt",
         "noun"
-      ],
-      "_src": "schwindel"
+      ]
     },
     {
       "externalId": "de:schwindel-2",
@@ -141,8 +138,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:schwören",
@@ -160,8 +156,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "schwören"
+      ]
     },
     {
       "externalId": "de:schädigen",
@@ -170,19 +165,20 @@
         "lemma": "schädigen",
         "pos": "verb",
         "translation": "наносить ущерб, вредить",
-        "hint": "нанести урон чему-то (Akk.)",
+        "hint": "≠ schaden (+ Dat.)",
         "praeteritum": "schädigte",
         "perfekt": "hat geschädigt",
         "rektion": "Akk.",
         "example": "Das Datenleck hat den Ruf der Firma massiv geschädigt.",
-        "exampleTranslation": "Утечка данных сильно повредила репутации фирмы."
+        "exampleTranslation": "Утечка данных сильно подорвала репутацию фирмы.",
+        "chunk": "jds. Ruf schädigen",
+        "chunkTranslation": "подорвать чью-то репутацию"
       },
       "tags": [
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "schädigen"
+      ]
     },
     {
       "externalId": "de:schälen",
@@ -201,8 +197,7 @@
         "alltag",
         "essen",
         "verb"
-      ],
-      "_src": "schälen"
+      ]
     },
     {
       "externalId": "de:sich-schämen",
@@ -210,19 +205,20 @@
       "fields": {
         "lemma": "sich schämen",
         "pos": "verb",
-        "translation": "стыдиться, стесняться",
+        "translation": "стыдиться",
         "praeteritum": "schämte sich",
         "perfekt": "hat sich geschämt",
         "rektion": "für + Akk.",
-        "example": "Krank zu sein ist kein Grund, sich zu schämen.",
-        "exampleTranslation": "Болеть — не повод стыдиться."
+        "example": "Für meinen ersten React-Code von 2020 schäme ich mich heute ein bisschen.",
+        "exampleTranslation": "Своего первого React-кода 2020 года я сегодня немного стыжусь.",
+        "chunk": "sich für etw. (Akk.) schämen",
+        "chunkTranslation": "стыдиться чего-то"
       },
       "tags": [
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "schämen"
+      ]
     },
     {
       "externalId": "de:sich-etw-selbst-beibringen",
@@ -239,8 +235,7 @@
         "noji",
         "bewerbung",
         "phrase"
-      ],
-      "_src": "selbst beibringen"
+      ]
     },
     {
       "externalId": "de:senken",
@@ -259,8 +254,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "senken"
+      ]
     },
     {
       "externalId": "de:serverlast",
@@ -278,8 +272,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "serverlast"
+      ]
     },
     {
       "externalId": "de:sicherheitsbegehung",
@@ -299,7 +292,7 @@
         "office",
         "noun"
       ],
-      "_src": "sicherheitsbegehung"
+      "parked": true
     },
     {
       "externalId": "de:sicherlich",
@@ -315,8 +308,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "sicherlich"
+      ]
     },
     {
       "externalId": "de:sichern-1",
@@ -329,14 +321,15 @@
         "praeteritum": "sicherte",
         "perfekt": "hat gesichert",
         "example": "Du solltest deine Daten regelmäßig auf einer externen Festplatte sichern.",
-        "exampleTranslation": "Тебе стоит регулярно делать резервную копию данных на внешний диск."
+        "exampleTranslation": "Тебе стоит регулярно делать резервную копию данных на внешний диск.",
+        "chunk": "Daten sichern",
+        "chunkTranslation": "делать бэкап данных"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "sichern"
+      ]
     },
     {
       "externalId": "de:sichern-2",
@@ -345,7 +338,7 @@
         "lemma": "sichern",
         "pos": "verb",
         "translation": "обеспечивать, гарантировать",
-        "hint": "закрепить, обеспечить",
+        "hint": "финансирование, место, позицию",
         "praeteritum": "sicherte",
         "perfekt": "hat gesichert",
         "example": "Der neue Großkunde sichert uns die Finanzierung für das nächste Jahr.",
@@ -355,8 +348,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:sicherstellen",
@@ -365,7 +357,7 @@
         "lemma": "sicherstellen",
         "pos": "verb",
         "translation": "обеспечивать, удостоверяться",
-        "hint": "dass …",
+        "hint": "≠ sichern; обычно + dass …",
         "praeteritum": "stellte sicher",
         "perfekt": "hat sichergestellt",
         "example": "Wir müssen sicherstellen, dass das System nach dem Update stabil läuft.",
@@ -375,8 +367,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "sicherstellen"
+      ]
     },
     {
       "externalId": "de:sichtung",
@@ -394,8 +385,7 @@
         "noji",
         "bewerbung",
         "noun"
-      ],
-      "_src": "sichtung"
+      ]
     },
     {
       "externalId": "de:signieren",
@@ -414,8 +404,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "signieren"
+      ]
     },
     {
       "externalId": "de:silbe",
@@ -433,8 +422,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "silbe"
+      ]
     },
     {
       "externalId": "de:singsang",
@@ -445,15 +433,15 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "монотонное напевание, однообразный говор",
-        "example": "Er las den Bericht in einem monotonen Singsang vor.",
-        "exampleTranslation": "Он зачитывал отчёт монотонным голосом нараспев."
+        "example": "Der Kollege las die Release Notes in einem schläfrigen Singsang vor.",
+        "exampleTranslation": "Коллега зачитывал релиз-ноуты сонным монотонным голосом."
       },
       "tags": [
         "noji",
         "office",
         "noun"
       ],
-      "_src": "singsang"
+      "parked": true
     },
     {
       "externalId": "de:umbenennen",
@@ -471,8 +459,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "sinnfremd umbenennen"
+      ]
     },
     {
       "externalId": "de:skizze",
@@ -490,8 +477,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "skizze"
+      ]
     },
     {
       "externalId": "de:skonto-gewähren",
@@ -509,8 +495,7 @@
         "noji",
         "geld",
         "phrase"
-      ],
-      "_src": "skonto gewähren"
+      ]
     },
     {
       "externalId": "de:solch",
@@ -527,8 +512,7 @@
         "noji",
         "office",
         "other"
-      ],
-      "_src": "solch"
+      ]
     },
     {
       "externalId": "de:somit",
@@ -545,8 +529,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "somit"
+      ]
     },
     {
       "externalId": "de:sorgen-für",
@@ -554,20 +537,21 @@
       "fields": {
         "lemma": "sorgen",
         "pos": "verb",
-        "translation": "обеспечивать, заботиться о",
-        "hint": "позаботиться, чтобы было",
+        "translation": "обеспечивать, следить (чтобы)",
+        "hint": "≠ sich sorgen um — волноваться",
         "praeteritum": "sorgte",
         "perfekt": "hat gesorgt",
         "rektion": "für + Akk.",
         "example": "Wer sorgt dafür, dass die Backups jede Nacht laufen?",
-        "exampleTranslation": "Кто следит за тем, чтобы бэкапы запускались каждую ночь?"
+        "exampleTranslation": "Кто следит за тем, чтобы бэкапы запускались каждую ночь?",
+        "chunk": "dafür sorgen, dass …",
+        "chunkTranslation": "проследить, чтобы …"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "sorgen für"
+      ]
     },
     {
       "externalId": "de:sorgfältig",
@@ -583,8 +567,7 @@
         "noji",
         "it",
         "adj"
-      ],
-      "_src": "sorgfältig"
+      ]
     },
     {
       "externalId": "de:abwicklung",
@@ -604,8 +587,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "sorgfältige abwicklung"
+      ]
     },
     {
       "externalId": "de:sowas",
@@ -623,8 +605,7 @@
         "noji",
         "alltag",
         "other"
-      ],
-      "_src": "sowas"
+      ]
     },
     {
       "externalId": "de:soweit",
@@ -635,14 +616,15 @@
         "translation": "насколько (мне известно)",
         "hint": "союз",
         "example": "Soweit ich weiß, läuft der Server wieder.",
-        "exampleTranslation": "Насколько я знаю, сервер снова работает."
+        "exampleTranslation": "Насколько я знаю, сервер снова работает.",
+        "chunk": "soweit ich weiß",
+        "chunkTranslation": "насколько я знаю"
       },
       "tags": [
         "noji",
         "it",
         "other"
-      ],
-      "_src": "soweit"
+      ]
     },
     {
       "externalId": "de:so-weit-sein",
@@ -659,8 +641,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:sowieso",
@@ -676,8 +657,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "sowieso"
+      ]
     },
     {
       "externalId": "de:spaced-repetition",
@@ -695,8 +675,7 @@
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "spaced repetition"
+      ]
     },
     {
       "externalId": "de:spalte",
@@ -715,8 +694,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "spalte"
+      ]
     },
     {
       "externalId": "de:speichern",
@@ -735,8 +713,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "speichern"
+      ]
     },
     {
       "externalId": "de:sperren",
@@ -744,18 +721,19 @@
       "fields": {
         "lemma": "sperren",
         "pos": "verb",
-        "translation": "блокировать; перекрывать",
+        "translation": "блокировать",
         "praeteritum": "sperrte",
         "perfekt": "hat gesperrt",
         "example": "Wir müssen diesen Account aus Sicherheitsgründen sperren.",
-        "exampleTranslation": "Нам нужно заблокировать этот аккаунт из соображений безопасности."
+        "exampleTranslation": "Нам нужно заблокировать этот аккаунт из соображений безопасности.",
+        "hint": "аккаунт, карту",
+        "note": "auch: перекрывать (eine Straße sperren)"
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "sperren"
+      ]
     },
     {
       "externalId": "de:spezialisiert-auf",
@@ -766,14 +744,15 @@
         "translation": "специализирующийся (на)",
         "rektion": "auf + Akk.",
         "example": "Unsere Agentur ist auf barrierefreie Webanwendungen spezialisiert.",
-        "exampleTranslation": "Наше агентство специализируется на доступных веб-приложениях."
+        "exampleTranslation": "Наше агентство специализируется на доступных веб-приложениях.",
+        "chunk": "auf etw. (Akk.) spezialisiert sein",
+        "chunkTranslation": "специализироваться на чём-то"
       },
       "tags": [
         "noji",
         "bewerbung",
         "adj"
-      ],
-      "_src": "spezialisiert auf"
+      ]
     },
     {
       "externalId": "de:sprechen-mit",
@@ -793,8 +772,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "sprechen mit"
+      ]
     },
     {
       "externalId": "de:sprechen-über",
@@ -814,8 +792,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "sprechen über"
+      ]
     },
     {
       "externalId": "de:sprechhemmung",
@@ -829,14 +806,15 @@
         "hint": "≠ Sprachbarriere",
         "note": "обычно во мн. ч.",
         "example": "Regelmäßiges Üben hilft, Sprechhemmungen abzubauen.",
-        "exampleTranslation": "Регулярная практика помогает избавиться от страха говорить."
+        "exampleTranslation": "Регулярная практика помогает избавиться от страха говорить.",
+        "chunk": "Sprechhemmungen abbauen",
+        "chunkTranslation": "преодолевать страх говорить"
       },
       "tags": [
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "sprechhemmungen"
+      ]
     },
     {
       "externalId": "de:sprit",
@@ -855,8 +833,7 @@
         "noji",
         "auto",
         "noun"
-      ],
-      "_src": "sprit"
+      ]
     },
     {
       "externalId": "de:spuren",
@@ -877,7 +854,7 @@
         "office",
         "verb"
       ],
-      "_src": "spurten / spuren"
+      "parked": true
     },
     {
       "externalId": "de:spüren",
@@ -896,8 +873,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "spüren"
+      ]
     },
     {
       "externalId": "de:stakeholder",
@@ -915,8 +891,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "stakeholder"
+      ]
     },
     {
       "externalId": "de:stammen-aus",
@@ -928,15 +903,14 @@
         "praeteritum": "stammte",
         "perfekt": "hat gestammt",
         "rektion": "aus + Dat.",
-        "example": "Diese Daten stammen aus dem alten Legacy-System.",
-        "exampleTranslation": "Эти данные взяты из старой легаси-системы."
+        "example": "Diese Daten stammen aus unserem Legacy-System.",
+        "exampleTranslation": "Эти данные пришли из нашей легаси-системы."
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "stammen"
+      ]
     },
     {
       "externalId": "de:standardmäßig",
@@ -952,8 +926,7 @@
         "noji",
         "it",
         "adv"
-      ],
-      "_src": "standardmäßig"
+      ]
     },
     {
       "externalId": "de:starren",
@@ -965,15 +938,14 @@
         "praeteritum": "starrte",
         "perfekt": "hat gestarrt",
         "rektion": "auf + Akk.",
-        "example": "Er starrte eine Stunde auf den Monitor, ohne den Fehler zu finden.",
+        "example": "Er starrte eine Stunde lang auf den Monitor, ohne den Fehler zu finden.",
         "exampleTranslation": "Он час пялился в монитор, но так и не нашёл ошибку."
       },
       "tags": [
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "starren"
+      ]
     },
     {
       "externalId": "de:starr",
@@ -983,15 +955,14 @@
         "pos": "adj",
         "translation": "жёсткий, негибкий",
         "hint": "о правилах, процессах",
-        "example": "Ein starres Verfahren bremst oft Innovationen.",
-        "exampleTranslation": "Жёсткая процедура часто тормозит инновации."
+        "example": "Unser Release-Prozess ist zu starr: Jeder Hotfix braucht drei Freigaben.",
+        "exampleTranslation": "Наш релизный процесс слишком негибкий: каждый хотфикс требует трёх согласований."
       },
       "tags": [
         "noji",
         "office",
         "adj"
-      ],
-      "_src": "starres verfahren"
+      ]
     },
     {
       "externalId": "de:staub",
@@ -1002,15 +973,16 @@
         "plural": "nur Sg.",
         "pos": "noun",
         "translation": "пыль",
-        "example": "Staub im Serverraum ist ein echtes Problem für die Hardware.",
-        "exampleTranslation": "Пыль в серверной — настоящая проблема для железа."
+        "example": "Am Samstag wische ich Staub und sauge die ganze Wohnung.",
+        "exampleTranslation": "В субботу я вытираю пыль и пылесошу всю квартиру.",
+        "chunk": "Staub wischen",
+        "chunkTranslation": "вытирать пыль"
       },
       "tags": [
         "noji",
         "alltag",
         "noun"
-      ],
-      "_src": "staub"
+      ]
     },
     {
       "externalId": "de:stauchen",
@@ -1029,7 +1001,7 @@
         "it",
         "verb"
       ],
-      "_src": "stauchen"
+      "parked": true
     },
     {
       "externalId": "de:stecken-1",
@@ -1049,8 +1021,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "stecken"
+      ]
     },
     {
       "externalId": "de:stecken-2",
@@ -1070,8 +1041,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:stecken-bleiben",
@@ -1090,8 +1060,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "steckenbleiben"
+      ]
     },
     {
       "externalId": "de:stehen-für",
@@ -1110,8 +1079,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "stehen für"
+      ]
     },
     {
       "externalId": "de:im-vordergrund-stehen",
@@ -1127,8 +1095,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "stehen im vordergrund"
+      ]
     },
     {
       "externalId": "de:stehlen",
@@ -1147,8 +1114,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "stehlen"
+      ]
     },
     {
       "externalId": "de:stellung-beziehen",
@@ -1166,8 +1132,7 @@
         "noji",
         "office",
         "phrase"
-      ],
-      "_src": "stellung beziehen"
+      ]
     },
     {
       "externalId": "de:sterben",
@@ -1186,8 +1151,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "sterben"
+      ]
     },
     {
       "externalId": "de:stets",
@@ -1205,8 +1169,7 @@
         "noji",
         "office",
         "adv"
-      ],
-      "_src": "stets"
+      ]
     },
     {
       "externalId": "de:steuern",
@@ -1226,8 +1189,7 @@
         "noji",
         "it",
         "verb"
-      ],
-      "_src": "steuern"
+      ]
     },
     {
       "externalId": "de:steuerung",
@@ -1245,8 +1207,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "steuerung"
+      ]
     },
     {
       "externalId": "de:stil",
@@ -1264,8 +1225,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "stil"
+      ]
     },
     {
       "externalId": "de:stilllegung",
@@ -1283,8 +1243,7 @@
         "noji",
         "it",
         "noun"
-      ],
-      "_src": "stilllegung"
+      ]
     },
     {
       "externalId": "de:stimmen-1",
@@ -1303,8 +1262,7 @@
         "noji",
         "office",
         "verb"
-      ],
-      "_src": "__none__"
+      ]
     },
     {
       "externalId": "de:stimmen-2",
@@ -1323,22 +1281,7 @@
         "noji",
         "alltag",
         "verb"
-      ],
-      "_src": "stimmen"
-    }
-  ],
-  "_dropped": [
-    {
-      "key": "schweigen von",
-      "reason": "дубль группы schweigen (de:schweigen); «schweigen von» неверно, правильно über + Akk."
-    },
-    {
-      "key": "selbstverständlich ist mir bewusst, dass",
-      "reason": "дубль de:sich-bewusst-sein (шаблонная фраза из письма)"
-    },
-    {
-      "key": "stammen aus",
-      "reason": "дубль группы stammen (de:stammen-aus)"
+      ]
     }
   ]
 }

@@ -100,7 +100,8 @@
         "noji",
         "office",
         "adv"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:basteln",
@@ -593,7 +594,8 @@
         "noji",
         "alltag",
         "verb"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:begeisterung-auslösen",
@@ -1182,7 +1184,8 @@
         "noji",
         "office",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:beliebig",

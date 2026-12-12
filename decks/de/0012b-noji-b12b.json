@@ -64,7 +64,8 @@
         "noji",
         "alltag",
         "verb"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:streichen",
@@ -717,7 +718,8 @@
         "noji",
         "alltag",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:fleißig",
@@ -1248,7 +1250,8 @@
         "noji",
         "alltag",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:geeignet",

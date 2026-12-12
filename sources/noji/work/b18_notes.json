@@ -1,0 +1,1130 @@
+{
+  "schemaVersion": 1,
+  "deck": {
+    "key": "de",
+    "name": "Deutsch 🇩🇪"
+  },
+  "notes": [
+    {
+      "externalId": "de:traurig-über",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "traurig",
+        "pos": "adj",
+        "translation": "грустный, огорчённый",
+        "rektion": "über + Akk.",
+        "chunk": "über etw. (Akk.) traurig sein",
+        "chunkTranslation": "огорчаться из-за чего-то",
+        "example": "Das ganze Team war traurig über das Ende des Projekts.",
+        "exampleTranslation": "Вся команда грустила из-за закрытия проекта."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ],
+      "_src": "traurig über"
+    },
+    {
+      "externalId": "de:treffen-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "treffen",
+        "pos": "verb",
+        "translation": "встречать",
+        "praeteritum": "traf",
+        "perfekt": "hat getroffen",
+        "hint": "увидеться с кем-то",
+        "note": "du triffst",
+        "chunk": "sich mit jdm. treffen",
+        "chunkTranslation": "встретиться с кем-то",
+        "example": "Nach dem Sprint-Review treffen wir uns mit dem Team in der Kneipe.",
+        "exampleTranslation": "После спринт-ревью мы встречаемся с командой в баре."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "treffen"
+    },
+    {
+      "externalId": "de:treffen-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "treffen",
+        "pos": "verb",
+        "translation": "задевать, ударить по",
+        "praeteritum": "traf",
+        "perfekt": "hat getroffen",
+        "hint": "о неприятности",
+        "note": "du triffst",
+        "chunk": "jdn. hart treffen",
+        "chunkTranslation": "сильно ударить по кому-то",
+        "example": "Der Ausfall des Servers hat uns im schlechtesten Moment getroffen.",
+        "exampleTranslation": "Падение сервера ударило по нам в самый неподходящий момент."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:trennen-von",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "trennen",
+        "pos": "verb",
+        "translation": "отделять, разделять",
+        "praeteritum": "trennte",
+        "perfekt": "hat getrennt",
+        "rektion": "von + Dat.",
+        "chunk": "etw. von etw. (Dat.) trennen",
+        "chunkTranslation": "отделять что-то от чего-то",
+        "note": "sich trennen von — расставаться",
+        "example": "Wir trennen die Geschäftslogik strikt von der UI.",
+        "exampleTranslation": "Мы строго отделяем бизнес-логику от UI."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "trennen von"
+    },
+    {
+      "externalId": "de:trennung-von",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Trennung",
+        "article": "die",
+        "plural": "die Trennungen",
+        "pos": "noun",
+        "translation": "отделение, разделение",
+        "rektion": "von + Dat.",
+        "hint": "разделить на части",
+        "note": "также: расставание (в отношениях)",
+        "example": "Die Trennung von Frontend und Backend erleichtert das Deployment.",
+        "exampleTranslation": "Разделение фронтенда и бэкенда упрощает деплой."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "trennung von"
+    },
+    {
+      "externalId": "de:tätigen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "tätigen",
+        "pos": "verb",
+        "translation": "совершать, осуществлять",
+        "praeteritum": "tätigte",
+        "perfekt": "hat getätigt",
+        "register": "formell",
+        "chunk": "eine Überweisung tätigen",
+        "chunkTranslation": "совершить перевод (денег)",
+        "example": "Die Überweisung für die Kaution tätige ich morgen früh.",
+        "exampleTranslation": "Перевод залога я сделаю завтра утром."
+      },
+      "tags": [
+        "noji",
+        "geld",
+        "verb"
+      ],
+      "_src": "tätigen"
+    },
+    {
+      "externalId": "de:täuschung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Täuschung",
+        "article": "die",
+        "plural": "die Täuschungen",
+        "pos": "noun",
+        "translation": "обман, иллюзия",
+        "chunk": "eine optische Täuschung",
+        "chunkTranslation": "оптическая иллюзия",
+        "example": "Die zwei Linien sind gleich lang – das ist nur eine optische Täuschung.",
+        "exampleTranslation": "Две линии одинаковой длины — это просто оптическая иллюзия."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "täuschung"
+    },
+    {
+      "externalId": "de:tüchtigkeit",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Tüchtigkeit",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "деловитость, усердие",
+        "example": "Ihre Tüchtigkeit hat das Team durch den schwierigen Release gebracht.",
+        "exampleTranslation": "Её деловитость провела команду через тяжёлый релиз."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ],
+      "parked": true,
+      "_src": "tüchtigkeit"
+    },
+    {
+      "externalId": "de:tücke",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Tücke",
+        "article": "die",
+        "plural": "die Tücken",
+        "pos": "noun",
+        "translation": "подвох, каверза",
+        "chunk": "seine Tücken haben",
+        "chunkTranslation": "иметь свои подвохи",
+        "note": "чаще во мн. ч.",
+        "example": "Server-Side Rendering hat so seine Tücken.",
+        "exampleTranslation": "У серверного рендеринга есть свои подвохи."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "tücken"
+    },
+    {
+      "externalId": "de:tückisch",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "tückisch",
+        "pos": "adj",
+        "translation": "коварный",
+        "example": "Race Conditions sind tückisch, weil sie nur selten auftreten.",
+        "exampleTranslation": "Состояния гонки коварны, потому что проявляются лишь изредка."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "tückisch"
+    },
+    {
+      "externalId": "de:türklinke",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Türklinke",
+        "article": "die",
+        "plural": "die Türklinken",
+        "pos": "noun",
+        "translation": "дверная ручка",
+        "example": "Die Türklinke im Bad ist locker, ich schreibe dem Vermieter.",
+        "exampleTranslation": "Дверная ручка в ванной расшаталась, напишу арендодателю."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "türklinke"
+    },
+    {
+      "externalId": "de:umbringen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umbringen",
+        "pos": "verb",
+        "translation": "убивать",
+        "praeteritum": "brachte um",
+        "perfekt": "hat umgebracht",
+        "note": "перен., umgs: die Performance umbringen — «убить» производительность",
+        "example": "Eine falsche Abfrage kann die Performance der Datenbank umbringen.",
+        "exampleTranslation": "Неправильный запрос может «убить» производительность базы данных."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "umbringen"
+    },
+    {
+      "externalId": "de:umbruch",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Umbruch",
+        "article": "der",
+        "plural": "die Umbrüche",
+        "pos": "noun",
+        "translation": "перелом, коренные перемены",
+        "chunk": "sich im Umbruch befinden",
+        "chunkTranslation": "переживать коренные перемены",
+        "example": "Die Branche befindet sich durch KI gerade im Umbruch.",
+        "exampleTranslation": "Из-за ИИ отрасль сейчас переживает коренные перемены."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ],
+      "_src": "umbruch"
+    },
+    {
+      "externalId": "de:umdeuten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umdeuten",
+        "pos": "verb",
+        "translation": "переосмыслить, истолковать иначе",
+        "praeteritum": "deutete um",
+        "perfekt": "hat umgedeutet",
+        "chunk": "etw. als etw. umdeuten",
+        "chunkTranslation": "выдать что-то за что-то",
+        "example": "Wir können den Bug nicht einfach als Feature umdeuten.",
+        "exampleTranslation": "Мы не можем просто выдать баг за фичу."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "umdeuten"
+    },
+    {
+      "externalId": "de:umfang",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Umfang",
+        "article": "der",
+        "plural": "die Umfänge",
+        "pos": "noun",
+        "translation": "объём, масштаб",
+        "chunk": "den Umfang unterschätzen",
+        "chunkTranslation": "недооценить объём",
+        "example": "Wir haben den Umfang der Aufgabe deutlich unterschätzt.",
+        "exampleTranslation": "Мы сильно недооценили объём задачи."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "umfang"
+    },
+    {
+      "externalId": "de:umgebung-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Umgebung",
+        "article": "die",
+        "plural": "die Umgebungen",
+        "pos": "noun",
+        "translation": "среда, окружение",
+        "hint": "IT: dev/staging/prod",
+        "example": "In welcher Umgebung tritt der Fehler auf – lokal oder auf Staging?",
+        "exampleTranslation": "В какой среде возникает ошибка — локально или на стейджинге?"
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "umgebung"
+    },
+    {
+      "externalId": "de:umgebung-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Umgebung",
+        "article": "die",
+        "plural": "die Umgebungen",
+        "pos": "noun",
+        "translation": "окрестности",
+        "hint": "вокруг города",
+        "example": "In der Umgebung von Bonn gibt es viele schöne Wanderwege.",
+        "exampleTranslation": "В окрестностях Бонна много красивых пешеходных маршрутов."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "noun"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:umkommen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umkommen",
+        "pos": "verb",
+        "translation": "погибать",
+        "praeteritum": "kam um",
+        "perfekt": "ist umgekommen",
+        "chunk": "bei einem Unfall umkommen",
+        "chunkTranslation": "погибнуть в аварии",
+        "example": "Bei dem Unfall auf der A565 ist zum Glück niemand umgekommen.",
+        "exampleTranslation": "В аварии на A565, к счастью, никто не погиб."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "verb"
+      ],
+      "_src": "umkommen"
+    },
+    {
+      "externalId": "de:umsatz",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Umsatz",
+        "article": "der",
+        "plural": "die Umsätze",
+        "pos": "noun",
+        "translation": "оборот, выручка",
+        "chunk": "den Umsatz steigern",
+        "chunkTranslation": "увеличить оборот",
+        "example": "Mit dem neuen Checkout konnte der Shop seinen Umsatz deutlich steigern.",
+        "exampleTranslation": "С новым чекаутом магазин смог заметно увеличить оборот."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "geld",
+        "noun"
+      ],
+      "_src": "umsatz"
+    },
+    {
+      "externalId": "de:umsetzen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umsetzen",
+        "pos": "verb",
+        "translation": "реализовать, воплощать",
+        "praeteritum": "setzte um",
+        "perfekt": "hat umgesetzt",
+        "chunk": "einen Plan umsetzen",
+        "chunkTranslation": "реализовать план",
+        "example": "Den Plan setzen wir gleich im nächsten Sprint um.",
+        "exampleTranslation": "Этот план мы реализуем уже в следующем спринте."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "umsetzen"
+    },
+    {
+      "externalId": "de:umsetzung",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Umsetzung",
+        "article": "die",
+        "plural": "die Umsetzungen",
+        "pos": "noun",
+        "translation": "реализация, воплощение",
+        "example": "Die Umsetzung des Designs hat länger gedauert als geplant.",
+        "exampleTranslation": "Реализация дизайна заняла больше времени, чем планировалось."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "noun"
+      ],
+      "_src": "umsetzung"
+    },
+    {
+      "externalId": "de:umsicht",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Umsicht",
+        "article": "die",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "осмотрительность",
+        "example": "Bei Änderungen an fremdem Legacy-Code ist große Umsicht geboten.",
+        "exampleTranslation": "При изменениях в чужом легаси-коде нужна большая осмотрительность."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ],
+      "_src": "umsicht"
+    },
+    {
+      "externalId": "de:umsonst-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umsonst",
+        "pos": "adv",
+        "translation": "бесплатно",
+        "hint": "без оплаты",
+        "example": "Die App kann man umsonst herunterladen, nur Premium kostet extra.",
+        "exampleTranslation": "Приложение можно скачать бесплатно, платно только премиум."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adv"
+      ],
+      "_src": "umsonst"
+    },
+    {
+      "externalId": "de:umsonst-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umsonst",
+        "pos": "adv",
+        "translation": "напрасно, зря",
+        "hint": "без результата",
+        "example": "Die ganze Arbeit war umsonst, weil der Kunde das Feature gestrichen hat.",
+        "exampleTranslation": "Вся работа была напрасной: заказчик вычеркнул фичу."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adv"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:umstand",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Umstand",
+        "article": "der",
+        "plural": "die Umstände",
+        "pos": "noun",
+        "translation": "обстоятельство",
+        "chunk": "wegen unvorhergesehener Umstände",
+        "chunkTranslation": "из-за непредвиденных обстоятельств",
+        "note": "unter Umständen — возможно, при определённых условиях",
+        "example": "Wegen unvorhergesehener Umstände wird das Deployment verschoben.",
+        "exampleTranslation": "Из-за непредвиденных обстоятельств деплой переносится."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ],
+      "_src": "umstand"
+    },
+    {
+      "externalId": "de:umstritten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umstritten",
+        "pos": "adj",
+        "translation": "спорный",
+        "example": "Ob wir Redux noch brauchen, ist im Team umstritten.",
+        "exampleTranslation": "Нужен ли нам ещё Redux — в команде вопрос спорный."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "umstritten"
+    },
+    {
+      "externalId": "de:umwandeln",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umwandeln",
+        "pos": "verb",
+        "translation": "преобразовывать",
+        "praeteritum": "wandelte um",
+        "perfekt": "hat umgewandelt",
+        "rektion": "in + Akk.",
+        "chunk": "etw. in etw. (Akk.) umwandeln",
+        "chunkTranslation": "преобразовать что-то во что-то",
+        "example": "Wir wandeln das JSON-Objekt in eine CSV-Datei um.",
+        "exampleTranslation": "Мы преобразуем JSON-объект в CSV-файл."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "umwandeln"
+    },
+    {
+      "externalId": "de:umwerfend",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "umwerfend",
+        "pos": "adj",
+        "translation": "потрясающий, сногсшибательный",
+        "example": "Die Verkaufszahlen in diesem Monat sind einfach umwerfend.",
+        "exampleTranslation": "Продажи в этом месяце просто потрясающие."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ],
+      "_src": "umwerfend"
+    },
+    {
+      "externalId": "de:unbeeinträchtigt",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unbeeinträchtigt",
+        "pos": "adj",
+        "translation": "незатронутый, без помех",
+        "example": "Während des Updates läuft das System unbeeinträchtigt weiter.",
+        "exampleTranslation": "Во время обновления система продолжает работать без помех."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "parked": true,
+      "_src": "unbeeinträchtigt"
+    },
+    {
+      "externalId": "de:unbefugt",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unbefugt",
+        "pos": "adj",
+        "translation": "посторонний, несанкционированный",
+        "chunk": "unbefugter Zugriff",
+        "chunkTranslation": "несанкционированный доступ",
+        "example": "Zwei-Faktor-Authentifizierung schützt vor unbefugtem Zugriff.",
+        "exampleTranslation": "Двухфакторная аутентификация защищает от несанкционированного доступа."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "unbefugt"
+    },
+    {
+      "externalId": "de:unbestritten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unbestritten",
+        "pos": "adj",
+        "translation": "бесспорный, неоспоримый",
+        "example": "Es ist unbestritten, dass TypeScript viele Fehler früh abfängt.",
+        "exampleTranslation": "Бесспорно, что TypeScript рано отлавливает многие ошибки."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "unbestritten"
+    },
+    {
+      "externalId": "de:und-zwar",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "und zwar",
+        "pos": "phrase",
+        "translation": "а именно",
+        "example": "Ich sehe das etwas anders, und zwar aus folgendem Grund.",
+        "exampleTranslation": "Я вижу это немного иначе, а именно по следующей причине."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ],
+      "_src": "und zwar"
+    },
+    {
+      "externalId": "de:sich-uneinig-sein",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sich (Dat.) uneinig sein",
+        "pos": "phrase",
+        "translation": "расходиться во мнениях",
+        "rektion": "über + Akk.",
+        "example": "Die beiden Entwickler sind sich über das State-Management uneinig.",
+        "exampleTranslation": "Два разработчика расходятся во мнениях насчёт стейт-менеджмента."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ],
+      "_src": "uneinig sein"
+    },
+    {
+      "externalId": "de:unerlässlich",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unerlässlich",
+        "pos": "adj",
+        "translation": "необходимый, обязательный",
+        "chunk": "für etw. (Akk.) unerlässlich sein",
+        "chunkTranslation": "быть необходимым для чего-то",
+        "example": "Gute Dokumentation ist für das Onboarding unerlässlich.",
+        "exampleTranslation": "Хорошая документация необходима для онбординга."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "unerlässlich"
+    },
+    {
+      "externalId": "de:unfertig",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unfertig",
+        "pos": "adj",
+        "translation": "недоделанный, незавершённый",
+        "example": "Das Feature ist noch unfertig und nicht bereit für das Deployment.",
+        "exampleTranslation": "Фича ещё недоделана и не готова к деплою."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "unfertig"
+    },
+    {
+      "externalId": "de:ungebremst",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "ungebremst",
+        "pos": "adj",
+        "translation": "безудержный, неослабевающий",
+        "example": "Der Strom neuer Tickets ging nach dem Release ungebremst weiter.",
+        "exampleTranslation": "Поток новых тикетов после релиза не ослабевал."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ],
+      "_src": "ungebremst"
+    },
+    {
+      "externalId": "de:ungewollt",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "ungewollt",
+        "pos": "adj",
+        "translation": "непреднамеренный, нечаянный",
+        "example": "Beim Bibliotheksupdate haben wir ungewollt einen Bug eingebaut.",
+        "exampleTranslation": "При обновлении библиотеки мы нечаянно внесли баг."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "ungewollt"
+    },
+    {
+      "externalId": "de:unhaltbar",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unhaltbar",
+        "pos": "adj",
+        "translation": "нетерпимый, несостоятельный",
+        "hint": "так дальше нельзя",
+        "example": "Ladezeiten von zehn Sekunden sind für die Nutzer unhaltbar.",
+        "exampleTranslation": "Загрузка по десять секунд для пользователей недопустима."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ],
+      "_src": "unhaltbar"
+    },
+    {
+      "externalId": "de:unkonventionell",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unkonventionell",
+        "pos": "adj",
+        "translation": "нестандартный, нетрадиционный",
+        "chunk": "ein unkonventioneller Ansatz",
+        "chunkTranslation": "нестандартный подход",
+        "example": "Für dieses Problem brauchen wir einen unkonventionellen Ansatz.",
+        "exampleTranslation": "Для этой проблемы нам нужен нестандартный подход."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ],
+      "_src": "unkonventionell"
+    },
+    {
+      "externalId": "de:unliebsam",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unliebsam",
+        "pos": "adj",
+        "translation": "неприятный, нежелательный",
+        "example": "Nach dem Dependency-Update sind wir auf einen unliebsamen Bug gestoßen.",
+        "exampleTranslation": "После обновления зависимостей мы наткнулись на неприятный баг."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "adj"
+      ],
+      "_src": "unliebsam"
+    },
+    {
+      "externalId": "de:unmittelbar-1",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unmittelbar",
+        "pos": "adj",
+        "translation": "немедленно, сразу",
+        "hint": "по времени",
+        "example": "Nach dem Alarm haben wir unmittelbar mit der Fehlersuche begonnen.",
+        "exampleTranslation": "После алерта мы сразу приступили к поиску ошибки."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ],
+      "_src": "unmittelbar"
+    },
+    {
+      "externalId": "de:unmittelbar-2",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unmittelbar",
+        "pos": "adj",
+        "translation": "непосредственный, прямой",
+        "hint": "по месту, без посредников",
+        "chunk": "in unmittelbarer Nähe",
+        "chunkTranslation": "в непосредственной близости",
+        "example": "Die Kita liegt in unmittelbarer Nähe unserer Wohnung.",
+        "exampleTranslation": "Детсад находится в непосредственной близости от нашей квартиры."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ],
+      "_src": "__none__"
+    },
+    {
+      "externalId": "de:detektieren",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "detektieren",
+        "pos": "verb",
+        "translation": "обнаруживать, выявлять",
+        "praeteritum": "detektierte",
+        "perfekt": "hat detektiert",
+        "register": "formell",
+        "note": "обычно: erkennen",
+        "example": "Das Monitoring muss Ausfälle unmittelbar detektieren.",
+        "exampleTranslation": "Мониторинг должен немедленно обнаруживать сбои."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "unmittelbar detektieren"
+    },
+    {
+      "externalId": "de:unmut",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "Unmut",
+        "article": "der",
+        "plural": "nur Sg.",
+        "pos": "noun",
+        "translation": "недовольство",
+        "chunk": "für Unmut sorgen",
+        "chunkTranslation": "вызывать недовольство",
+        "example": "Die langsamen Ladezeiten sorgen bei den Nutzern für Unmut.",
+        "exampleTranslation": "Медленная загрузка вызывает недовольство пользователей."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "noun"
+      ],
+      "_src": "unmut"
+    },
+    {
+      "externalId": "de:unscheinbar",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unscheinbar",
+        "pos": "adj",
+        "translation": "неприметный",
+        "example": "Das Bürgeramt ist in einem völlig unscheinbaren Gebäude.",
+        "exampleTranslation": "Бюргерамт находится в совершенно неприметном здании."
+      },
+      "tags": [
+        "noji",
+        "alltag",
+        "adj"
+      ],
+      "_src": "unscheinbar"
+    },
+    {
+      "externalId": "de:unter-anderem",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unter anderem",
+        "pos": "phrase",
+        "translation": "в том числе, среди прочего",
+        "note": "сокр. u. a.",
+        "example": "Unser System unterstützt unter anderem OAuth-Login.",
+        "exampleTranslation": "Наша система поддерживает, в том числе, вход через OAuth."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ],
+      "_src": "unter anderem"
+    },
+    {
+      "externalId": "de:unter-die-lupe-nehmen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "etw. unter die Lupe nehmen",
+        "pos": "phrase",
+        "translation": "тщательно изучить",
+        "note": "nehmen: nahm, hat genommen; du nimmst",
+        "example": "Wir müssen den Code genauer unter die Lupe nehmen, um den Fehler zu finden.",
+        "exampleTranslation": "Нам нужно тщательно изучить код, чтобы найти ошибку."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "phrase"
+      ],
+      "_src": "unter die lupe nehmen"
+    },
+    {
+      "externalId": "de:unter-vier-augen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unter vier Augen",
+        "pos": "phrase",
+        "translation": "с глазу на глаз",
+        "example": "Können wir das nach dem Daily kurz unter vier Augen besprechen?",
+        "exampleTranslation": "Можем обсудить это после дейли коротко с глазу на глаз?"
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ],
+      "_src": "unter vier augen"
+    },
+    {
+      "externalId": "de:unter-zugzwang-setzen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "jdn. unter Zugzwang setzen",
+        "pos": "phrase",
+        "translation": "вынудить действовать, загнать в угол",
+        "example": "Der Kunde hat uns mit der neuen Deadline unter Zugzwang gesetzt.",
+        "exampleTranslation": "Новым дедлайном заказчик вынудил нас срочно действовать."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "phrase"
+      ],
+      "_src": "unter zugzwang setzen"
+    },
+    {
+      "externalId": "de:unterbrechen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unterbrechen",
+        "pos": "verb",
+        "translation": "прерывать, перебивать",
+        "praeteritum": "unterbrach",
+        "perfekt": "hat unterbrochen",
+        "note": "du unterbrichst; неотделяемая",
+        "example": "Entschuldigung, dass ich dich unterbreche, aber das Deployment ist fehlgeschlagen.",
+        "exampleTranslation": "Извини, что перебиваю, но деплой упал."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "unterbrechen"
+    },
+    {
+      "externalId": "de:unterbreiten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unterbreiten",
+        "pos": "verb",
+        "translation": "представить (предложение)",
+        "praeteritum": "unterbreitete",
+        "perfekt": "hat unterbreitet",
+        "register": "formell",
+        "chunk": "jdm. ein Angebot unterbreiten",
+        "chunkTranslation": "сделать кому-то предложение",
+        "example": "Wir werden dem Kunden bis Freitag ein neues Angebot unterbreiten.",
+        "exampleTranslation": "До пятницы мы представим клиенту новое предложение."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "unterbreiten"
+    },
+    {
+      "externalId": "de:unterbringen",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unterbringen",
+        "pos": "verb",
+        "translation": "размещать, помещать",
+        "praeteritum": "brachte unter",
+        "perfekt": "hat untergebracht",
+        "hint": "найти место",
+        "example": "Im Header kann ich den neuen Button nicht mehr unterbringen.",
+        "exampleTranslation": "В хедере мне уже некуда поместить новую кнопку."
+      },
+      "tags": [
+        "noji",
+        "it",
+        "verb"
+      ],
+      "_src": "unterbringen"
+    },
+    {
+      "externalId": "de:sich-unterhalten",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "sich unterhalten",
+        "pos": "verb",
+        "translation": "беседовать, разговаривать",
+        "praeteritum": "unterhielt sich",
+        "perfekt": "hat sich unterhalten",
+        "note": "du unterhältst dich",
+        "chunk": "sich mit jdm. über etw. (Akk.) unterhalten",
+        "chunkTranslation": "побеседовать с кем-то о чём-то",
+        "example": "Nach dem Release unterhalten wir uns mit dem Team über den Projektverlauf.",
+        "exampleTranslation": "После релиза мы поговорим с командой о ходе проекта."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "unterhalten mit"
+    },
+    {
+      "externalId": "de:unterhaltsam",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "unterhaltsam",
+        "pos": "adj",
+        "translation": "занимательный, интересный",
+        "example": "Der Vortrag auf dem Meetup war fachlich stark und trotzdem unterhaltsam.",
+        "exampleTranslation": "Доклад на митапе был сильным по содержанию и при этом занимательным."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "adj"
+      ],
+      "_src": "unterhaltsam"
+    },
+    {
+      "externalId": "de:übergeben",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "übergeben",
+        "pos": "verb",
+        "translation": "передавать, вручать",
+        "praeteritum": "übergab",
+        "perfekt": "hat übergeben",
+        "note": "du übergibst; sich übergeben — рвать (тошнить)",
+        "chunk": "jdm. die Unterlagen übergeben",
+        "chunkTranslation": "передать кому-то документы",
+        "example": "Beim Termin habe ich der Sachbearbeiterin alle Unterlagen übergeben.",
+        "exampleTranslation": "На приёме я передал сотруднице все документы."
+      },
+      "tags": [
+        "noji",
+        "behörde",
+        "verb"
+      ],
+      "_src": "unterlagen übergeben  an"
+    },
+    {
+      "externalId": "de:untermauern",
+      "type": "vocab_de",
+      "fields": {
+        "lemma": "untermauern",
+        "pos": "verb",
+        "translation": "подкреплять, обосновывать",
+        "praeteritum": "untermauerte",
+        "perfekt": "hat untermauert",
+        "chunk": "etw. mit Zahlen untermauern",
+        "chunkTranslation": "подкрепить что-то цифрами",
+        "example": "Untermauere deinen Vorschlag mit Zahlen aus dem Monitoring.",
+        "exampleTranslation": "Подкрепи своё предложение цифрами из мониторинга."
+      },
+      "tags": [
+        "noji",
+        "office",
+        "verb"
+      ],
+      "_src": "untermauern mit zahlen"
+    }
+  ],
+  "_dropped": [
+    {
+      "key": "umfassende auswertung",
+      "reason": "дубль de:auswertung"
+    },
+    {
+      "key": "umgehende maßnahmen ergreifen",
+      "reason": "дубль de:maßnahmen-ergreifen"
+    },
+    {
+      "key": "umsatz des unternehmens",
+      "reason": "дубль de:umsatz"
+    },
+    {
+      "key": "unhöflich",
+      "reason": "дубль de:unhöflich"
+    },
+    {
+      "key": "unter einhaltung",
+      "reason": "дубль de:einhaltung"
+    },
+    {
+      "key": "unterbrechen bei",
+      "reason": "дубль de:unterbrechen"
+    }
+  ]
+}

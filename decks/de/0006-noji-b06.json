@@ -745,7 +745,8 @@
         "noji",
         "it",
         "verb"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:anerkennung-finden",
@@ -1581,7 +1582,8 @@
         "noji",
         "office",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:anschlag-2",

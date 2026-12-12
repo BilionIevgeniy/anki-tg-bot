@@ -40,15 +40,19 @@ function stable(value: unknown): string {
 
 export function contentHash(n: ImportNote): string {
   const reverse = n.type === 'basic' ? n.reverse : undefined;
+  const parked = n.parked ? true : undefined;
   return createHash('sha256')
-    .update(stable({ type: n.type, fields: n.fields, tags: n.tags, reverse }))
+    .update(stable({ type: n.type, fields: n.fields, tags: n.tags, reverse, parked }))
     .digest('hex')
     .slice(0, 32);
 }
 
 function noteFields(n: ImportNote): Record<string, unknown> {
-  // `reverse` lives in fields so templatesFor() can see it later
-  return n.type === 'basic' ? { ...n.fields, reverse: n.reverse } : { ...n.fields };
+  // `reverse` and `parked` live in fields so templatesFor() can see them later
+  const f: Record<string, unknown> =
+    n.type === 'basic' ? { ...n.fields, reverse: n.reverse } : { ...n.fields };
+  if (n.parked) f.parked = true;
+  return f;
 }
 
 function srsFor(n: ImportNote, template: Template): SrsState | undefined {

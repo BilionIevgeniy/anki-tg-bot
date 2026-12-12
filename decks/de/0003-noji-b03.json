@@ -1187,6 +1187,7 @@
         "geld",
         "noun"
       ],
+      "parked": true,
       "srs": {
         "ru_de": {
           "state": "review",
@@ -1279,6 +1280,7 @@
         "alltag",
         "verb"
       ],
+      "parked": true,
       "srs": {
         "ru_de": {
           "state": "review",

@@ -583,7 +583,8 @@
         "noji",
         "alltag",
         "other"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:passen",

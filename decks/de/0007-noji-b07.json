@@ -1196,7 +1196,8 @@
         "noji",
         "alltag",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:ausdauer",

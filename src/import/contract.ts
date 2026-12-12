@@ -75,11 +75,18 @@ const externalId = z
 
 const tags = z.array(z.string().trim().min(1).max(50)).max(20).default([]);
 
+/**
+ * Parked ("отложено"): the word is not needed now (e.g. rare/bookish before C1). All its cards
+ * are suspended, progress is kept; removing the flag brings them back.
+ */
+const parked = z.boolean().optional();
+
 export const vocabDeNote = z.object({
   externalId,
   type: z.literal('vocab_de'),
   fields: vocabDeFields,
   tags,
+  parked,
   /** Keys: "de_ru" | "ru_de" | "article" */
   srs: z.partialRecord(z.enum(['de_ru', 'ru_de', 'article']), srsState).optional(),
 });
@@ -89,6 +96,7 @@ export const basicNote = z.object({
   type: z.literal('basic'),
   fields: basicFields,
   tags,
+  parked,
   /** Also create the back→front card. */
   reverse: z.boolean().default(false),
   srs: z.partialRecord(z.enum(['fwd', 'rev']), srsState).optional(),

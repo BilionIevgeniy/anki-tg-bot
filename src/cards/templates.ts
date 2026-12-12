@@ -14,6 +14,8 @@ export interface NoteLike {
 }
 
 export function templatesFor(note: NoteLike): Template[] {
+  // parked word ("отложено"): no active cards, existing ones get suspended
+  if (note.fields.parked === true) return [];
   if (note.type === 'vocab_de') {
     const f = note.fields as VocabDeFields;
     const list: Template[] = ['de_ru', 'ru_de'];

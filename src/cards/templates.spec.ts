@@ -31,6 +31,11 @@ describe('templates', () => {
     expect(templatesFor({ type: 'basic', fields: {}, reverse: true })).toEqual(['fwd', 'rev']);
   });
 
+  it('parked words have no active cards', () => {
+    expect(templatesFor({ ...geraet, fields: { ...geraet.fields, parked: true } })).toEqual([]);
+    expect(templatesFor({ type: 'basic', fields: { parked: true }, reverse: true })).toEqual([]);
+  });
+
   it('renders and escapes HTML', () => {
     expect(renderFront(geraet, 'de_ru')).toBe('<b>das Gerät</b>');
     expect(renderFront(geraet, 'article')).toContain('___ Gerät');

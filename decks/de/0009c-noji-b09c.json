@@ -580,7 +580,8 @@
         "noji",
         "office",
         "phrase"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:beamte",

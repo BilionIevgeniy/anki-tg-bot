@@ -180,7 +180,8 @@
         "noji",
         "it",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:scheinen-1",
@@ -239,7 +240,8 @@
         "noji",
         "alltag",
         "noun"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:scheu",
@@ -481,7 +483,8 @@
         "noji",
         "alltag",
         "verb"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:schlussendlich",

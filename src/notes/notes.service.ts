@@ -66,6 +66,8 @@ export class NotesService {
       // the reverse switch is a deck-file setting, not editable here
       fields = { ...res.data, reverse: !!(note.fields as { reverse?: boolean }).reverse };
     }
+    // parked is a deck-file setting too: an edit in the Mini App keeps it
+    if ((note.fields as { parked?: boolean }).parked === true) fields = { ...fields, parked: true };
 
     const done = await this.db.transaction(async (tx) => {
       // same lock as the import: a deck sync running right now cannot overwrite this edit

@@ -1012,7 +1012,8 @@
         "noji",
         "alltag",
         "phrase"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:nachweis",

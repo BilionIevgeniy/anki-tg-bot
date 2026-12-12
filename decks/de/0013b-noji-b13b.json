@@ -365,7 +365,8 @@
         "noji",
         "office",
         "phrase"
-      ]
+      ],
+      "parked": true
     },
     {
       "externalId": "de:geradlinig",
@@ -1556,7 +1557,8 @@
         "noji",
         "it",
         "verb"
-      ]
+      ],
+      "parked": true
     }
   ]
 }
